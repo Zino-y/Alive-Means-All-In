@@ -1,0 +1,295 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1900" height="1550" viewBox="0 0 1900 1550" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif"><title>世界能源布局</title><desc>图上标采集面和交付点    /    右列分载体追踪</desc><defs><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.3" fill="#c9d4ca"/></pattern></defs>
+<rect x="0.00" y="0.00" width="1900.00" height="1550.00" rx="0" fill="#f5f5ef" stroke="none" stroke-width="1"/>
+<rect x="0.00" y="0.00" width="1900.00" height="144.00" rx="0" fill="#183f42" stroke="none" stroke-width="1"/>
+<text x="44.00" y="42.00" font-size="19" font-weight="550" text-anchor="start" fill="#acded2" >活着就满组    /    胶州湾口    +    百万立方                              2 500 人     ·     岸基方案     /     2026.12</text>
+<text x="42.00" y="107.00" font-size="47" font-weight="720" text-anchor="start" fill="white" >世界能源布局</text>
+<text x="1855.00" y="54.00" font-size="26" font-weight="700" text-anchor="end" fill="#ffcf80" >E 01    /    能源位置</text>
+<text x="1855.00" y="108.00" font-size="21" font-weight="450" text-anchor="end" fill="#f4f9f2" >图上标采集面和交付点    /    右列分载体追踪</text>
+<rect x="32.00" y="170.00" width="1278.00" height="1297.00" rx="10" fill="white" stroke="#ccdbd6" stroke-width="1"/>
+<rect x="48.00" y="185.00" width="1246.00" height="1266.00" rx="0" fill="url(#dots)" stroke="none" stroke-width="1"/>
+<polygon points="88.00,1072.41 88.00,590.09 429.09,249.00 911.41,249.00 1252.50,590.09 1252.50,1072.41 911.41,1413.50 429.09,1413.50" fill="#fcfbf4" stroke="#183f42" stroke-width="2"  stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="88.00,1072.41 1252.50,1072.41 911.41,1413.50 429.09,1413.50" fill="#d9edf0" stroke="#81a8ab" stroke-width="2"  stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="88.00,1072.41 671.02,945.78 1252.50,1072.41" fill="#f6e8c1" stroke="#d2b978" stroke-width="2"  stroke-linejoin="round" stroke-linecap="round"/>
+<text x="88.00" y="222.93" font-size="16" font-weight="500" text-anchor="middle" fill="#506869" >0</text>
+<text x="325.00" y="222.93" font-size="16" font-weight="500" text-anchor="middle" fill="#506869" >100</text>
+<text x="71.41" y="486.00" font-size="16" font-weight="500" text-anchor="end" fill="#506869" >100</text>
+<text x="562.00" y="222.93" font-size="16" font-weight="500" text-anchor="middle" fill="#506869" >200</text>
+<text x="71.41" y="723.00" font-size="16" font-weight="500" text-anchor="end" fill="#506869" >200</text>
+<text x="799.00" y="222.93" font-size="16" font-weight="500" text-anchor="middle" fill="#506869" >300</text>
+<text x="71.41" y="960.00" font-size="16" font-weight="500" text-anchor="end" fill="#506869" >300</text>
+<text x="1036.00" y="222.93" font-size="16" font-weight="500" text-anchor="middle" fill="#506869" >400</text>
+<text x="71.41" y="1197.00" font-size="16" font-weight="500" text-anchor="end" fill="#506869" >400</text>
+<text x="1237.45" y="222.93" font-size="16" font-weight="600" text-anchor="end" fill="#506869" >东  /  m</text>
+<rect x="142.51" y="592.65" width="218.04" height="298.62" rx="6" fill="#e6eaf0" stroke="#a8baac" stroke-width="1.7"/>
+<rect x="443.50" y="322.47" width="455.04" height="218.04" rx="6" fill="#e6eaf0" stroke="#a8baac" stroke-width="1.7"/>
+<rect x="308.41" y="455.19" width="85.32" height="56.88" rx="6" fill="#f0eadb" stroke="#a8baac" stroke-width="1.7"/>
+<rect x="955.42" y="455.19" width="85.32" height="56.88" rx="6" fill="#f0eadb" stroke="#a8baac" stroke-width="1.7"/>
+<rect x="142.51" y="905.49" width="222.78" height="99.54" rx="6" fill="#dfecd9" stroke="#a8baac" stroke-width="1.7"/>
+<rect x="403.21" y="587.91" width="146.94" height="113.76" rx="6" fill="#f7e4dc" stroke="#a8baac" stroke-width="1.7"/>
+<rect x="403.21" y="732.48" width="146.94" height="213.30" rx="6" fill="#dcebee" stroke="#a8baac" stroke-width="1.7"/>
+<rect x="585.70" y="578.43" width="170.64" height="101.91" rx="6" fill="#e7e3f1" stroke="#a8baac" stroke-width="1.7"/>
+<rect x="801.37" y="587.91" width="146.94" height="113.76" rx="6" fill="#e7e3f1" stroke="#a8baac" stroke-width="1.7"/>
+<rect x="801.37" y="734.85" width="146.94" height="218.04" rx="6" fill="#f6e5d9" stroke="#a8baac" stroke-width="1.7"/>
+<rect x="981.49" y="590.28" width="234.63" height="419.49" rx="6" fill="#e2e8f1" stroke="#a8baac" stroke-width="1.7"/>
+<rect x="621.25" y="898.38" width="99.54" height="40.29" rx="6" fill="#eadbc6" stroke="#a8baac" stroke-width="1.7"/>
+<polygon points="626.85,689.82 715.19,689.82 777.67,752.30 777.67,840.64 715.19,903.12 626.85,903.12 564.37,840.64 564.37,752.30" fill="#dcebd7" stroke="#a6bba0" stroke-width="1.7"  stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="964.90" cy="1161.45" r="56.88" fill="#fafcf6" stroke="#4d8b89" stroke-width="2.7"/>
+<circle cx="765.94" cy="1168.56" r="56.88" fill="#fafcf6" stroke="#4d8b89" stroke-width="2.7"/>
+<circle cx="871.57" cy="1337.30" r="56.88" fill="#fafcf6" stroke="#4d8b89" stroke-width="2.7"/>
+<polyline points="116.44,360.39 116.44,282.18" fill="none" stroke="#183f42" stroke-width="3"  stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="116.44,282.18 124.15,295.05 108.73,295.05" fill="#183f42" stroke="#183f42" stroke-width="1"  stroke-linejoin="round" stroke-linecap="round"/>
+<text x="116.44" y="272.70" font-size="19" font-weight="650" text-anchor="middle" fill="#183f42" >N</text>
+<polyline points="154.36,334.32 272.86,334.32" fill="none" stroke="#183f42" stroke-width="6"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="154.36,327.21 154.36,341.43" fill="none" stroke="#183f42" stroke-width="2"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="213.61,327.21 213.61,341.43" fill="none" stroke="#183f42" stroke-width="2"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="272.86,327.21 272.86,341.43" fill="none" stroke="#183f42" stroke-width="2"  stroke-linejoin="round" stroke-linecap="round"/>
+<text x="213.61" y="317.73" font-size="17" font-weight="650" text-anchor="middle" fill="#183f42" >50 m</text>
+<rect x="455.35" y="341.43" width="303.36" height="189.60" rx="6" fill="#fcf1d4" stroke="#b88625" stroke-width="1.7"/>
+<circle cx="474.31" cy="512.07" r="13" fill="#fbd07f" stroke="#a06008" stroke-width="1.4"/>
+<circle cx="474.31" cy="474.15" r="13" fill="#fbd07f" stroke="#a06008" stroke-width="1.4"/>
+<circle cx="474.31" cy="436.23" r="13" fill="#fbd07f" stroke="#a06008" stroke-width="1.4"/>
+<circle cx="474.31" cy="398.31" r="13" fill="#fbd07f" stroke="#a06008" stroke-width="1.4"/>
+<circle cx="474.31" cy="360.39" r="13" fill="#fbd07f" stroke="#a06008" stroke-width="1.4"/>
+<circle cx="512.23" cy="512.07" r="13" fill="#fbd07f" stroke="#a06008" stroke-width="1.4"/>
+<circle cx="512.23" cy="474.15" r="13" fill="#fbd07f" stroke="#a06008" stroke-width="1.4"/>
+<circle cx="512.23" cy="436.23" r="13" fill="#fbd07f" stroke="#a06008" stroke-width="1.4"/>
+<circle cx="512.23" cy="398.31" r="13" fill="#fbd07f" stroke="#a06008" stroke-width="1.4"/>
+<circle cx="512.23" cy="360.39" r="13" fill="#fbd07f" stroke="#a06008" stroke-width="1.4"/>
+<circle cx="550.15" cy="512.07" r="13" fill="#fbd07f" stroke="#a06008" stroke-width="1.4"/>
+<circle cx="550.15" cy="474.15" r="13" fill="#fbd07f" stroke="#a06008" stroke-width="1.4"/>
+<circle cx="550.15" cy="436.23" r="13" fill="#fbd07f" stroke="#a06008" stroke-width="1.4"/>
+<circle cx="550.15" cy="398.31" r="13" fill="#fbd07f" stroke="#a06008" stroke-width="1.4"/>
+<circle cx="550.15" cy="360.39" r="13" fill="#fbd07f" stroke="#a06008" stroke-width="1.4"/>
+<circle cx="588.07" cy="512.07" r="13" fill="#fbd07f" stroke="#a06008" stroke-width="1.4"/>
+<circle cx="588.07" cy="474.15" r="13" fill="#fbd07f" stroke="#a06008" stroke-width="1.4"/>
+<circle cx="588.07" cy="436.23" r="13" fill="#fbd07f" stroke="#a06008" stroke-width="1.4"/>
+<circle cx="588.07" cy="398.31" r="13" fill="#fbd07f" stroke="#a06008" stroke-width="1.4"/>
+<circle cx="588.07" cy="360.39" r="13" fill="#fbd07f" stroke="#a06008" stroke-width="1.4"/>
+<circle cx="625.99" cy="512.07" r="13" fill="#fbd07f" stroke="#a06008" stroke-width="1.4"/>
+<circle cx="625.99" cy="474.15" r="13" fill="#fbd07f" stroke="#a06008" stroke-width="1.4"/>
+<circle cx="625.99" cy="436.23" r="13" fill="#fbd07f" stroke="#a06008" stroke-width="1.4"/>
+<circle cx="625.99" cy="398.31" r="13" fill="#fbd07f" stroke="#a06008" stroke-width="1.4"/>
+<circle cx="625.99" cy="360.39" r="13" fill="#fbd07f" stroke="#a06008" stroke-width="1.4"/>
+<circle cx="663.91" cy="512.07" r="13" fill="#fbd07f" stroke="#a06008" stroke-width="1.4"/>
+<circle cx="663.91" cy="474.15" r="13" fill="#fbd07f" stroke="#a06008" stroke-width="1.4"/>
+<circle cx="663.91" cy="436.23" r="13" fill="#fbd07f" stroke="#a06008" stroke-width="1.4"/>
+<circle cx="663.91" cy="398.31" r="13" fill="#fbd07f" stroke="#a06008" stroke-width="1.4"/>
+<circle cx="663.91" cy="360.39" r="13" fill="#fbd07f" stroke="#a06008" stroke-width="1.4"/>
+<circle cx="701.83" cy="512.07" r="13" fill="#e99b70" stroke="#a06008" stroke-width="1.4"/>
+<circle cx="701.83" cy="474.15" r="13" fill="#e99b70" stroke="#a06008" stroke-width="1.4"/>
+<circle cx="701.83" cy="436.23" r="13" fill="#e99b70" stroke="#a06008" stroke-width="1.4"/>
+<circle cx="701.83" cy="398.31" r="13" fill="#e99b70" stroke="#a06008" stroke-width="1.4"/>
+<circle cx="701.83" cy="360.39" r="13" fill="#e99b70" stroke="#a06008" stroke-width="1.4"/>
+<circle cx="739.75" cy="512.07" r="13" fill="#e99b70" stroke="#a06008" stroke-width="1.4"/>
+<circle cx="739.75" cy="474.15" r="13" fill="#e99b70" stroke="#a06008" stroke-width="1.4"/>
+<circle cx="739.75" cy="436.23" r="13" fill="#e99b70" stroke="#a06008" stroke-width="1.4"/>
+<circle cx="739.75" cy="398.31" r="13" fill="#e99b70" stroke="#a06008" stroke-width="1.4"/>
+<circle cx="739.75" cy="360.39" r="13" fill="#e99b70" stroke="#a06008" stroke-width="1.4"/>
+<rect x="770.56" y="379.35" width="118.50" height="142.20" rx="6" fill="#609fc0" stroke="#609fc0" stroke-width="1.7"/>
+<polyline points="794.26,379.35 794.26,521.55" fill="none" stroke="white" stroke-width="1.4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="817.96,379.35 817.96,521.55" fill="none" stroke="white" stroke-width="1.4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="841.66,379.35 841.66,521.55" fill="none" stroke="white" stroke-width="1.4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="865.36,379.35 865.36,521.55" fill="none" stroke="white" stroke-width="1.4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="770.56,403.05 889.06,403.05" fill="none" stroke="white" stroke-width="1.4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="770.56,426.75 889.06,426.75" fill="none" stroke="white" stroke-width="1.4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="770.56,450.45 889.06,450.45" fill="none" stroke="white" stroke-width="1.4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="770.56,474.15 889.06,474.15" fill="none" stroke="white" stroke-width="1.4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="770.56,497.85 889.06,497.85" fill="none" stroke="white" stroke-width="1.4"  stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="161.47" y="611.61" width="177.75" height="189.60" rx="6" fill="#61ac99" stroke="#61ac99" stroke-width="1.7"/>
+<polyline points="191.09,611.61 191.09,801.21" fill="none" stroke="white" stroke-width="1.4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="220.72,611.61 220.72,801.21" fill="none" stroke="white" stroke-width="1.4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="250.34,611.61 250.34,801.21" fill="none" stroke="white" stroke-width="1.4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="279.97,611.61 279.97,801.21" fill="none" stroke="white" stroke-width="1.4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="309.60,611.61 309.60,801.21" fill="none" stroke="white" stroke-width="1.4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="161.47,635.31 339.22,635.31" fill="none" stroke="white" stroke-width="1.4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="161.47,659.01 339.22,659.01" fill="none" stroke="white" stroke-width="1.4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="161.47,682.71 339.22,682.71" fill="none" stroke="white" stroke-width="1.4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="161.47,706.41 339.22,706.41" fill="none" stroke="white" stroke-width="1.4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="161.47,730.11 339.22,730.11" fill="none" stroke="white" stroke-width="1.4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="161.47,753.81 339.22,753.81" fill="none" stroke="white" stroke-width="1.4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="161.47,777.51 339.22,777.51" fill="none" stroke="white" stroke-width="1.4"  stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1009.93" y="609.24" width="177.75" height="158.01" rx="6" fill="#609fc0" stroke="#609fc0" stroke-width="1.7"/>
+<polyline points="1035.32,609.24 1035.32,767.25" fill="none" stroke="white" stroke-width="1.4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1060.72,609.24 1060.72,767.25" fill="none" stroke="white" stroke-width="1.4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1086.11,609.24 1086.11,767.25" fill="none" stroke="white" stroke-width="1.4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1111.50,609.24 1111.50,767.25" fill="none" stroke="white" stroke-width="1.4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1136.89,609.24 1136.89,767.25" fill="none" stroke="white" stroke-width="1.4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1162.29,609.24 1162.29,767.25" fill="none" stroke="white" stroke-width="1.4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1009.93,631.81 1187.68,631.81" fill="none" stroke="white" stroke-width="1.4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1009.93,654.39 1187.68,654.39" fill="none" stroke="white" stroke-width="1.4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1009.93,676.96 1187.68,676.96" fill="none" stroke="white" stroke-width="1.4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1009.93,699.53 1187.68,699.53" fill="none" stroke="white" stroke-width="1.4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1009.93,722.10 1187.68,722.10" fill="none" stroke="white" stroke-width="1.4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1009.93,744.68 1187.68,744.68" fill="none" stroke="white" stroke-width="1.4"  stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="412.69" y="850.98" width="118.50" height="94.80" rx="6" fill="#61ac99" stroke="#61ac99" stroke-width="1.7"/>
+<polyline points="436.39,850.98 436.39,945.78" fill="none" stroke="white" stroke-width="1.4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="460.09,850.98 460.09,945.78" fill="none" stroke="white" stroke-width="1.4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="483.79,850.98 483.79,945.78" fill="none" stroke="white" stroke-width="1.4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="507.49,850.98 507.49,945.78" fill="none" stroke="white" stroke-width="1.4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="412.69,874.68 531.19,874.68" fill="none" stroke="white" stroke-width="1.4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="412.69,898.38 531.19,898.38" fill="none" stroke="white" stroke-width="1.4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="412.69,922.08 531.19,922.08" fill="none" stroke="white" stroke-width="1.4"  stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="426.91" y="666.12" width="99.54" height="14.27" rx="6" fill="#609fc0" stroke="#609fc0" stroke-width="1.7"/>
+<polyline points="443.50,666.12 443.50,680.39" fill="none" stroke="white" stroke-width="1.4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="460.09,666.12 460.09,680.39" fill="none" stroke="white" stroke-width="1.4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="476.68,666.12 476.68,680.39" fill="none" stroke="white" stroke-width="1.4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="493.27,666.12 493.27,680.39" fill="none" stroke="white" stroke-width="1.4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="509.86,666.12 509.86,680.39" fill="none" stroke="white" stroke-width="1.4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="426.91,673.25 526.45,673.25" fill="none" stroke="white" stroke-width="1.4"  stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="611.14" cy="850.39" r="12" fill="#146f9f" stroke="white" stroke-width="2"/>
+<circle cx="618.25" cy="855.13" r="5" fill="#f4b340" stroke="white" stroke-width="1"/>
+<circle cx="594.38" cy="821.37" r="12" fill="#146f9f" stroke="white" stroke-width="2"/>
+<circle cx="601.49" cy="826.11" r="5" fill="#f4b340" stroke="white" stroke-width="1"/>
+<circle cx="590.88" cy="788.05" r="12" fill="#146f9f" stroke="white" stroke-width="2"/>
+<circle cx="597.99" cy="792.79" r="5" fill="#f4b340" stroke="white" stroke-width="1"/>
+<circle cx="601.24" cy="756.18" r="12" fill="#146f9f" stroke="white" stroke-width="2"/>
+<circle cx="608.35" cy="760.92" r="5" fill="#f4b340" stroke="white" stroke-width="1"/>
+<circle cx="623.66" cy="731.28" r="12" fill="#146f9f" stroke="white" stroke-width="2"/>
+<circle cx="654.27" cy="717.65" r="12" fill="#146f9f" stroke="white" stroke-width="2"/>
+<circle cx="661.38" cy="722.39" r="5" fill="#007b70" stroke="white" stroke-width="1"/>
+<circle cx="687.77" cy="717.65" r="12" fill="#146f9f" stroke="white" stroke-width="2"/>
+<circle cx="694.88" cy="722.39" r="5" fill="#007b70" stroke="white" stroke-width="1"/>
+<circle cx="718.38" cy="731.28" r="12" fill="#007b70" stroke="white" stroke-width="2"/>
+<circle cx="740.80" cy="756.18" r="12" fill="#007b70" stroke="white" stroke-width="2"/>
+<circle cx="751.16" cy="788.05" r="12" fill="#007b70" stroke="white" stroke-width="2"/>
+<circle cx="747.66" cy="821.37" r="12" fill="#007b70" stroke="white" stroke-width="2"/>
+<circle cx="730.90" cy="850.39" r="12" fill="#007b70" stroke="white" stroke-width="2"/>
+<polyline points="180.43,602.13 197.02,602.13" fill="none" stroke="#183f42" stroke-width="4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="180.43,602.13 172.13,616.50" fill="none" stroke="#183f42" stroke-width="4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="180.43,602.13 172.13,587.76" fill="none" stroke="#183f42" stroke-width="4"  stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="180.43" cy="602.13" r="4" fill="white" stroke="#183f42" stroke-width="2"/>
+<polyline points="279.97,602.13 296.56,602.13" fill="none" stroke="#183f42" stroke-width="4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="279.97,602.13 271.68,616.50" fill="none" stroke="#183f42" stroke-width="4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="279.97,602.13 271.68,587.76" fill="none" stroke="#183f42" stroke-width="4"  stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="279.97" cy="602.13" r="4" fill="white" stroke="#183f42" stroke-width="2"/>
+<polyline points="763.45,336.69 780.04,336.69" fill="none" stroke="#183f42" stroke-width="4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="763.45,336.69 755.16,351.06" fill="none" stroke="#183f42" stroke-width="4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="763.45,336.69 755.16,322.32" fill="none" stroke="#183f42" stroke-width="4"  stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="763.45" cy="336.69" r="4" fill="white" stroke="#183f42" stroke-width="2"/>
+<polyline points="841.66,336.69 858.25,336.69" fill="none" stroke="#183f42" stroke-width="4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="841.66,336.69 833.37,351.06" fill="none" stroke="#183f42" stroke-width="4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="841.66,336.69 833.37,322.32" fill="none" stroke="#183f42" stroke-width="4"  stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="841.66" cy="336.69" r="4" fill="white" stroke="#183f42" stroke-width="2"/>
+<polyline points="729.09,494.30 729.09,561.84 381.88,561.84 381.88,945.78 334.48,945.78" fill="none" stroke="white" stroke-width="10"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="729.09,494.30 729.09,561.84 381.88,561.84 381.88,945.78 334.48,945.78" fill="none" stroke="#39516c" stroke-width="5" stroke-dasharray="10 6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="381.88,654.27 298.93,654.27" fill="none" stroke="white" stroke-width="10"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="381.88,654.27 298.93,654.27" fill="none" stroke="#39516c" stroke-width="5" stroke-dasharray="10 6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="381.88,561.84 351.07,561.84 351.07,512.07" fill="none" stroke="white" stroke-width="10"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="381.88,561.84 351.07,561.84 351.07,512.07" fill="none" stroke="#39516c" stroke-width="5" stroke-dasharray="10 6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="729.09,561.84 998.08,561.84 998.08,512.07" fill="none" stroke="white" stroke-width="10"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="729.09,561.84 998.08,561.84 998.08,512.07" fill="none" stroke="#39516c" stroke-width="5" stroke-dasharray="10 6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="671.02,561.84 671.02,249.00" fill="none" stroke="white" stroke-width="10"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="671.02,561.84 671.02,249.00" fill="none" stroke="#39516c" stroke-width="5" stroke-dasharray="10 6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="381.88,829.65 434.02,829.65" fill="none" stroke="white" stroke-width="10"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="381.88,829.65 434.02,829.65" fill="none" stroke="#39516c" stroke-width="5" stroke-dasharray="10 6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="742.12,493.11 742.12,576.06 964.90,576.06 964.90,832.02 1252.50,832.02 1252.50,1072.41 1235.01,1072.41 964.90,1161.45 871.57,1337.30" fill="none" stroke="white" stroke-width="10"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="742.12,493.11 742.12,576.06 964.90,576.06 964.90,832.02 1252.50,832.02 1252.50,1072.41 1235.01,1072.41 964.90,1161.45 871.57,1337.30" fill="none" stroke="#bd4936" stroke-width="5"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="964.90,832.02 860.62,832.02" fill="none" stroke="white" stroke-width="10"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="964.90,832.02 860.62,832.02" fill="none" stroke="#bd4936" stroke-width="5"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="964.90,651.90 1043.11,651.90" fill="none" stroke="white" stroke-width="10"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="964.90,651.90 1043.11,651.90" fill="none" stroke="#bd4936" stroke-width="5"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="671.02,576.06 671.02,723.00" fill="none" stroke="white" stroke-width="10"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="671.02,576.06 671.02,723.00" fill="none" stroke="#bd4936" stroke-width="5"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="671.02,576.06 533.56,576.06 533.56,647.16" fill="none" stroke="white" stroke-width="10"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="671.02,576.06 533.56,576.06 533.56,647.16" fill="none" stroke="#bd4936" stroke-width="5"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="964.90,689.82 862.99,689.82" fill="none" stroke="white" stroke-width="10"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="964.90,689.82 862.99,689.82" fill="none" stroke="#bd4936" stroke-width="5"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="964.90,739.59 780.04,739.59" fill="none" stroke="white" stroke-width="10"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="964.90,739.59 780.04,739.59" fill="none" stroke="#bd4936" stroke-width="5"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="742.12,576.06 742.12,917.34 671.02,917.34" fill="none" stroke="white" stroke-width="10"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="742.12,576.06 742.12,917.34 671.02,917.34" fill="none" stroke="#bd4936" stroke-width="5"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="964.90,1161.45 765.94,1168.56" fill="none" stroke="white" stroke-width="10"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="964.90,1161.45 765.94,1168.56" fill="none" stroke="#bd4936" stroke-width="5"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="507.49,1185.15 443.50,1000.29 452.98,896.01" fill="none" stroke="white" stroke-width="11"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="507.49,1185.15 443.50,1000.29 452.98,896.01" fill="none" stroke="#146f9f" stroke-width="6"  stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="507.49" cy="1185.15" r="9" fill="white" stroke="#146f9f" stroke-width="4"/>
+<polyline points="554.89,1232.55 443.50,1000.29 452.98,896.01" fill="none" stroke="white" stroke-width="11"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="554.89,1232.55 443.50,1000.29 452.98,896.01" fill="none" stroke="#146f9f" stroke-width="6"  stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="554.89" cy="1232.55" r="9" fill="white" stroke="#146f9f" stroke-width="4"/>
+<circle cx="729.09" cy="494.30" r="16" fill="#bd4936" stroke="white" stroke-width="3"/>
+<text x="351.07" y="490.74" font-size="18" font-weight="650" text-anchor="middle" fill="#183f42" stroke="#fcfbf4" stroke-width="6" paint-order="stroke" stroke-linejoin="round">X 工坊</text>
+<text x="998.08" y="490.74" font-size="18" font-weight="650" text-anchor="middle" fill="#183f42" stroke="#fcfbf4" stroke-width="6" paint-order="stroke" stroke-linejoin="round">D 工坊</text>
+<text x="671.02" y="636.50" font-size="21" font-weight="650" text-anchor="middle" fill="#183f42" stroke="#fcfbf4" stroke-width="6" paint-order="stroke" stroke-linejoin="round">五局合署</text>
+<text x="874.84" y="651.90" font-size="21" font-weight="650" text-anchor="middle" fill="#183f42" stroke="#fcfbf4" stroke-width="6" paint-order="stroke" stroke-linejoin="round">拘留所</text>
+<text x="671.02" y="925.63" font-size="18" font-weight="650" text-anchor="middle" fill="#183f42" stroke="#fcfbf4" stroke-width="6" paint-order="stroke" stroke-linejoin="round">差分机</text>
+<text x="671.02" y="791.73" font-size="21" font-weight="650" text-anchor="middle" fill="#487354" stroke="#fcfbf4" stroke-width="6" paint-order="stroke" stroke-linejoin="round">十二坊</text>
+<text x="671.02" y="827.28" font-size="17" font-weight="650" text-anchor="middle" fill="#506869" stroke="#fcfbf4" stroke-width="6" paint-order="stroke" stroke-linejoin="round">警消架空层</text>
+<text x="964.90" y="1168.56" font-size="24" font-weight="650" text-anchor="middle" fill="#183f42" stroke="#fcfbf4" stroke-width="6" paint-order="stroke" stroke-linejoin="round">G3</text>
+<text x="765.94" y="1175.67" font-size="24" font-weight="650" text-anchor="middle" fill="#183f42" stroke="#fcfbf4" stroke-width="6" paint-order="stroke" stroke-linejoin="round">G2</text>
+<text x="871.57" y="1344.41" font-size="24" font-weight="650" text-anchor="middle" fill="#183f42" stroke="#fcfbf4" stroke-width="6" paint-order="stroke" stroke-linejoin="round">G1</text>
+<text x="607.03" y="393.57" font-size="18" font-weight="650" text-anchor="middle" fill="#a06008" stroke="#fcfbf4" stroke-width="6" paint-order="stroke" stroke-linejoin="round">C   40 台碟镜</text>
+<text x="832.18" y="452.82" font-size="18" font-weight="650" text-anchor="middle" fill="#146f9f" stroke="#fcfbf4" stroke-width="6" paint-order="stroke" stroke-linejoin="round">V1</text>
+<text x="1095.25" y="708.78" font-size="18" font-weight="650" text-anchor="middle" fill="#146f9f" stroke="#fcfbf4" stroke-width="6" paint-order="stroke" stroke-linejoin="round">V2</text>
+<text x="251.53" y="727.74" font-size="18" font-weight="650" text-anchor="middle" fill="#007b70" stroke="#fcfbf4" stroke-width="6" paint-order="stroke" stroke-linejoin="round">T1r  西工业</text>
+<text x="471.94" y="879.42" font-size="18" font-weight="650" text-anchor="middle" fill="#007b70" stroke="#fcfbf4" stroke-width="6" paint-order="stroke" stroke-linejoin="round">T2r</text>
+<text x="471.94" y="907.86" font-size="18" font-weight="650" text-anchor="middle" fill="#183f42" stroke="#fcfbf4" stroke-width="6" paint-order="stroke" stroke-linejoin="round">水厂</text>
+<text x="479.05" y="628.20" font-size="18" font-weight="650" text-anchor="middle" fill="#146f9f" stroke="#fcfbf4" stroke-width="6" paint-order="stroke" stroke-linejoin="round">医院 VH</text>
+<text x="768.19" y="476.52" font-size="18" font-weight="650" text-anchor="middle" fill="#bd4936" stroke="#fcfbf4" stroke-width="6" paint-order="stroke" stroke-linejoin="round">UB</text>
+<text x="547.78" y="521.55" font-size="18" font-weight="650" text-anchor="middle" fill="#183f42" stroke="#fcfbf4" stroke-width="6" paint-order="stroke" stroke-linejoin="round">北厂屋面</text>
+<text x="671.02" y="869.94" font-size="18" font-weight="650" text-anchor="middle" fill="#487354" stroke="#fcfbf4" stroke-width="6" paint-order="stroke" stroke-linejoin="round">V3 · T3r · H</text>
+<text x="244.42" y="950.52" font-size="18" font-weight="650" text-anchor="middle" fill="#487354" stroke="#fcfbf4" stroke-width="6" paint-order="stroke" stroke-linejoin="round">A1  农业</text>
+<text x="874.84" y="789.36" font-size="18" font-weight="650" text-anchor="middle" fill="#bd4936" stroke="#fcfbf4" stroke-width="6" paint-order="stroke" stroke-linejoin="round">铜穹汤</text>
+<text x="1083.40" y="900.75" font-size="18" font-weight="650" text-anchor="middle" fill="#183f42" stroke="#fcfbf4" stroke-width="6" paint-order="stroke" stroke-linejoin="round">光影城</text>
+<text x="671.02" y="997.92" font-size="18" font-weight="650" text-anchor="middle" fill="#487354" stroke="#fcfbf4" stroke-width="6" paint-order="stroke" stroke-linejoin="round">自然采光    /    步行廊道</text>
+<text x="388.99" y="1178.04" font-size="18" font-weight="650" text-anchor="middle" fill="#146f9f" stroke="#fcfbf4" stroke-width="6" paint-order="stroke" stroke-linejoin="round">潮泵甲</text>
+<text x="628.36" y="1249.14" font-size="18" font-weight="650" text-anchor="middle" fill="#146f9f" stroke="#fcfbf4" stroke-width="6" paint-order="stroke" stroke-linejoin="round">潮泵乙</text>
+<text x="379.51" y="1095.09" font-size="18" font-weight="650" text-anchor="middle" fill="#506869" stroke="#fcfbf4" stroke-width="6" paint-order="stroke" stroke-linejoin="round">E1 预留</text>
+<text x="765.82" y="1225.44" font-size="18" font-weight="650" text-anchor="middle" fill="#146f9f" stroke="#fcfbf4" stroke-width="6" paint-order="stroke" stroke-linejoin="round">G2 冷站</text>
+<text x="744.49" y="1336.83" font-size="18" font-weight="650" text-anchor="middle" fill="#bd4936" stroke="#fcfbf4" stroke-width="6" paint-order="stroke" stroke-linejoin="round">G1 温池</text>
+<text x="1104.73" y="1090.35" font-size="18" font-weight="650" text-anchor="middle" fill="#183f42" stroke="#fcfbf4" stroke-width="6" paint-order="stroke" stroke-linejoin="round">WG</text>
+<circle cx="88.00" cy="945.78" r="12" fill="#183f42" stroke="white" stroke-width="3"/>
+<text x="78.52" y="993.18" font-size="23" font-weight="650" text-anchor="middle" fill="#183f42" stroke="#fcfbf4" stroke-width="6" paint-order="stroke" stroke-linejoin="round">T1</text>
+<circle cx="1252.50" cy="832.02" r="12" fill="#183f42" stroke="white" stroke-width="3"/>
+<text x="1249.30" y="810.69" font-size="23" font-weight="650" text-anchor="middle" fill="#183f42" stroke="#fcfbf4" stroke-width="6" paint-order="stroke" stroke-linejoin="round">T2</text>
+<circle cx="670.26" cy="249.00" r="12" fill="#183f42" stroke="white" stroke-width="3"/>
+<text x="671.02" y="291.66" font-size="23" font-weight="650" text-anchor="middle" fill="#183f42" stroke="#fcfbf4" stroke-width="6" paint-order="stroke" stroke-linejoin="round">N0</text>
+<rect x="1334.00" y="170.00" width="535.00" height="349.00" rx="10" fill="#183f42" stroke="none" stroke-width="0"/>
+<text x="1360.00" y="216.00" font-size="25" font-weight="700" text-anchor="start" fill="white" >图例    /    位置与载体</text>
+<polyline points="1365.00,252.00 1428.00,252.00" fill="none" stroke="#eaf1e6" stroke-width="9"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1365.00,252.00 1428.00,252.00" fill="none" stroke="#146f9f" stroke-width="5"  stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1450.00" y="258.00" font-size="20" font-weight="500" text-anchor="start" fill="white" >V   光伏板   /   VH 医院专表</text>
+<polyline points="1365.00,296.00 1428.00,296.00" fill="none" stroke="#eaf1e6" stroke-width="9"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1365.00,296.00 1428.00,296.00" fill="none" stroke="#007b70" stroke-width="5"  stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1450.00" y="302.00" font-size="20" font-weight="500" text-anchor="start" fill="white" >T   光伏光热板，H 平板集热</text>
+<polyline points="1365.00,340.00 1428.00,340.00" fill="none" stroke="#eaf1e6" stroke-width="9"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1365.00,340.00 1428.00,340.00" fill="none" stroke="#f4b340" stroke-width="5"  stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1450.00" y="346.00" font-size="20" font-weight="500" text-anchor="start" fill="white" >C   聚光炉，北缘四台风机</text>
+<polyline points="1365.00,384.00 1428.00,384.00" fill="none" stroke="#eaf1e6" stroke-width="9"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1365.00,384.00 1428.00,384.00" fill="none" stroke="#39516c" stroke-width="5" stroke-dasharray="10 6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1450.00" y="390.00" font-size="20" font-weight="500" text-anchor="start" fill="white" >轴功干线与公用接口</text>
+<polyline points="1365.00,428.00 1428.00,428.00" fill="none" stroke="#eaf1e6" stroke-width="9"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1365.00,428.00 1428.00,428.00" fill="none" stroke="#bd4936" stroke-width="5"  stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1450.00" y="434.00" font-size="20" font-weight="500" text-anchor="start" fill="white" >分汽与冷热服务走廊</text>
+<polyline points="1365.00,472.00 1428.00,472.00" fill="none" stroke="#eaf1e6" stroke-width="9"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1365.00,472.00 1428.00,472.00" fill="none" stroke="#146f9f" stroke-width="5"  stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1450.00" y="478.00" font-size="20" font-weight="500" text-anchor="start" fill="white" >潮泵短轴带泵，岸端接管</text>
+<rect x="1334.00" y="541.00" width="535.00" height="272.00" rx="9" fill="white" stroke="#cddbd4" stroke-width="1.6"/>
+<rect x="1334.00" y="559.00" width="6.00" height="32.00" rx="0" fill="#146f9f" stroke="none" stroke-width="1"/>
+<text x="1357.00" y="584.00" font-size="26" font-weight="700" text-anchor="start" fill="#146f9f" >01    屋面 → 母线 → 用户</text>
+<text x="1357.00" y="626.00" font-size="20" font-weight="450" text-anchor="start" fill="#183f42" >北厂、光影城、院坊合计 1.5 ha PV。</text>
+<text x="1357.00" y="660.00" font-size="20" font-weight="450" text-anchor="start" fill="#183f42" >西厂、水务、院坊合计 1.5 ha PVT。</text>
+<text x="1357.00" y="694.00" font-size="20" font-weight="450" text-anchor="start" fill="#183f42" >另有医院 60.5 kWp、集热面 0.4 ha。</text>
+<text x="1357.00" y="728.00" font-size="20" font-weight="450" text-anchor="start" fill="#183f42" >设备年电 8.48，配电后 7.632 GWh。</text>
+<text x="1357.00" y="762.00" font-size="20" font-weight="450" text-anchor="start" fill="#183f42" >阴天与夜间由 UB 两台轴发补缺。</text>
+<rect x="1334.00" y="830.00" width="535.00" height="296.00" rx="9" fill="white" stroke="#cddbd4" stroke-width="1.6"/>
+<rect x="1334.00" y="848.00" width="6.00" height="32.00" rx="0" fill="#bd4936" stroke="none" stroke-width="1"/>
+<text x="1357.00" y="873.00" font-size="26" font-weight="700" text-anchor="start" fill="#bd4936" >02    地热 → 轴功与分级热</text>
+<text x="1357.00" y="915.00" font-size="20" font-weight="450" text-anchor="start" fill="#183f42" >UB 在北厂 B1，与屋面镜场分层。</text>
+<text x="1357.00" y="949.00" font-size="20" font-weight="450" text-anchor="start" fill="#183f42" >轴功接西厂、A1、水厂和公共设备。</text>
+<text x="1357.00" y="983.00" font-size="20" font-weight="450" text-anchor="start" fill="#183f42" >独立分汽供灭菌、淡化、烘干与制冷。</text>
+<text x="1357.00" y="1017.00" font-size="20" font-weight="450" text-anchor="start" fill="#183f42" >陆泉与 G1 全年独立供热。</text>
+<text x="1357.00" y="1051.00" font-size="20" font-weight="450" text-anchor="start" fill="#183f42" >井口校核 224 GWh/a，需井试。</text>
+<text x="1357.00" y="1085.00" font-size="20" font-weight="450" text-anchor="start" fill="#183f42" >无扩容时按原 194 GWh/a 限载。</text>
+<rect x="1334.00" y="1144.00" width="535.00" height="323.00" rx="9" fill="white" stroke="#cddbd4" stroke-width="1.6"/>
+<rect x="1334.00" y="1162.00" width="6.00" height="32.00" rx="0" fill="#007b70" stroke="none" stroke-width="1"/>
+<text x="1357.00" y="1187.00" font-size="26" font-weight="700" text-anchor="start" fill="#007b70" >03    就地利用与空间约束</text>
+<text x="1357.00" y="1229.00" font-size="20" font-weight="450" text-anchor="start" fill="#183f42" >太阳炉到件 1.74 GWh，需求 1.38。</text>
+<text x="1357.00" y="1263.00" font-size="20" font-weight="450" text-anchor="start" fill="#183f42" >屋面风机只接近端泵。潮泵不计保底。</text>
+<text x="1357.00" y="1297.00" font-size="20" font-weight="450" text-anchor="start" fill="#183f42" >A1 不设海缆、农岛风轮或补光。</text>
+<text x="1357.00" y="1331.00" font-size="20" font-weight="450" text-anchor="start" fill="#183f42" >北厂镜场画出全部 40 个中心。</text>
+<text x="1357.00" y="1365.00" font-size="20" font-weight="450" text-anchor="start" fill="#183f42" >院坊屋面待核，缺失时交付 4.104 GWh。</text>
+<text x="1357.00" y="1399.00" font-size="20" font-weight="450" text-anchor="start" fill="#183f42" >步廊 48 段约 5.3 ha，需验净受光面。</text>
+<polyline points="42.00,1488.00 1858.00,1488.00" fill="none" stroke="#acbfb9" stroke-width="2"  stroke-linejoin="round" stroke-linecap="round"/>
+<text x="44.00" y="1526.00" font-size="19" font-weight="500" text-anchor="start" fill="#506869" >房屋间连线表示输送走廊。颜色相同的冷、热服务使用独立介质，精细路径见季节图与交互流向图。</text>
+<text x="1856.00" y="1526.00" font-size="18" font-weight="650" text-anchor="end" fill="#183f42" >方案设计     /     非施工图</text>
+</svg>

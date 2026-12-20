@@ -1,0 +1,211 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1900" height="1550" viewBox="0 0 1900 1550" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif"><title>浸没式膜生物反应器</title><desc>地下池组纵剖    /    设计 400 m³/d    /    两用一备</desc><defs><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.3" fill="#c9d4ca"/></pattern></defs>
+<rect x="0.00" y="0.00" width="1900.00" height="1550.00" rx="0" fill="#f5f5ef" stroke="none" stroke-width="1"/>
+<rect x="0.00" y="0.00" width="1900.00" height="144.00" rx="0" fill="#183f42" stroke="none" stroke-width="1"/>
+<text x="44.00" y="42.00" font-size="19" font-weight="550" text-anchor="start" fill="#acded2" >活着就满组    /    胶州湾口    +    百万立方                              2 500 人     ·     岸基方案     /     2026.12</text>
+<text x="42.00" y="107.00" font-size="47" font-weight="720" text-anchor="start" fill="white" >浸没式膜生物反应器</text>
+<text x="1855.00" y="54.00" font-size="26" font-weight="700" text-anchor="end" fill="#ffcf80" >W 02    /    水处理</text>
+<text x="1855.00" y="108.00" font-size="21" font-weight="450" text-anchor="end" fill="#f4f9f2" >地下池组纵剖    /    设计 400 m³/d    /    两用一备</text>
+<rect x="38.00" y="172.00" width="1824.00" height="734.00" rx="8" fill="white" stroke="#ccd9d1" stroke-width="1.5"/>
+<text x="65.00" y="224.00" font-size="27" font-weight="700" text-anchor="start" fill="#183f42" >01   池体剖面与内回流</text>
+<text x="1831.00" y="222.00" font-size="21" font-weight="500" text-anchor="end" fill="#506869" >池长 20 m   ×   宽 14 m   ×   高 4 m     /     有效水深 3 m</text>
+<rect x="188.00" y="478.00" width="1360.00" height="272.00" rx="0" fill="#c7cfca" stroke="#183f42" stroke-width="2"/>
+<rect x="208.40" y="498.40" width="340.00" height="231.20" rx="0" fill="#f5f5ef" stroke="#183f42" stroke-width="1.6"/>
+<rect x="208.40" y="525.60" width="340.00" height="204.00" rx="0" fill="#d6e7e4" stroke="none" stroke-width="1"/>
+<polyline points="208.40,525.60 548.40,525.60" fill="none" stroke="#146f9f" stroke-width="2"  stroke-linejoin="round" stroke-linecap="round"/>
+<text x="378.40" y="432.00" font-size="23" font-weight="700" text-anchor="middle" fill="#183f42" >均衡与搅拌</text>
+<text x="378.40" y="462.00" font-size="20" font-weight="500" text-anchor="middle" fill="#506869" >201.00 m³</text>
+<polyline points="208.40,800.00 548.40,800.00" fill="none" stroke="#506869" stroke-width="1.8"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="208.40,792.00 208.40,808.00" fill="none" stroke="#183f42" stroke-width="2"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="548.40,792.00 548.40,808.00" fill="none" stroke="#183f42" stroke-width="2"  stroke-linejoin="round" stroke-linecap="round"/>
+<text x="378.40" y="789.00" font-size="19" font-weight="550" text-anchor="middle" fill="#506869" >5 m</text>
+<rect x="568.80" y="498.40" width="272.00" height="231.20" rx="0" fill="#f5f5ef" stroke="#183f42" stroke-width="1.6"/>
+<rect x="568.80" y="525.60" width="272.00" height="204.00" rx="0" fill="#c8ded6" stroke="none" stroke-width="1"/>
+<polyline points="568.80,525.60 840.80,525.60" fill="none" stroke="#146f9f" stroke-width="2"  stroke-linejoin="round" stroke-linecap="round"/>
+<text x="704.80" y="432.00" font-size="23" font-weight="700" text-anchor="middle" fill="#183f42" >缺氧反硝化</text>
+<text x="704.80" y="462.00" font-size="20" font-weight="500" text-anchor="middle" fill="#506869" >160.80 m³</text>
+<polyline points="568.80,800.00 840.80,800.00" fill="none" stroke="#506869" stroke-width="1.8"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="568.80,792.00 568.80,808.00" fill="none" stroke="#183f42" stroke-width="2"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="840.80,792.00 840.80,808.00" fill="none" stroke="#183f42" stroke-width="2"  stroke-linejoin="round" stroke-linecap="round"/>
+<text x="704.80" y="789.00" font-size="19" font-weight="550" text-anchor="middle" fill="#506869" >4 m</text>
+<rect x="861.20" y="498.40" width="666.40" height="231.20" rx="0" fill="#f5f5ef" stroke="#183f42" stroke-width="1.6"/>
+<rect x="861.20" y="525.60" width="666.40" height="204.00" rx="0" fill="#cfe7f1" stroke="none" stroke-width="1"/>
+<polyline points="861.20,525.60 1527.60,525.60" fill="none" stroke="#146f9f" stroke-width="2"  stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1248.40" y="432.00" font-size="23" font-weight="700" text-anchor="middle" fill="#183f42" >好氧与膜分离</text>
+<text x="1248.40" y="462.00" font-size="20" font-weight="500" text-anchor="middle" fill="#506869" >393.96 m³</text>
+<polyline points="861.20,800.00 1527.60,800.00" fill="none" stroke="#506869" stroke-width="1.8"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="861.20,792.00 861.20,808.00" fill="none" stroke="#183f42" stroke-width="2"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1527.60,792.00 1527.60,808.00" fill="none" stroke="#183f42" stroke-width="2"  stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1194.40" y="789.00" font-size="19" font-weight="550" text-anchor="middle" fill="#506869" >9.8 m</text>
+<rect x="368.00" y="468.00" width="54.00" height="23.00" rx="3" fill="#39516c" stroke="#183f42" stroke-width="1"/>
+<polyline points="395.00,490.00 395.00,662.00" fill="none" stroke="#39516c" stroke-width="6"  stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="395.00,660.00 331.00,645.00 331.00,658.00 395.00,664.00" fill="#007b70" stroke="#007b70" stroke-width="3"  stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="395.00,660.00 459.00,645.00 459.00,658.00 395.00,664.00" fill="#007b70" stroke="#007b70" stroke-width="3"  stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="395.00" cy="661.00" r="7" fill="#183f42" stroke="none" stroke-width="1"/>
+<rect x="667.00" y="468.00" width="54.00" height="23.00" rx="3" fill="#39516c" stroke="#183f42" stroke-width="1"/>
+<polyline points="694.00,490.00 694.00,662.00" fill="none" stroke="#39516c" stroke-width="6"  stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="694.00,660.00 630.00,645.00 630.00,658.00 694.00,664.00" fill="#007b70" stroke="#007b70" stroke-width="3"  stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="694.00,660.00 758.00,645.00 758.00,658.00 694.00,664.00" fill="#007b70" stroke="#007b70" stroke-width="3"  stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="694.00" cy="661.00" r="7" fill="#183f42" stroke="none" stroke-width="1"/>
+<polyline points="498.40,593.00 618.40,593.00" fill="none" stroke="#007b70" stroke-width="7"  stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="618.40,593.00 602.96,602.25 602.96,583.75" fill="#007b70" stroke="#007b70" stroke-width="1"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="790.80,593.00 910.80,593.00" fill="none" stroke="#007b70" stroke-width="7"  stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="910.80,593.00 895.36,602.25 895.36,583.75" fill="#007b70" stroke="#007b70" stroke-width="1"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="72.00,552.00 283.00,552.00" fill="none" stroke="#39516c" stroke-width="7"  stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="283.00,552.00 266.70,561.77 266.70,542.23" fill="#39516c" stroke="#39516c" stroke-width="1"  stroke-linejoin="round" stroke-linecap="round"/>
+<text x="71.00" y="536.00" font-size="18" font-weight="650" text-anchor="start" fill="#39516c" >细筛后进水</text>
+<rect x="916.00" y="693.00" width="49.00" height="8.00" rx="0" fill="#007b70" stroke="none" stroke-width="1"/>
+<circle cx="938.00" cy="679.00" r="3" fill="white" stroke="#146f9f" stroke-width="1"/>
+<circle cx="947.09" cy="653.00" r="4" fill="white" stroke="#146f9f" stroke-width="1"/>
+<circle cx="930.43" cy="627.00" r="5" fill="white" stroke="#146f9f" stroke-width="1"/>
+<circle cx="935.21" cy="601.00" r="3" fill="white" stroke="#146f9f" stroke-width="1"/>
+<circle cx="947.89" cy="575.00" r="4" fill="white" stroke="#146f9f" stroke-width="1"/>
+<rect x="999.00" y="693.00" width="49.00" height="8.00" rx="0" fill="#007b70" stroke="none" stroke-width="1"/>
+<circle cx="1022.41" cy="679.00" r="3" fill="white" stroke="#146f9f" stroke-width="1"/>
+<circle cx="1011.41" cy="653.00" r="4" fill="white" stroke="#146f9f" stroke-width="1"/>
+<circle cx="1027.57" cy="627.00" r="5" fill="white" stroke="#146f9f" stroke-width="1"/>
+<circle cx="1025.12" cy="601.00" r="3" fill="white" stroke="#146f9f" stroke-width="1"/>
+<circle cx="1011.00" cy="575.00" r="4" fill="white" stroke="#146f9f" stroke-width="1"/>
+<rect x="1082.00" y="693.00" width="49.00" height="8.00" rx="0" fill="#007b70" stroke="none" stroke-width="1"/>
+<circle cx="1101.21" cy="679.00" r="3" fill="white" stroke="#146f9f" stroke-width="1"/>
+<circle cx="1113.89" cy="653.00" r="4" fill="white" stroke="#146f9f" stroke-width="1"/>
+<circle cx="1098.56" cy="627.00" r="5" fill="white" stroke="#146f9f" stroke-width="1"/>
+<circle cx="1098.63" cy="601.00" r="3" fill="white" stroke="#146f9f" stroke-width="1"/>
+<circle cx="1113.91" cy="575.00" r="4" fill="white" stroke="#146f9f" stroke-width="1"/>
+<rect x="1165.00" y="693.00" width="49.00" height="8.00" rx="0" fill="#007b70" stroke="none" stroke-width="1"/>
+<circle cx="1191.12" cy="679.00" r="3" fill="white" stroke="#146f9f" stroke-width="1"/>
+<circle cx="1177.00" cy="653.00" r="4" fill="white" stroke="#146f9f" stroke-width="1"/>
+<circle cx="1191.20" cy="627.00" r="5" fill="white" stroke="#146f9f" stroke-width="1"/>
+<circle cx="1193.50" cy="601.00" r="3" fill="white" stroke="#146f9f" stroke-width="1"/>
+<circle cx="1177.39" cy="575.00" r="4" fill="white" stroke="#146f9f" stroke-width="1"/>
+<rect x="1248.00" y="693.00" width="49.00" height="8.00" rx="0" fill="#007b70" stroke="none" stroke-width="1"/>
+<circle cx="1264.63" cy="679.00" r="3" fill="white" stroke="#146f9f" stroke-width="1"/>
+<circle cx="1279.91" cy="653.00" r="4" fill="white" stroke="#146f9f" stroke-width="1"/>
+<circle cx="1267.12" cy="627.00" r="5" fill="white" stroke="#146f9f" stroke-width="1"/>
+<circle cx="1262.49" cy="601.00" r="3" fill="white" stroke="#146f9f" stroke-width="1"/>
+<circle cx="1279.13" cy="575.00" r="4" fill="white" stroke="#146f9f" stroke-width="1"/>
+<rect x="1331.00" y="693.00" width="49.00" height="8.00" rx="0" fill="#007b70" stroke="none" stroke-width="1"/>
+<circle cx="1359.50" cy="679.00" r="3" fill="white" stroke="#146f9f" stroke-width="1"/>
+<circle cx="1343.39" cy="653.00" r="4" fill="white" stroke="#146f9f" stroke-width="1"/>
+<circle cx="1354.50" cy="627.00" r="5" fill="white" stroke="#146f9f" stroke-width="1"/>
+<circle cx="1361.37" cy="601.00" r="3" fill="white" stroke="#146f9f" stroke-width="1"/>
+<circle cx="1344.54" cy="575.00" r="4" fill="white" stroke="#146f9f" stroke-width="1"/>
+<rect x="1414.00" y="693.00" width="49.00" height="8.00" rx="0" fill="#007b70" stroke="none" stroke-width="1"/>
+<circle cx="1428.49" cy="679.00" r="3" fill="white" stroke="#146f9f" stroke-width="1"/>
+<circle cx="1445.13" cy="653.00" r="4" fill="white" stroke="#146f9f" stroke-width="1"/>
+<circle cx="1435.91" cy="627.00" r="5" fill="white" stroke="#146f9f" stroke-width="1"/>
+<circle cx="1426.94" cy="601.00" r="3" fill="white" stroke="#146f9f" stroke-width="1"/>
+<circle cx="1443.63" cy="575.00" r="4" fill="white" stroke="#146f9f" stroke-width="1"/>
+<polyline points="933.00,701.00 1493.00,701.00 1493.00,345.00 1675.00,345.00" fill="none" stroke="#007b70" stroke-width="5" stroke-dasharray="10 5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1698.00" cy="345.00" r="20" fill="white" stroke="#007b70" stroke-width="3"/>
+<polygon points="1690.00,334.00 1709.00,345.00 1690.00,356.00" fill="#007b70" stroke="#007b70" stroke-width="2"  stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1750.00" y="352.00" font-size="19" font-weight="650" text-anchor="start" fill="#007b70" >鼓风机</text>
+<rect x="1110.00" y="543.00" width="84.00" height="121.00" rx="3" fill="#f8faf7" stroke="#146f9f" stroke-width="2.7"/>
+<polyline points="1120.00,552.00 1120.00,657.00" fill="none" stroke="#146f9f" stroke-width="2"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1129.00,552.00 1129.00,657.00" fill="none" stroke="#146f9f" stroke-width="2"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1138.00,552.00 1138.00,657.00" fill="none" stroke="#146f9f" stroke-width="2"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1147.00,552.00 1147.00,657.00" fill="none" stroke="#146f9f" stroke-width="2"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1156.00,552.00 1156.00,657.00" fill="none" stroke="#146f9f" stroke-width="2"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1165.00,552.00 1165.00,657.00" fill="none" stroke="#146f9f" stroke-width="2"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1174.00,552.00 1174.00,657.00" fill="none" stroke="#146f9f" stroke-width="2"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1183.00,552.00 1183.00,657.00" fill="none" stroke="#146f9f" stroke-width="2"  stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1106.00" y="536.00" width="92.00" height="12.00" rx="0" fill="#39516c" stroke="none" stroke-width="1"/>
+<polyline points="1152.00,536.00 1152.00,499.00 1450.00,499.00" fill="none" stroke="#146f9f" stroke-width="4"  stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1152.00" y="634.00" font-size="25" font-weight="700" text-anchor="middle" fill="#146f9f" stroke="white" stroke-width="6" paint-order="stroke" stroke-linejoin="round">A</text>
+<rect x="1228.00" y="543.00" width="84.00" height="121.00" rx="3" fill="#f8faf7" stroke="#146f9f" stroke-width="2.7"/>
+<polyline points="1238.00,552.00 1238.00,657.00" fill="none" stroke="#146f9f" stroke-width="2"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1247.00,552.00 1247.00,657.00" fill="none" stroke="#146f9f" stroke-width="2"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1256.00,552.00 1256.00,657.00" fill="none" stroke="#146f9f" stroke-width="2"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1265.00,552.00 1265.00,657.00" fill="none" stroke="#146f9f" stroke-width="2"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1274.00,552.00 1274.00,657.00" fill="none" stroke="#146f9f" stroke-width="2"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1283.00,552.00 1283.00,657.00" fill="none" stroke="#146f9f" stroke-width="2"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1292.00,552.00 1292.00,657.00" fill="none" stroke="#146f9f" stroke-width="2"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1301.00,552.00 1301.00,657.00" fill="none" stroke="#146f9f" stroke-width="2"  stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1224.00" y="536.00" width="92.00" height="12.00" rx="0" fill="#39516c" stroke="none" stroke-width="1"/>
+<polyline points="1270.00,536.00 1270.00,499.00 1450.00,499.00" fill="none" stroke="#146f9f" stroke-width="4"  stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1270.00" y="634.00" font-size="25" font-weight="700" text-anchor="middle" fill="#146f9f" stroke="white" stroke-width="6" paint-order="stroke" stroke-linejoin="round">B</text>
+<rect x="1346.00" y="543.00" width="84.00" height="121.00" rx="3" fill="#f8faf7" stroke="#146f9f" stroke-width="2.7"/>
+<polyline points="1356.00,552.00 1356.00,657.00" fill="none" stroke="#146f9f" stroke-width="2"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1365.00,552.00 1365.00,657.00" fill="none" stroke="#146f9f" stroke-width="2"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1374.00,552.00 1374.00,657.00" fill="none" stroke="#146f9f" stroke-width="2"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1383.00,552.00 1383.00,657.00" fill="none" stroke="#146f9f" stroke-width="2"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1392.00,552.00 1392.00,657.00" fill="none" stroke="#146f9f" stroke-width="2"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1401.00,552.00 1401.00,657.00" fill="none" stroke="#146f9f" stroke-width="2"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1410.00,552.00 1410.00,657.00" fill="none" stroke="#146f9f" stroke-width="2"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1419.00,552.00 1419.00,657.00" fill="none" stroke="#146f9f" stroke-width="2"  stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1342.00" y="536.00" width="92.00" height="12.00" rx="0" fill="#39516c" stroke="none" stroke-width="1"/>
+<polyline points="1388.00,536.00 1388.00,499.00 1450.00,499.00" fill="none" stroke="#146f9f" stroke-width="4"  stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1388.00" y="634.00" font-size="25" font-weight="700" text-anchor="middle" fill="#146f9f" stroke="white" stroke-width="6" paint-order="stroke" stroke-linejoin="round">C</text>
+<polyline points="1450.00,499.00 1450.00,382.00 1593.00,382.00 1593.00,551.00 1797.00,551.00" fill="none" stroke="#146f9f" stroke-width="6"  stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1797.00,551.00 1783.28,559.23 1783.28,542.77" fill="#146f9f" stroke="#146f9f" stroke-width="1"  stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1593.00" cy="458.00" r="20" fill="white" stroke="#146f9f" stroke-width="3"/>
+<polygon points="1585.00,447.00 1604.00,458.00 1585.00,469.00" fill="#146f9f" stroke="#146f9f" stroke-width="2"  stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1630.00" y="447.00" font-size="20" font-weight="600" text-anchor="start" fill="#146f9f" >产水泵</text>
+<text x="1628.00" y="533.00" font-size="19" font-weight="600" text-anchor="start" fill="#146f9f" >去炭床与消毒</text>
+<polyline points="1016.00,610.00 1016.00,311.00 613.00,311.00 613.00,561.00" fill="none" stroke="#007b70" stroke-width="5"  stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="613.00,561.00 604.77,547.28 621.23,547.28" fill="#007b70" stroke="#007b70" stroke-width="1"  stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="835.00" cy="311.00" r="20" fill="white" stroke="#007b70" stroke-width="3"/>
+<polygon points="827.00,300.00 846.00,311.00 827.00,322.00" fill="#007b70" stroke="#007b70" stroke-width="2"  stroke-linejoin="round" stroke-linecap="round"/>
+<text x="813.00" y="277.00" font-size="20" font-weight="600" text-anchor="middle" fill="#007b70" >硝化液内回流</text>
+<polyline points="1454.00,677.00 1766.00,677.00" fill="none" stroke="#a06008" stroke-width="5"  stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1766.00,677.00 1753.13,684.71 1753.13,669.29" fill="#a06008" stroke="#a06008" stroke-width="1"  stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1584.00" y="654.00" font-size="20" font-weight="600" text-anchor="start" fill="#a06008" >剩余泥送脱水</text>
+<polyline points="67.00,855.00 107.00,855.00" fill="none" stroke="#146f9f" stroke-width="6"  stroke-linejoin="round" stroke-linecap="round"/>
+<text x="120.00" y="861.00" font-size="19" font-weight="500" text-anchor="start" fill="#183f42" >膜后产水</text>
+<polyline points="310.00,855.00 350.00,855.00" fill="none" stroke="#007b70" stroke-width="6"  stroke-linejoin="round" stroke-linecap="round"/>
+<text x="366.00" y="861.00" font-size="19" font-weight="500" text-anchor="start" fill="#183f42" >混合液</text>
+<polyline points="528.00,855.00 568.00,855.00" fill="none" stroke="#007b70" stroke-width="5" stroke-dasharray="9 5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="585.00" y="861.00" font-size="19" font-weight="500" text-anchor="start" fill="#183f42" >曝气总管</text>
+<text x="1808.00" y="862.00" font-size="19" font-weight="500" text-anchor="end" fill="#506869" >A / B / C 三列中空纤维，轮流维护     ·     格间流向为示意</text>
+<text x="52.00" y="965.00" font-size="27" font-weight="700" text-anchor="start" fill="#183f42" >02   产水去向与故障回送</text>
+<rect x="52.00" y="995.00" width="313.00" height="98.00" rx="7" fill="white" stroke="#146f9f" stroke-width="2.5"/>
+<text x="208.50" y="1041.00" font-size="23" font-weight="700" text-anchor="middle" fill="#146f9f" >膜后抽吸</text>
+<text x="208.50" y="1071.00" font-size="18" font-weight="480" text-anchor="middle" fill="#506869" >在线浊度与完整性</text>
+<polyline points="366.00,1044.00 411.00,1044.00" fill="none" stroke="#183f42" stroke-width="4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="411.00,1044.00 399.85,1050.68 399.85,1037.32" fill="#183f42" stroke="#183f42" stroke-width="1"  stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="418.00" y="995.00" width="313.00" height="98.00" rx="7" fill="white" stroke="#39516c" stroke-width="2.5"/>
+<text x="574.50" y="1041.00" font-size="23" font-weight="700" text-anchor="middle" fill="#39516c" >颗粒活性炭</text>
+<text x="574.50" y="1071.00" font-size="18" font-weight="480" text-anchor="middle" fill="#506869" >压差与穿透监测</text>
+<polyline points="732.00,1044.00 777.00,1044.00" fill="none" stroke="#183f42" stroke-width="4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="777.00,1044.00 765.85,1050.68 765.85,1037.32" fill="#183f42" stroke="#183f42" stroke-width="1"  stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="785.00" y="995.00" width="313.00" height="98.00" rx="7" fill="white" stroke="#007b70" stroke-width="2.5"/>
+<text x="941.50" y="1041.00" font-size="23" font-weight="700" text-anchor="middle" fill="#007b70" >UV 与接触消毒</text>
+<text x="941.50" y="1071.00" font-size="18" font-weight="480" text-anchor="middle" fill="#506869" >接触格 12 m³</text>
+<polyline points="1099.00,1044.00 1144.00,1044.00" fill="none" stroke="#183f42" stroke-width="4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1144.00,1044.00 1132.85,1050.68 1132.85,1037.32" fill="#183f42" stroke="#183f42" stroke-width="1"  stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1151.00" y="995.00" width="313.00" height="98.00" rx="7" fill="white" stroke="#007b70" stroke-width="2.5"/>
+<text x="1307.50" y="1041.00" font-size="23" font-weight="700" text-anchor="middle" fill="#007b70" >末端验水</text>
+<text x="1307.50" y="1071.00" font-size="18" font-weight="480" text-anchor="middle" fill="#506869" >按用途分别放行</text>
+<polyline points="1465.00,1044.00 1510.00,1044.00" fill="none" stroke="#183f42" stroke-width="4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1510.00,1044.00 1498.85,1050.68 1498.85,1037.32" fill="#183f42" stroke="#183f42" stroke-width="1"  stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1517.00" y="995.00" width="313.00" height="98.00" rx="7" fill="white" stroke="#146f9f" stroke-width="2.5"/>
+<text x="1673.50" y="1041.00" font-size="23" font-weight="700" text-anchor="middle" fill="#146f9f" >回用或尾水</text>
+<text x="1673.50" y="1071.00" font-size="18" font-weight="480" text-anchor="middle" fill="#506869" >独立取样与阀门</text>
+<polyline points="1308.00,1093.00 1308.00,1144.00 188.00,1144.00" fill="none" stroke="#bd4936" stroke-width="4" stroke-dasharray="10 6" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="188.00,1144.00 199.15,1137.32 199.15,1150.68" fill="#bd4936" stroke="#bd4936" stroke-width="1"  stroke-linejoin="round" stroke-linecap="round"/>
+<text x="168.00" y="1151.00" font-size="20" font-weight="700" text-anchor="end" fill="#bd4936" >回厂头</text>
+<text x="745.00" y="1151.00" font-size="20" font-weight="600" text-anchor="middle" fill="#bd4936" stroke="#f5f5ef" stroke-width="6" paint-order="stroke" stroke-linejoin="round">拒收槽 80 m³   /   查因后限流回厂头再处理，禁止直接回抽吸泵</text>
+<rect x="49.00" y="1192.00" width="573.00" height="260.00" rx="9" fill="white" stroke="#cddbd4" stroke-width="1.6"/>
+<rect x="49.00" y="1210.00" width="6.00" height="32.00" rx="0" fill="#146f9f" stroke="none" stroke-width="1"/>
+<text x="72.00" y="1235.00" font-size="26" font-weight="700" text-anchor="start" fill="#146f9f" >膜列核算</text>
+<text x="72.00" y="1277.00" font-size="21" font-weight="450" text-anchor="start" fill="#183f42" >3 × 900 m²，净通量按 10 L/(m²·h)。</text>
+<text x="72.00" y="1312.00" font-size="21" font-weight="450" text-anchor="start" fill="#183f42" >两列日净产水 432 m³，厂额 400 m³。</text>
+<text x="72.00" y="1347.00" font-size="21" font-weight="450" text-anchor="start" fill="#183f42" >降到 8 时只有 345.6 m³/d，暂停排池。</text>
+<text x="72.00" y="1382.00" font-size="21" font-weight="450" text-anchor="start" fill="#183f42" >单列可离线，不代表整池可停。</text>
+<rect x="661.00" y="1192.00" width="575.00" height="260.00" rx="9" fill="white" stroke="#cddbd4" stroke-width="1.6"/>
+<rect x="661.00" y="1210.00" width="6.00" height="32.00" rx="0" fill="#007b70" stroke="none" stroke-width="1"/>
+<text x="684.00" y="1235.00" font-size="26" font-weight="700" text-anchor="start" fill="#007b70" >调蓄与检漏</text>
+<text x="684.00" y="1277.00" font-size="21" font-weight="450" text-anchor="start" fill="#183f42" >均衡池常态留约一半空容。</text>
+<text x="684.00" y="1312.00" font-size="21" font-weight="450" text-anchor="start" fill="#183f42" >膜压差异常切备用列，单收化洗废液。</text>
+<text x="684.00" y="1347.00" font-size="21" font-weight="450" text-anchor="start" fill="#183f42" >总有效 755.76 m³，未扣设备置换。</text>
+<text x="684.00" y="1382.00" font-size="21" font-weight="450" text-anchor="start" fill="#183f42" >鼓风管与抽吸管各自设关断与备用。</text>
+<rect x="1275.00" y="1192.00" width="576.00" height="260.00" rx="9" fill="white" stroke="#cddbd4" stroke-width="1.6"/>
+<rect x="1275.00" y="1210.00" width="6.00" height="32.00" rx="0" fill="#a06008" stroke="none" stroke-width="1"/>
+<text x="1298.00" y="1235.00" font-size="26" font-weight="700" text-anchor="start" fill="#a06008" >泥与磷分开计</text>
+<text x="1298.00" y="1277.00" font-size="21" font-weight="450" text-anchor="start" fill="#183f42" >源分黑水另设结晶支路，母液回厂头。</text>
+<text x="1298.00" y="1312.00" font-size="21" font-weight="450" text-anchor="start" fill="#183f42" >生活剩余泥独立浓缩、脱水、称量。</text>
+<text x="1298.00" y="1347.00" font-size="21" font-weight="450" text-anchor="start" fill="#183f42" >金属泥、医疗污泥禁入回肥线。</text>
+<text x="1298.00" y="1382.00" font-size="21" font-weight="450" text-anchor="start" fill="#183f42" >处理性能以低温和峰时试验为准。</text>
+<polyline points="42.00,1488.00 1858.00,1488.00" fill="none" stroke="#acbfb9" stroke-width="2"  stroke-linejoin="round" stroke-linecap="round"/>
+<text x="44.00" y="1526.00" font-size="19" font-weight="500" text-anchor="start" fill="#506869" >按工作区表 3 的池体外廓复算。壁厚 0.30 m，宽度方向净宽 13.4 m。机电设备夸大示意。</text>
+<text x="1856.00" y="1526.00" font-size="18" font-weight="650" text-anchor="end" fill="#183f42" >方案设计     /     非施工图</text>
+</svg>

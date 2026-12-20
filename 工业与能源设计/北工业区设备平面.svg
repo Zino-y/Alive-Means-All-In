@@ -1,0 +1,241 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1740" height="1360" viewBox="0 0 1740 1360" role="img" aria-labelledby="doc-title doc-desc"><title id="doc-title">北工业区设备平面</title><desc id="doc-desc">北区工业设备位置、四口地热井及能源舱、屋面聚光阵列和地下仓储。</desc>
+<defs><pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#bfc9c4" stroke-width=".6"/></pattern><pattern id="walk" width="7" height="7" patternUnits="userSpaceOnUse"><path d="M0 7L7 0" stroke="#9aa9a2" stroke-width="1"/></pattern></defs>
+<rect x="0.00" y="0.00" width="1740.00" height="1360.00" rx="0" fill="#f8f7f2" stroke="none" stroke-width="1"/>
+<rect x="0.00" y="0.00" width="1740.00" height="116.00" rx="0" fill="#173c3a" stroke="none" stroke-width="1"/>
+<text x="42.00" y="34.00" fill="#a4d2bc" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="17" font-weight="600" text-anchor="start">百万立方  /  活着就满组     ·     工业与能源设计</text>
+<text x="40.00" y="88.00" fill="white" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="41" font-weight="700" text-anchor="start">北工业区　设备平面</text>
+<text x="1700.00" y="52.00" fill="#e1bb75" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="25" font-weight="700" text-anchor="end">I 02   /   岸基版</text>
+<text x="1700.00" y="89.00" fill="#e2ede7" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="16" font-weight="400" text-anchor="end">城市平面图 北侧蓝块  ·  本地坐标，单位 m</text>
+<text x="60.00" y="164.00" fill="#203a36" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="22" font-weight="700" text-anchor="start">首层  /  原料、热加工、能源装备与仪器</text>
+<rect x="65.00" y="220.20" width="988.80" height="473.80" rx="0" fill="#f1f3ea" stroke="#527065" stroke-width="2"/>
+<line x1="65.00" y1="220.20" x2="65.00" y2="694.00" stroke="#ced5c9" stroke-width="0.9" stroke-dasharray="4 5"/>
+<text x="65.00" y="711.00" fill="#597169" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="12" font-weight="400" text-anchor="middle">0</text>
+<line x1="168.00" y1="220.20" x2="168.00" y2="694.00" stroke="#ced5c9" stroke-width="0.9" stroke-dasharray="4 5"/>
+<text x="168.00" y="711.00" fill="#597169" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="12" font-weight="400" text-anchor="middle">20</text>
+<line x1="271.00" y1="220.20" x2="271.00" y2="694.00" stroke="#ced5c9" stroke-width="0.9" stroke-dasharray="4 5"/>
+<text x="271.00" y="711.00" fill="#597169" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="12" font-weight="400" text-anchor="middle">40</text>
+<line x1="374.00" y1="220.20" x2="374.00" y2="694.00" stroke="#ced5c9" stroke-width="0.9" stroke-dasharray="4 5"/>
+<text x="374.00" y="711.00" fill="#597169" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="12" font-weight="400" text-anchor="middle">60</text>
+<line x1="477.00" y1="220.20" x2="477.00" y2="694.00" stroke="#ced5c9" stroke-width="0.9" stroke-dasharray="4 5"/>
+<text x="477.00" y="711.00" fill="#597169" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="12" font-weight="400" text-anchor="middle">80</text>
+<line x1="580.00" y1="220.20" x2="580.00" y2="694.00" stroke="#ced5c9" stroke-width="0.9" stroke-dasharray="4 5"/>
+<text x="580.00" y="711.00" fill="#597169" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="12" font-weight="400" text-anchor="middle">100</text>
+<line x1="683.00" y1="220.20" x2="683.00" y2="694.00" stroke="#ced5c9" stroke-width="0.9" stroke-dasharray="4 5"/>
+<text x="683.00" y="711.00" fill="#597169" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="12" font-weight="400" text-anchor="middle">120</text>
+<line x1="786.00" y1="220.20" x2="786.00" y2="694.00" stroke="#ced5c9" stroke-width="0.9" stroke-dasharray="4 5"/>
+<text x="786.00" y="711.00" fill="#597169" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="12" font-weight="400" text-anchor="middle">140</text>
+<line x1="889.00" y1="220.20" x2="889.00" y2="694.00" stroke="#ced5c9" stroke-width="0.9" stroke-dasharray="4 5"/>
+<text x="889.00" y="711.00" fill="#597169" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="12" font-weight="400" text-anchor="middle">160</text>
+<line x1="992.00" y1="220.20" x2="992.00" y2="694.00" stroke="#ced5c9" stroke-width="0.9" stroke-dasharray="4 5"/>
+<text x="992.00" y="711.00" fill="#597169" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="12" font-weight="400" text-anchor="middle">180</text>
+<line x1="65.00" y1="694.00" x2="1053.80" y2="694.00" stroke="#ced5c9" stroke-width="0.9" stroke-dasharray="4 5"/>
+<text x="58.00" y="698.00" fill="#597169" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="12" font-weight="400" text-anchor="end">0</text>
+<line x1="65.00" y1="591.00" x2="1053.80" y2="591.00" stroke="#ced5c9" stroke-width="0.9" stroke-dasharray="4 5"/>
+<text x="58.00" y="595.00" fill="#597169" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="12" font-weight="400" text-anchor="end">20</text>
+<line x1="65.00" y1="488.00" x2="1053.80" y2="488.00" stroke="#ced5c9" stroke-width="0.9" stroke-dasharray="4 5"/>
+<text x="58.00" y="492.00" fill="#597169" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="12" font-weight="400" text-anchor="end">40</text>
+<line x1="65.00" y1="385.00" x2="1053.80" y2="385.00" stroke="#ced5c9" stroke-width="0.9" stroke-dasharray="4 5"/>
+<text x="58.00" y="389.00" fill="#597169" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="12" font-weight="400" text-anchor="end">60</text>
+<line x1="65.00" y1="282.00" x2="1053.80" y2="282.00" stroke="#ced5c9" stroke-width="0.9" stroke-dasharray="4 5"/>
+<text x="58.00" y="286.00" fill="#597169" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="12" font-weight="400" text-anchor="end">80</text>
+<text x="1055.80" y="728.00" fill="#597169" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="13" font-weight="500" text-anchor="end">E / m</text>
+<text x="55.00" y="213.20" fill="#203a36" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="15" font-weight="700" text-anchor="end">N ↑</text>
+<rect x="65.00" y="529.20" width="746.75" height="20.60" rx="0" fill="url(#walk)" stroke="none" stroke-width="1"/>
+<rect x="791.15" y="549.80" width="20.60" height="66.95" rx="0" fill="url(#walk)" stroke="none" stroke-width="1"/>
+<rect x="791.15" y="611.60" width="262.65" height="20.60" rx="0" fill="url(#walk)" stroke="none" stroke-width="1"/>
+<rect x="662.40" y="220.20" width="25.75" height="473.80" rx="0" fill="url(#walk)" stroke="none" stroke-width="1"/>
+<rect x="95.90" y="354.10" width="257.50" height="154.50" rx="0" fill="#f6dfc7" stroke="#915420" stroke-width="1.8"/>
+<text x="98.47" y="350.10" fill="#915420" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="13" font-weight="650" text-anchor="start">N1 材料再生</text>
+<rect x="368.85" y="405.60" width="77.25" height="103.00" rx="0" fill="#f6dfc7" stroke="#915420" stroke-width="1.8"/>
+<text x="371.43" y="401.60" fill="#915420" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="13" font-weight="650" text-anchor="start">N2 聚合物再生</text>
+<rect x="95.90" y="560.10" width="257.50" height="103.00" rx="0" fill="#e4e0d6" stroke="#5f594e" stroke-width="1.8"/>
+<text x="98.47" y="556.10" fill="#5f594e" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="13" font-weight="650" text-anchor="start">N3 石材与胶结</text>
+<rect x="446.10" y="297.45" width="206.00" height="77.25" rx="0" fill="#f6e8ba" stroke="#826625" stroke-width="1.8"/>
+<text x="448.68" y="293.45" fill="#826625" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="13" font-weight="650" text-anchor="start">N4 能源装备</text>
+<rect x="827.20" y="477.70" width="128.75" height="103.00" rx="0" fill="#e7dfef" stroke="#6b4e80" stroke-width="1.8"/>
+<text x="829.78" y="473.70" fill="#6b4e80" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="13" font-weight="650" text-anchor="start">N5 仪器与电子</text>
+<rect x="384.30" y="611.60" width="51.50" height="51.50" rx="0" fill="#cfe9df" stroke="#2a6553" stroke-width="1.8"/>
+<text x="386.88" y="607.60" fill="#2a6553" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="13" font-weight="650" text-anchor="start">N6 封闭热解间</text>
+<rect x="116.50" y="467.40" width="30.90" height="20.60" rx="0" fill="#fffcf5" stroke="#915420" stroke-width="1.2"/>
+<text x="131.95" y="482.12" fill="#915420" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="13" font-weight="700" text-anchor="middle">01</text>
+<rect x="168.00" y="467.40" width="30.90" height="20.60" rx="0" fill="#fffcf5" stroke="#915420" stroke-width="1.2"/>
+<text x="183.45" y="482.12" fill="#915420" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="13" font-weight="700" text-anchor="middle">02</text>
+<rect x="119.08" y="387.57" width="46.35" height="25.75" rx="0" fill="#fffcf5" stroke="#915420" stroke-width="1.2"/>
+<text x="142.25" y="404.87" fill="#915420" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="13" font-weight="700" text-anchor="middle">03</text>
+<rect x="196.33" y="387.57" width="36.05" height="25.75" rx="0" fill="#fffcf5" stroke="#915420" stroke-width="1.2"/>
+<text x="214.35" y="404.87" fill="#915420" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="13" font-weight="700" text-anchor="middle">04</text>
+<rect x="265.85" y="387.57" width="41.20" height="25.75" rx="0" fill="#fffcf5" stroke="#915420" stroke-width="1.2"/>
+<text x="286.45" y="404.87" fill="#915420" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="13" font-weight="700" text-anchor="middle">05</text>
+<rect x="384.30" y="433.92" width="41.20" height="46.35" rx="0" fill="#fffcf5" stroke="#915420" stroke-width="1.2"/>
+<text x="404.90" y="461.52" fill="#915420" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="13" font-weight="700" text-anchor="middle">06</text>
+<rect x="111.35" y="601.30" width="41.20" height="30.90" rx="0" fill="#fffcf5" stroke="#5f594e" stroke-width="1.2"/>
+<text x="131.95" y="621.17" fill="#5f594e" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="13" font-weight="700" text-anchor="middle">07</text>
+<rect x="178.30" y="603.88" width="30.90" height="25.75" rx="0" fill="#fffcf5" stroke="#5f594e" stroke-width="1.2"/>
+<text x="193.75" y="621.17" fill="#5f594e" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="13" font-weight="700" text-anchor="middle">08</text>
+<rect x="240.10" y="603.88" width="30.90" height="25.75" rx="0" fill="#fffcf5" stroke="#5f594e" stroke-width="1.2"/>
+<text x="255.55" y="621.17" fill="#5f594e" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="13" font-weight="700" text-anchor="middle">09</text>
+<rect x="299.33" y="601.30" width="36.05" height="30.90" rx="0" fill="#fffcf5" stroke="#5f594e" stroke-width="1.2"/>
+<text x="317.35" y="621.17" fill="#5f594e" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="13" font-weight="700" text-anchor="middle">10</text>
+<rect x="397.18" y="624.48" width="25.75" height="25.75" rx="0" fill="#fffcf5" stroke="#2a6553" stroke-width="1.2"/>
+<text x="410.05" y="641.77" fill="#2a6553" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="13" font-weight="700" text-anchor="middle">22</text>
+<rect x="847.80" y="516.33" width="30.90" height="25.75" rx="0" fill="#fffcf5" stroke="#6b4e80" stroke-width="1.2"/>
+<text x="863.25" y="533.62" fill="#6b4e80" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="13" font-weight="700" text-anchor="middle">25</text>
+<rect x="904.45" y="516.33" width="30.90" height="25.75" rx="0" fill="#fffcf5" stroke="#6b4e80" stroke-width="1.2"/>
+<text x="919.90" y="533.62" fill="#6b4e80" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="13" font-weight="700" text-anchor="middle">26</text>
+<rect x="458.98" y="320.62" width="46.35" height="36.05" rx="0" fill="#fffcf5" stroke="#826625" stroke-width="1.2"/>
+<text x="482.15" y="343.07" fill="#826625" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="13" font-weight="700" text-anchor="middle">27</text>
+<rect x="523.35" y="318.05" width="41.20" height="41.20" rx="0" fill="#fffcf5" stroke="#826625" stroke-width="1.2"/>
+<text x="543.95" y="343.07" fill="#826625" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="13" font-weight="700" text-anchor="middle">28</text>
+<rect x="582.58" y="323.20" width="25.75" height="30.90" rx="0" fill="#fffcf5" stroke="#826625" stroke-width="1.2"/>
+<text x="595.45" y="343.07" fill="#826625" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="13" font-weight="700" text-anchor="middle">29</text>
+<rect x="618.62" y="323.20" width="25.75" height="30.90" rx="0" fill="#fffcf5" stroke="#826625" stroke-width="1.2"/>
+<text x="631.50" y="343.07" fill="#826625" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="13" font-weight="700" text-anchor="middle">30</text>
+<rect x="289.02" y="467.40" width="36.05" height="20.60" rx="0" fill="#fffcf5" stroke="#915420" stroke-width="1.2"/>
+<text x="307.05" y="481.44" fill="#915420" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="11" font-weight="700" text-anchor="middle">R1</text>
+<rect x="229.80" y="467.40" width="30.90" height="20.60" rx="0" fill="#fffcf5" stroke="#915420" stroke-width="1.2"/>
+<text x="245.25" y="481.44" fill="#915420" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="11" font-weight="700" text-anchor="middle">R2</text>
+<rect x="904.45" y="552.38" width="30.90" height="15.45" rx="0" fill="#fffcf5" stroke="#6b4e80" stroke-width="1.2"/>
+<text x="919.90" y="563.84" fill="#6b4e80" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="11" font-weight="700" text-anchor="middle">J1</text>
+<rect x="386.88" y="485.42" width="36.05" height="15.45" rx="0" fill="#fffcf5" stroke="#915420" stroke-width="1.2"/>
+<text x="404.90" y="496.89" fill="#915420" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="11" font-weight="700" text-anchor="middle">S1</text>
+<rect x="229.80" y="431.35" width="30.90" height="20.60" rx="0" fill="#fffcf5" stroke="#915420" stroke-width="1.2"/>
+<text x="245.25" y="445.39" fill="#915420" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="11" font-weight="700" text-anchor="middle">R3</text>
+<rect x="469.28" y="359.25" width="36.05" height="10.30" rx="0" fill="#fffcf5" stroke="#826625" stroke-width="1.2"/>
+<text x="487.30" y="368.14" fill="#826625" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="11" font-weight="700" text-anchor="middle">A1s</text>
+<rect x="840.08" y="552.38" width="25.75" height="15.45" rx="0" fill="#fffcf5" stroke="#6b4e80" stroke-width="1.2"/>
+<text x="852.95" y="563.84" fill="#6b4e80" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="11" font-weight="700" text-anchor="middle">E1</text>
+<rect x="775.70" y="642.50" width="30.90" height="30.90" rx="0" fill="#f8f1dc" stroke="#8b7141" stroke-width="1.4"/>
+<text x="791.15" y="661.95" fill="#6a562d" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="11" font-weight="700" text-anchor="middle">H2B</text>
+<rect x="961.10" y="642.50" width="30.90" height="30.90" rx="0" fill="#f8f1dc" stroke="#8b7141" stroke-width="1.4"/>
+<text x="976.55" y="661.95" fill="#6a562d" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="11" font-weight="700" text-anchor="middle">O2B</text>
+<text x="101.05" y="276.85" fill="#597169" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="14" font-weight="400" text-anchor="start">北缘检修、回炉料周转</text>
+<text x="708.75" y="457.10" fill="#597169" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="14" font-weight="400" text-anchor="start">隔振净区</text>
+<text x="698.45" y="678.55" fill="#597169" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="14" font-weight="400" text-anchor="start">南侧接市政道路</text>
+<text x="466.70" y="488.00" fill="#597169" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="14" font-weight="400" text-anchor="start">设备吊装／运输</text>
+<text x="451.25" y="524.05" fill="#597169" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="14" font-weight="400" text-anchor="start">东西向通廊</text>
+<text x="65.00" y="746.00" fill="#597169" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="15" font-weight="400" text-anchor="start">原点为北区西南角。高温料由 R2 升降机接屋面焦点炉，金属坯冷却后运往西区。</text>
+<text x="1110.00" y="164.00" fill="#203a36" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="22" font-weight="700" text-anchor="start">设备索引</text>
+<text x="1110.00" y="220.00" fill="#203a36" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="17" font-weight="700" text-anchor="start">N1 材料再生</text>
+<text x="1110.00" y="242.00" fill="#597169" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="14" font-weight="400" text-anchor="start">01 分选　02 剪切　03 铸锭浇注</text>
+<text x="1110.00" y="262.00" fill="#597169" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="14" font-weight="400" text-anchor="start">04 氢还原　05 玻陶成型　R1/R3 烟尘处理　R2 升降</text>
+<text x="1110.00" y="301.00" fill="#203a36" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="17" font-weight="700" text-anchor="start">N2 聚合物</text>
+<text x="1110.00" y="323.00" fill="#597169" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="14" font-weight="400" text-anchor="start">06 解聚与再聚合　S1 溶剂回收</text>
+<text x="1110.00" y="343.00" fill="#597169" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="14" font-weight="400" text-anchor="start"/>
+<text x="1110.00" y="382.00" fill="#203a36" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="17" font-weight="700" text-anchor="start">N3 石材与胶结</text>
+<text x="1110.00" y="404.00" fill="#597169" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="14" font-weight="400" text-anchor="start">07 石锯　08 级配筛　09 混合机　10 热压机</text>
+<text x="1110.00" y="424.00" fill="#597169" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="14" font-weight="400" text-anchor="start"/>
+<text x="1110.00" y="463.00" fill="#203a36" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="17" font-weight="700" text-anchor="start">N4 能源装备</text>
+<text x="1110.00" y="485.00" fill="#597169" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="14" font-weight="400" text-anchor="start">27 总装试验　28 热化学制氢　29 工质净化</text>
+<text x="1110.00" y="505.00" fill="#597169" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="14" font-weight="400" text-anchor="start">30 储热介质整备　A1s 轴驱空分</text>
+<text x="1110.00" y="544.00" fill="#203a36" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="17" font-weight="700" text-anchor="start">N5 电子仪器</text>
+<text x="1110.00" y="566.00" fill="#597169" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="14" font-weight="400" text-anchor="start">25 板级返修　26 板卡标定　J1 独立新风</text>
+<text x="1110.00" y="586.00" fill="#597169" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="14" font-weight="400" text-anchor="start">E1 贵金属与电子残件柜</text>
+<text x="1110.00" y="625.00" fill="#203a36" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="17" font-weight="700" text-anchor="start">N6 热解间与厂外气柜</text>
+<text x="1110.00" y="647.00" fill="#597169" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="14" font-weight="400" text-anchor="start">22 密闭热解炉；H2B / O2B 为独立户外氢、氧柜</text>
+<text x="1110.00" y="667.00" fill="#597169" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="14" font-weight="400" text-anchor="start"/>
+<text x="62.00" y="817.00" fill="#203a36" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="22" font-weight="700" text-anchor="start">B1 公共能源舱  /  50 × 20 × 6 m</text>
+<rect x="72.00" y="908.00" width="500.00" height="200.00" rx="0" fill="#e2efeb" stroke="#466c63" stroke-width="2"/>
+<rect x="87.00" y="1063.00" width="30.00" height="30.00" rx="0" fill="#fffcf5" stroke="#286172" stroke-width="1.2"/>
+<text x="102.00" y="1082.08" fill="#286172" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="12" font-weight="700" text-anchor="middle">G1a</text>
+<rect x="147.00" y="1063.00" width="30.00" height="30.00" rx="0" fill="#fffcf5" stroke="#286172" stroke-width="1.2"/>
+<text x="162.00" y="1082.08" fill="#286172" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="12" font-weight="700" text-anchor="middle">G1b</text>
+<rect x="87.00" y="1003.00" width="30.00" height="30.00" rx="0" fill="#fffcf5" stroke="#286172" stroke-width="1.2"/>
+<text x="102.00" y="1022.08" fill="#286172" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="12" font-weight="700" text-anchor="middle">G2a</text>
+<rect x="147.00" y="1003.00" width="30.00" height="30.00" rx="0" fill="#fffcf5" stroke="#286172" stroke-width="1.2"/>
+<text x="162.00" y="1022.08" fill="#286172" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="12" font-weight="700" text-anchor="middle">G2b</text>
+<rect x="202.00" y="1043.00" width="60.00" height="50.00" rx="0" fill="#fffcf5" stroke="#286172" stroke-width="1.2"/>
+<text x="232.00" y="1072.08" fill="#286172" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="12" font-weight="700" text-anchor="middle">GT1</text>
+<rect x="202.00" y="943.00" width="60.00" height="50.00" rx="0" fill="#fffcf5" stroke="#286172" stroke-width="1.2"/>
+<text x="232.00" y="972.08" fill="#286172" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="12" font-weight="700" text-anchor="middle">GT2</text>
+<rect x="287.00" y="1048.00" width="50.00" height="40.00" rx="0" fill="#fffcf5" stroke="#286172" stroke-width="1.2"/>
+<text x="312.00" y="1072.08" fill="#286172" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="12" font-weight="700" text-anchor="middle">DG1</text>
+<rect x="287.00" y="948.00" width="50.00" height="40.00" rx="0" fill="#fffcf5" stroke="#286172" stroke-width="1.2"/>
+<text x="312.00" y="972.08" fill="#286172" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="12" font-weight="700" text-anchor="middle">DG2</text>
+<rect x="366.00" y="1051.00" width="52.00" height="50.00" rx="0" fill="#fffcf5" stroke="#286172" stroke-width="1.2"/>
+<text x="392.00" y="1080.08" fill="#286172" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="12" font-weight="700" text-anchor="middle">AC1</text>
+<rect x="366.00" y="988.00" width="52.00" height="50.00" rx="0" fill="#fffcf5" stroke="#286172" stroke-width="1.2"/>
+<text x="392.00" y="1017.08" fill="#286172" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="12" font-weight="700" text-anchor="middle">AC2</text>
+<rect x="366.00" y="925.00" width="52.00" height="50.00" rx="0" fill="#fffcf5" stroke="#286172" stroke-width="1.2"/>
+<text x="392.00" y="954.08" fill="#286172" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="12" font-weight="700" text-anchor="middle">AC3</text>
+<rect x="432.00" y="1033.00" width="110.00" height="70.00" rx="0" fill="#fffcf5" stroke="#286172" stroke-width="1.2"/>
+<text x="487.00" y="1072.08" fill="#286172" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="12" font-weight="700" text-anchor="middle">TS</text>
+<rect x="427.00" y="943.00" width="70.00" height="50.00" rx="0" fill="#fffcf5" stroke="#286172" stroke-width="1.2"/>
+<text x="462.00" y="972.08" fill="#286172" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="12" font-weight="700" text-anchor="middle">TC</text>
+<rect x="517.00" y="933.00" width="30.00" height="50.00" rx="0" fill="#fffcf5" stroke="#286172" stroke-width="1.2"/>
+<text x="532.00" y="962.08" fill="#286172" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="12" font-weight="700" text-anchor="middle">SC</text>
+<rect x="527.00" y="983.00" width="30.00" height="40.00" rx="0" fill="#fffcf5" stroke="#286172" stroke-width="1.2"/>
+<text x="542.00" y="1007.08" fill="#286172" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="12" font-weight="700" text-anchor="middle">FW</text>
+<rect x="85.50" y="930.50" width="43.00" height="45.00" rx="0" fill="#fffcf5" stroke="#286172" stroke-width="1.2"/>
+<text x="107.00" y="957.08" fill="#286172" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="12" font-weight="700" text-anchor="middle">BA1</text>
+<rect x="145.50" y="930.50" width="43.00" height="45.00" rx="0" fill="#fffcf5" stroke="#286172" stroke-width="1.2"/>
+<text x="167.00" y="957.08" fill="#286172" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="12" font-weight="700" text-anchor="middle">BA2</text>
+<rect x="277.00" y="1003.00" width="50.00" height="30.00" rx="0" fill="#fffcf5" stroke="#286172" stroke-width="1.2"/>
+<text x="302.00" y="1022.08" fill="#286172" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="12" font-weight="700" text-anchor="middle">HP</text>
+<rect x="452.00" y="998.00" width="50.00" height="30.00" rx="0" fill="#fffcf5" stroke="#286172" stroke-width="1.2"/>
+<text x="477.00" y="1017.08" fill="#286172" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="12" font-weight="700" text-anchor="middle">HX</text>
+<text x="72.00" y="1140.00" fill="#203a36" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="15" font-weight="400" text-anchor="start">G1a/b、G2a/b 生产／回注井；GT1/2 闪蒸二元轴机</text>
+<text x="72.00" y="1167.00" fill="#203a36" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="15" font-weight="400" text-anchor="start">DG1/2 发电机；AC1–3 吸收机；TS / TC 储热罐</text>
+<text x="72.00" y="1194.00" fill="#203a36" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="15" font-weight="400" text-anchor="start">SC 备用热机；FW 飞轮；BA1/2 储气；HP 液压泵；HX 换热。</text>
+<text x="640.00" y="817.00" fill="#203a36" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="22" font-weight="700" text-anchor="start">屋面  /  40 台碟式聚光镜</text>
+<rect x="648.00" y="853.80" width="451.20" height="216.20" rx="0" fill="#f4f1e6" stroke="#b6c6bd" stroke-width="1"/>
+<rect x="659.75" y="872.60" width="300.80" height="188.00" rx="0" fill="#f3d78e" stroke="#68796d" stroke-width="1"/>
+<rect x="972.30" y="882.00" width="117.50" height="141.00" rx="0" fill="#bcd1e5" stroke="#68796d" stroke-width="1"/>
+<text x="1031.05" y="952.50" fill="#203a36" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="15" font-weight="650" text-anchor="middle">V1</text>
+<circle cx="678.55" cy="1041.80" r="14.10" fill="#fff7d0" stroke="#ab842c" stroke-width="1"/>
+<circle cx="716.15" cy="1041.80" r="14.10" fill="#fff7d0" stroke="#ab842c" stroke-width="1"/>
+<circle cx="753.75" cy="1041.80" r="14.10" fill="#fff7d0" stroke="#ab842c" stroke-width="1"/>
+<circle cx="791.35" cy="1041.80" r="14.10" fill="#fff7d0" stroke="#ab842c" stroke-width="1"/>
+<circle cx="828.95" cy="1041.80" r="14.10" fill="#fff7d0" stroke="#ab842c" stroke-width="1"/>
+<circle cx="866.55" cy="1041.80" r="14.10" fill="#fff7d0" stroke="#ab842c" stroke-width="1"/>
+<circle cx="904.15" cy="1041.80" r="14.10" fill="#f7ba71" stroke="#ab842c" stroke-width="1"/>
+<circle cx="941.75" cy="1041.80" r="14.10" fill="#f7ba71" stroke="#ab842c" stroke-width="1"/>
+<circle cx="678.55" cy="1004.20" r="14.10" fill="#fff7d0" stroke="#ab842c" stroke-width="1"/>
+<circle cx="716.15" cy="1004.20" r="14.10" fill="#fff7d0" stroke="#ab842c" stroke-width="1"/>
+<circle cx="753.75" cy="1004.20" r="14.10" fill="#fff7d0" stroke="#ab842c" stroke-width="1"/>
+<circle cx="791.35" cy="1004.20" r="14.10" fill="#fff7d0" stroke="#ab842c" stroke-width="1"/>
+<circle cx="828.95" cy="1004.20" r="14.10" fill="#fff7d0" stroke="#ab842c" stroke-width="1"/>
+<circle cx="866.55" cy="1004.20" r="14.10" fill="#fff7d0" stroke="#ab842c" stroke-width="1"/>
+<circle cx="904.15" cy="1004.20" r="14.10" fill="#f7ba71" stroke="#ab842c" stroke-width="1"/>
+<circle cx="941.75" cy="1004.20" r="14.10" fill="#f7ba71" stroke="#ab842c" stroke-width="1"/>
+<circle cx="678.55" cy="966.60" r="14.10" fill="#fff7d0" stroke="#ab842c" stroke-width="1"/>
+<circle cx="716.15" cy="966.60" r="14.10" fill="#fff7d0" stroke="#ab842c" stroke-width="1"/>
+<circle cx="753.75" cy="966.60" r="14.10" fill="#fff7d0" stroke="#ab842c" stroke-width="1"/>
+<circle cx="791.35" cy="966.60" r="14.10" fill="#fff7d0" stroke="#ab842c" stroke-width="1"/>
+<circle cx="828.95" cy="966.60" r="14.10" fill="#fff7d0" stroke="#ab842c" stroke-width="1"/>
+<circle cx="866.55" cy="966.60" r="14.10" fill="#fff7d0" stroke="#ab842c" stroke-width="1"/>
+<circle cx="904.15" cy="966.60" r="14.10" fill="#f7ba71" stroke="#ab842c" stroke-width="1"/>
+<circle cx="941.75" cy="966.60" r="14.10" fill="#f7ba71" stroke="#ab842c" stroke-width="1"/>
+<circle cx="678.55" cy="929.00" r="14.10" fill="#fff7d0" stroke="#ab842c" stroke-width="1"/>
+<circle cx="716.15" cy="929.00" r="14.10" fill="#fff7d0" stroke="#ab842c" stroke-width="1"/>
+<circle cx="753.75" cy="929.00" r="14.10" fill="#fff7d0" stroke="#ab842c" stroke-width="1"/>
+<circle cx="791.35" cy="929.00" r="14.10" fill="#fff7d0" stroke="#ab842c" stroke-width="1"/>
+<circle cx="828.95" cy="929.00" r="14.10" fill="#fff7d0" stroke="#ab842c" stroke-width="1"/>
+<circle cx="866.55" cy="929.00" r="14.10" fill="#fff7d0" stroke="#ab842c" stroke-width="1"/>
+<circle cx="904.15" cy="929.00" r="14.10" fill="#f7ba71" stroke="#ab842c" stroke-width="1"/>
+<circle cx="941.75" cy="929.00" r="14.10" fill="#f7ba71" stroke="#ab842c" stroke-width="1"/>
+<circle cx="678.55" cy="891.40" r="14.10" fill="#fff7d0" stroke="#ab842c" stroke-width="1"/>
+<circle cx="716.15" cy="891.40" r="14.10" fill="#fff7d0" stroke="#ab842c" stroke-width="1"/>
+<circle cx="753.75" cy="891.40" r="14.10" fill="#fff7d0" stroke="#ab842c" stroke-width="1"/>
+<circle cx="791.35" cy="891.40" r="14.10" fill="#fff7d0" stroke="#ab842c" stroke-width="1"/>
+<circle cx="828.95" cy="891.40" r="14.10" fill="#fff7d0" stroke="#ab842c" stroke-width="1"/>
+<circle cx="866.55" cy="891.40" r="14.10" fill="#fff7d0" stroke="#ab842c" stroke-width="1"/>
+<circle cx="904.15" cy="891.40" r="14.10" fill="#f7ba71" stroke="#ab842c" stroke-width="1"/>
+<circle cx="941.75" cy="891.40" r="14.10" fill="#f7ba71" stroke="#ab842c" stroke-width="1"/>
+<circle cx="965.25" cy="867.90" r="7.05" fill="#397a7f" stroke="white" stroke-width="1"/>
+<circle cx="1042.80" cy="867.90" r="7.05" fill="#397a7f" stroke="white" stroke-width="1"/>
+<text x="650.00" y="1111.00" fill="#597169" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="15" font-weight="400" text-anchor="start">西侧 8 列 × 5 行，镜径 12 m，中心距 16 m。</text>
+<text x="650.00" y="1140.00" fill="#597169" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="15" font-weight="400" text-anchor="start">橙色 10 台供制氢；另 30 台供熔炼等高温工序。</text>
+<text x="1190.00" y="817.00" fill="#203a36" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="22" font-weight="700" text-anchor="start">B1 / 北库</text>
+<rect x="1194.00" y="894.00" width="400.00" height="200.00" rx="0" fill="#e1e6e1" stroke="#788a83" stroke-width="1.5"/>
+<rect x="1194.00" y="894.00" width="200.00" height="200.00" rx="0" fill="none" stroke="#788a83" stroke-width="1"/>
+<text x="1294.00" y="998.00" fill="#203a36" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="13" font-weight="500" text-anchor="middle">金属及重件</text>
+<rect x="1394.00" y="894.00" width="100.00" height="200.00" rx="0" fill="none" stroke="#788a83" stroke-width="1"/>
+<text x="1444.00" y="998.00" fill="#203a36" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="13" font-weight="500" text-anchor="middle">岩材与工装</text>
+<rect x="1494.00" y="894.00" width="100.00" height="200.00" rx="0" fill="none" stroke="#788a83" stroke-width="1"/>
+<text x="1544.00" y="998.00" fill="#203a36" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="13" font-weight="500" text-anchor="middle">仪器与介质</text>
+<text x="1193.00" y="1130.00" fill="#597169" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="15" font-weight="400" text-anchor="start">100 × 50 × 6 m = 30,000 m³</text>
+<text x="1193.00" y="1159.00" fill="#597169" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="15" font-weight="400" text-anchor="start">地面坐标 (8,36) 至 (108,86)</text>
+<text x="65.00" y="1260.00" fill="#203a36" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="17" font-weight="400" text-anchor="start">首层岩石和热解车间共用外侧卸料通道。仪器间设独立洁净进风、气闸和隔振基础，试车安排在白天。</text>
+<line x1="35.00" y1="1310.00" x2="1705.00" y2="1310.00" stroke="#b6c6bd" stroke-width="1"/>
+<text x="40.00" y="1339.00" fill="#597169" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="16" font-weight="400" text-anchor="start">制图依据　Environment 城市图、工 1.3–1.10、能源 1.4、3.1、3.3。井口之间的距离只表示能源舱接口，井下采用分向井轨迹。</text></svg>

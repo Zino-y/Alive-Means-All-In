@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1900" height="1550" viewBox="0 0 1900 1550" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif"><title>一件货从哪里来，在哪里换手</title><desc>农业 V1.5   /   330 个发运日    ·    不同重量基准分行</desc><defs><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.3" fill="#c9d4ca"/></pattern></defs>
+<rect x="0.00" y="0.00" width="1900.00" height="1550.00" rx="0" fill="#f5f5ef" stroke="none" stroke-width="1"/>
+<rect x="0.00" y="0.00" width="1900.00" height="144.00" rx="0" fill="#183f42" stroke="none" stroke-width="1"/>
+<text x="44.00" y="42.00" font-size="19" font-weight="550" text-anchor="start" fill="#acded2" >活着就满组    /    胶州湾口    +    百万立方                              2 500 人     ·     岸基方案     /     2026.12</text>
+<text x="42.00" y="107.00" font-size="47" font-weight="720" text-anchor="start" fill="white" >一件货从哪里来，在哪里换手</text>
+<text x="1855.00" y="54.00" font-size="26" font-weight="700" text-anchor="end" fill="#ffcf80" >T 02    /    交接图</text>
+<text x="1855.00" y="108.00" font-size="21" font-weight="450" text-anchor="end" fill="#f4f9f2" >农业 V1.5   /   330 个发运日    ·    不同重量基准分行</text>
+<rect x="42.00" y="181.00" width="1816.00" height="180.00" rx="7" fill="white" stroke="#d7ded4" stroke-width="1"/>
+<text x="62.00" y="221.00" font-size="24" font-weight="700" text-anchor="start" fill="#007b70" >01   干货    ·    常温净箱</text>
+<rect x="65.00" y="243.00" width="321.00" height="91.00" rx="7" fill="white" stroke="#007b70" stroke-width="2.5"/>
+<text x="225.50" y="285.50" font-size="23" font-weight="700" text-anchor="middle" fill="#007b70" >A1 成品仓</text>
+<text x="225.50" y="315.50" font-size="18" font-weight="480" text-anchor="middle" fill="#506869" >397.7 t/a</text>
+<polyline points="387.00,286.00 423.00,286.00" fill="none" stroke="#007b70" stroke-width="4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="423.00,286.00 412.71,292.17 412.71,279.83" fill="#007b70" stroke="#007b70" stroke-width="1"  stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="427.00" y="243.00" width="321.00" height="91.00" rx="7" fill="white" stroke="#007b70" stroke-width="2.5"/>
+<text x="587.50" y="285.50" font-size="23" font-weight="700" text-anchor="middle" fill="#007b70" >T1 过磅</text>
+<text x="587.50" y="315.50" font-size="18" font-weight="480" text-anchor="middle" fill="#506869" >101 → 102 → 103</text>
+<polyline points="749.00,286.00 785.00,286.00" fill="none" stroke="#007b70" stroke-width="4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="785.00,286.00 774.71,292.17 774.71,279.83" fill="#007b70" stroke="#007b70" stroke-width="1"  stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="789.00" y="243.00" width="321.00" height="91.00" rx="7" fill="white" stroke="#007b70" stroke-width="2.5"/>
+<text x="949.50" y="285.50" font-size="23" font-weight="700" text-anchor="middle" fill="#007b70" >104 分拣</text>
+<text x="949.50" y="315.50" font-size="18" font-weight="480" text-anchor="middle" fill="#506869" >105 淀粉 / 106 蛋白 / 107 油</text>
+<polyline points="1111.00,286.00 1147.00,286.00" fill="none" stroke="#007b70" stroke-width="4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1147.00,286.00 1136.71,292.17 1136.71,279.83" fill="#007b70" stroke="#007b70" stroke-width="1"  stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1151.00" y="243.00" width="321.00" height="91.00" rx="7" fill="white" stroke="#007b70" stroke-width="2.5"/>
+<text x="1311.50" y="285.50" font-size="23" font-weight="700" text-anchor="middle" fill="#007b70" >108 主送 · 109 备用</text>
+<text x="1311.50" y="315.50" font-size="18" font-weight="480" text-anchor="middle" fill="#506869" >L1 四班，L2 西段</text>
+<polyline points="1473.00,286.00 1509.00,286.00" fill="none" stroke="#007b70" stroke-width="4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1509.00,286.00 1498.71,292.17 1498.71,279.83" fill="#007b70" stroke="#007b70" stroke-width="1"  stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1513.00" y="243.00" width="321.00" height="91.00" rx="7" fill="white" stroke="#007b70" stroke-width="2.5"/>
+<text x="1673.50" y="285.50" font-size="23" font-weight="700" text-anchor="middle" fill="#007b70" >四食堂及场馆</text>
+<text x="1673.50" y="315.50" font-size="18" font-weight="480" text-anchor="middle" fill="#506869" >R西 / R东 / T2</text>
+<rect x="42.00" y="382.00" width="1816.00" height="180.00" rx="7" fill="white" stroke="#d7ded4" stroke-width="1"/>
+<text x="62.00" y="422.00" font-size="24" font-weight="700" text-anchor="start" fill="#146f9f" >02   生鲜    ·    先检验再接冷链</text>
+<rect x="65.00" y="444.00" width="321.00" height="91.00" rx="7" fill="white" stroke="#146f9f" stroke-width="2.5"/>
+<text x="225.50" y="486.50" font-size="23" font-weight="700" text-anchor="middle" fill="#146f9f" >养殖与近海</text>
+<text x="225.50" y="516.50" font-size="18" font-weight="480" text-anchor="middle" fill="#506869" >76 + 30 t/a 毛重</text>
+<polyline points="387.00,487.00 423.00,487.00" fill="none" stroke="#146f9f" stroke-width="4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="423.00,487.00 412.71,493.17 412.71,480.83" fill="#146f9f" stroke="#146f9f" stroke-width="1"  stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="427.00" y="444.00" width="321.00" height="91.00" rx="7" fill="white" stroke="#146f9f" stroke-width="2.5"/>
+<text x="587.50" y="486.50" font-size="23" font-weight="700" text-anchor="middle" fill="#146f9f" >西侧远洋码头</text>
+<text x="587.50" y="516.50" font-size="18" font-weight="480" text-anchor="middle" fill="#506869" >称重 · 速冷 · 分箱</text>
+<polyline points="749.00,487.00 785.00,487.00" fill="none" stroke="#146f9f" stroke-width="4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="785.00,487.00 774.71,493.17 774.71,480.83" fill="#146f9f" stroke="#146f9f" stroke-width="1"  stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="789.00" y="444.00" width="321.00" height="91.00" rx="7" fill="white" stroke="#146f9f" stroke-width="2.5"/>
+<text x="949.50" y="486.50" font-size="23" font-weight="700" text-anchor="middle" fill="#146f9f" >水产独立温控车</text>
+<text x="949.50" y="516.50" font-size="18" font-weight="480" text-anchor="middle" fill="#506869" >0.5 t × 2 轮</text>
+<polyline points="1111.00,487.00 1147.00,487.00" fill="none" stroke="#146f9f" stroke-width="4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1147.00,487.00 1136.71,493.17 1136.71,480.83" fill="#146f9f" stroke="#146f9f" stroke-width="1"  stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1151.00" y="444.00" width="321.00" height="91.00" rx="7" fill="white" stroke="#146f9f" stroke-width="2.5"/>
+<text x="1311.50" y="486.50" font-size="23" font-weight="700" text-anchor="middle" fill="#146f9f" >四食堂冷柜</text>
+<text x="1311.50" y="516.50" font-size="18" font-weight="480" text-anchor="middle" fill="#506869" >陆上冷藏交接</text>
+<polyline points="1473.00,487.00 1509.00,487.00" fill="none" stroke="#146f9f" stroke-width="4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1509.00,487.00 1498.71,493.17 1498.71,480.83" fill="#146f9f" stroke="#146f9f" stroke-width="1"  stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1513.00" y="444.00" width="321.00" height="91.00" rx="7" fill="white" stroke="#146f9f" stroke-width="2.5"/>
+<text x="1673.50" y="486.50" font-size="23" font-weight="700" text-anchor="middle" fill="#146f9f" >G3 补货</text>
+<text x="1673.50" y="516.50" font-size="18" font-weight="480" text-anchor="middle" fill="#506869" >WG 客货错峰</text>
+<rect x="42.00" y="583.00" width="1816.00" height="180.00" rx="7" fill="white" stroke="#d7ded4" stroke-width="1"/>
+<text x="62.00" y="623.00" font-size="24" font-weight="700" text-anchor="start" fill="#39516c" >03   工业    ·    逐件跟踪</text>
+<rect x="65.00" y="645.00" width="321.00" height="91.00" rx="7" fill="white" stroke="#39516c" stroke-width="2.5"/>
+<text x="225.50" y="687.50" font-size="23" font-weight="700" text-anchor="middle" fill="#39516c" >用户退件</text>
+<text x="225.50" y="717.50" font-size="18" font-weight="480" text-anchor="middle" fill="#506869" >T1 / N0 点检柜</text>
+<polyline points="387.00,688.00 423.00,688.00" fill="none" stroke="#39516c" stroke-width="4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="423.00,688.00 412.71,694.17 412.71,681.83" fill="#39516c" stroke="#39516c" stroke-width="1"  stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="427.00" y="645.00" width="321.00" height="91.00" rx="7" fill="white" stroke="#39516c" stroke-width="2.5"/>
+<text x="587.50" y="687.50" font-size="23" font-weight="700" text-anchor="middle" fill="#39516c" >北厂 01</text>
+<text x="587.50" y="717.50" font-size="18" font-weight="480" text-anchor="middle" fill="#506869" >入料 245 t/a</text>
+<polyline points="749.00,688.00 785.00,688.00" fill="none" stroke="#39516c" stroke-width="4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="785.00,688.00 774.71,694.17 774.71,681.83" fill="#39516c" stroke="#39516c" stroke-width="1"  stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="789.00" y="645.00" width="321.00" height="91.00" rx="7" fill="white" stroke="#39516c" stroke-width="2.5"/>
+<text x="949.50" y="687.50" font-size="23" font-weight="700" text-anchor="middle" fill="#39516c" >北厂分材质</text>
+<text x="949.50" y="717.50" font-size="18" font-weight="480" text-anchor="middle" fill="#506869" >KN 重件与仪器</text>
+<polyline points="1111.00,688.00 1147.00,688.00" fill="none" stroke="#39516c" stroke-width="4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1147.00,688.00 1136.71,694.17 1136.71,681.83" fill="#39516c" stroke="#39516c" stroke-width="1"  stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1151.00" y="645.00" width="321.00" height="91.00" rx="7" fill="white" stroke="#39516c" stroke-width="2.5"/>
+<text x="1311.50" y="687.50" font-size="23" font-weight="700" text-anchor="middle" fill="#39516c" >西厂修复</text>
+<text x="1311.50" y="717.50" font-size="18" font-weight="480" text-anchor="middle" fill="#506869" >11 → 13 → 14</text>
+<polyline points="1473.00,688.00 1509.00,688.00" fill="none" stroke="#39516c" stroke-width="4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1509.00,688.00 1498.71,694.17 1498.71,681.83" fill="#39516c" stroke="#39516c" stroke-width="1"  stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1513.00" y="645.00" width="321.00" height="91.00" rx="7" fill="white" stroke="#39516c" stroke-width="2.5"/>
+<text x="1673.50" y="687.50" font-size="23" font-weight="700" text-anchor="middle" fill="#39516c" >原用户签收</text>
+<text x="1673.50" y="717.50" font-size="18" font-weight="480" text-anchor="middle" fill="#506869" >仅合格件出厂</text>
+<rect x="42.00" y="784.00" width="1816.00" height="180.00" rx="7" fill="white" stroke="#d7ded4" stroke-width="1"/>
+<text x="62.00" y="824.00" font-size="24" font-weight="700" text-anchor="start" fill="#a06008" >04   日用品    ·    分侧收发</text>
+<rect x="65.00" y="846.00" width="321.00" height="91.00" rx="7" fill="white" stroke="#a06008" stroke-width="2.5"/>
+<text x="225.50" y="888.50" font-size="23" font-weight="700" text-anchor="middle" fill="#a06008" >X / D 工坊</text>
+<text x="225.50" y="918.50" font-size="18" font-weight="480" text-anchor="middle" fill="#506869" >33.40 t/a</text>
+<polyline points="387.00,889.00 423.00,889.00" fill="none" stroke="#a06008" stroke-width="4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="423.00,889.00 412.71,895.17 412.71,882.83" fill="#a06008" stroke="#a06008" stroke-width="1"  stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="427.00" y="846.00" width="321.00" height="91.00" rx="7" fill="white" stroke="#a06008" stroke-width="2.5"/>
+<text x="587.50" y="888.50" font-size="23" font-weight="700" text-anchor="middle" fill="#a06008" >净货推车</text>
+<text x="587.50" y="918.50" font-size="18" font-weight="480" text-anchor="middle" fill="#506869" >09:30 / 15:30</text>
+<polyline points="749.00,889.00 785.00,889.00" fill="none" stroke="#a06008" stroke-width="4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="785.00,889.00 774.71,895.17 774.71,882.83" fill="#a06008" stroke="#a06008" stroke-width="1"  stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="789.00" y="846.00" width="321.00" height="91.00" rx="7" fill="white" stroke="#a06008" stroke-width="2.5"/>
+<text x="949.50" y="888.50" font-size="23" font-weight="700" text-anchor="middle" fill="#a06008" >R 站外柜</text>
+<text x="949.50" y="918.50" font-size="18" font-weight="480" text-anchor="middle" fill="#506869" >与食品分门</text>
+<polyline points="1111.00,889.00 1147.00,889.00" fill="none" stroke="#a06008" stroke-width="4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1147.00,889.00 1136.71,895.17 1136.71,882.83" fill="#a06008" stroke="#a06008" stroke-width="1"  stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1151.00" y="846.00" width="321.00" height="91.00" rx="7" fill="white" stroke="#a06008" stroke-width="2.5"/>
+<text x="1311.50" y="888.50" font-size="23" font-weight="700" text-anchor="middle" fill="#a06008" >十二坊服务点</text>
+<text x="1311.50" y="918.50" font-size="18" font-weight="480" text-anchor="middle" fill="#506869" >换领 · 小修</text>
+<polyline points="1473.00,889.00 1509.00,889.00" fill="none" stroke="#a06008" stroke-width="4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1509.00,889.00 1498.71,895.17 1498.71,882.83" fill="#a06008" stroke="#a06008" stroke-width="1"  stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1513.00" y="846.00" width="321.00" height="91.00" rx="7" fill="white" stroke="#a06008" stroke-width="2.5"/>
+<text x="1673.50" y="888.50" font-size="23" font-weight="700" text-anchor="middle" fill="#a06008" >独立退件柜</text>
+<text x="1673.50" y="918.50" font-size="18" font-weight="480" text-anchor="middle" fill="#506869" >脏车送 X5 等工位</text>
+<rect x="42.00" y="985.00" width="1816.00" height="180.00" rx="7" fill="white" stroke="#d7ded4" stroke-width="1"/>
+<text x="62.00" y="1025.00" font-size="24" font-weight="700" text-anchor="start" fill="#715995" >05   生活污泥    ·    不入食品链</text>
+<rect x="65.00" y="1047.00" width="321.00" height="91.00" rx="7" fill="white" stroke="#715995" stroke-width="2.5"/>
+<text x="225.50" y="1089.50" font-size="23" font-weight="700" text-anchor="middle" fill="#715995" >西南水厂</text>
+<text x="225.50" y="1119.50" font-size="18" font-weight="480" text-anchor="middle" fill="#506869" >生活泥单独处理</text>
+<polyline points="387.00,1090.00 423.00,1090.00" fill="none" stroke="#715995" stroke-width="4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="423.00,1090.00 412.71,1096.17 412.71,1083.83" fill="#715995" stroke="#715995" stroke-width="1"  stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="427.00" y="1047.00" width="321.00" height="91.00" rx="7" fill="white" stroke="#715995" stroke-width="2.5"/>
+<text x="587.50" y="1089.50" font-size="23" font-weight="700" text-anchor="middle" fill="#715995" >脱水与称量</text>
+<text x="587.50" y="1119.50" font-size="18" font-weight="480" text-anchor="middle" fill="#506869" >约 44.24 t/a 湿泥</text>
+<polyline points="749.00,1090.00 785.00,1090.00" fill="none" stroke="#715995" stroke-width="4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="785.00,1090.00 774.71,1096.17 774.71,1083.83" fill="#715995" stroke="#715995" stroke-width="1"  stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="789.00" y="1047.00" width="321.00" height="91.00" rx="7" fill="white" stroke="#715995" stroke-width="2.5"/>
+<text x="949.50" y="1089.50" font-size="23" font-weight="700" text-anchor="middle" fill="#715995" >密闭污物车</text>
+<text x="949.50" y="1119.50" font-size="18" font-weight="480" text-anchor="middle" fill="#506869" >20:30 服务道</text>
+<polyline points="1111.00,1090.00 1147.00,1090.00" fill="none" stroke="#715995" stroke-width="4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1147.00,1090.00 1136.71,1096.17 1136.71,1083.83" fill="#715995" stroke="#715995" stroke-width="1"  stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1151.00" y="1047.00" width="321.00" height="91.00" rx="7" fill="white" stroke="#715995" stroke-width="2.5"/>
+<text x="1311.50" y="1089.50" font-size="23" font-weight="700" text-anchor="middle" fill="#715995" >专用处置区</text>
+<text x="1311.50" y="1119.50" font-size="18" font-weight="480" text-anchor="middle" fill="#506869" >分批检验 · 追去向</text>
+<polyline points="1473.00,1090.00 1509.00,1090.00" fill="none" stroke="#715995" stroke-width="4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1509.00,1090.00 1498.71,1096.17 1498.71,1083.83" fill="#715995" stroke="#715995" stroke-width="1"  stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1513.00" y="1047.00" width="321.00" height="91.00" rx="7" fill="white" stroke="#715995" stroke-width="2.5"/>
+<text x="1673.50" y="1089.50" font-size="23" font-weight="700" text-anchor="middle" fill="#715995" >灰渣单列</text>
+<text x="1673.50" y="1119.50" font-size="18" font-weight="480" text-anchor="middle" fill="#506869" >拒收时封存</text>
+<rect x="42.00" y="1196.00" width="581.00" height="254.00" rx="9" fill="white" stroke="#cddbd4" stroke-width="1.6"/>
+<rect x="42.00" y="1214.00" width="6.00" height="32.00" rx="0" fill="#007b70" stroke="none" stroke-width="1"/>
+<text x="65.00" y="1239.00" font-size="26" font-weight="700" text-anchor="start" fill="#007b70" >主线 4 t/d     /     常态与峰值</text>
+<text x="65.00" y="1281.00" font-size="21" font-weight="450" text-anchor="start" fill="#183f42" >P1   296 t    ·    P2   62.7 t    ·    P3   39 t</text>
+<text x="65.00" y="1316.00" font-size="21" font-weight="450" text-anchor="start" fill="#183f42" >含回空 1.405 t/d，双倍 2.810 t/d。</text>
+<text x="65.00" y="1351.00" font-size="21" font-weight="450" text-anchor="start" fill="#183f42" >16:00 截止，18:00 回箱，19:00 对账。</text>
+<text x="65.00" y="1386.00" font-size="21" font-weight="450" text-anchor="start" fill="#183f42" >L1 中断 30 min 内切换 L2。</text>
+<rect x="658.00" y="1196.00" width="581.00" height="254.00" rx="9" fill="white" stroke="#cddbd4" stroke-width="1.6"/>
+<rect x="658.00" y="1214.00" width="6.00" height="32.00" rx="0" fill="#a06008" stroke="none" stroke-width="1"/>
+<text x="681.00" y="1239.00" font-size="26" font-weight="700" text-anchor="start" fill="#a06008" >场内留用     /     129 t 干纤维</text>
+<text x="681.00" y="1281.00" font-size="21" font-weight="450" text-anchor="start" fill="#183f42" >船用 12 t 与菇床、饲料相互扣减。</text>
+<text x="681.00" y="1316.00" font-size="21" font-weight="450" text-anchor="start" fill="#183f42" >不把纤维再运进 T1 作食用油。</text>
+<text x="681.00" y="1351.00" font-size="21" font-weight="450" text-anchor="start" fill="#183f42" >肉奶蛋与鲜菇走另一辆温控车。</text>
+<text x="681.00" y="1386.00" font-size="21" font-weight="450" text-anchor="start" fill="#183f42" >医废、危化和检疫物均另走专车。</text>
+<rect x="1275.00" y="1196.00" width="583.00" height="254.00" rx="9" fill="white" stroke="#cddbd4" stroke-width="1.6"/>
+<rect x="1275.00" y="1214.00" width="6.00" height="32.00" rx="0" fill="#146f9f" stroke="none" stroke-width="1"/>
+<text x="1298.00" y="1239.00" font-size="26" font-weight="700" text-anchor="start" fill="#146f9f" >与客运交接     /     T2 → G3</text>
+<text x="1298.00" y="1281.00" font-size="21" font-weight="450" text-anchor="start" fill="#183f42" >WG 轻货上限 1.8 t/d，先客后货。</text>
+<text x="1298.00" y="1316.00" font-size="21" font-weight="450" text-anchor="start" fill="#183f42" >G3 上岛，分走两座桥的附属货道。</text>
+<text x="1298.00" y="1351.00" font-size="21" font-weight="450" text-anchor="start" fill="#183f42" >小车限 50 kg，急救时货物让行。</text>
+<text x="1298.00" y="1386.00" font-size="21" font-weight="450" text-anchor="start" fill="#183f42" >接驳船停航，先发现场储备。</text>
+<polyline points="42.00,1488.00 1858.00,1488.00" fill="none" stroke="#acbfb9" stroke-width="2"  stroke-linejoin="round" stroke-linecap="round"/>
+<text x="44.00" y="1526.00" font-size="19" font-weight="500" text-anchor="start" fill="#506869" >箭头给出典型交接次序，只有需要加工或再配送的货物才走完该行。不同物料及多次装卸不合计作产量。</text>
+<text x="1856.00" y="1526.00" font-size="18" font-weight="650" text-anchor="end" fill="#183f42" >方案设计     /     非施工图</text>
+</svg>

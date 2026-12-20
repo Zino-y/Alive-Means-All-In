@@ -1,0 +1,346 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1900" height="2410" viewBox="0 0 1900 2410" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif"><title>日用品产线与十二坊配送</title><desc>两处工坊各 36 × 24 m    /    12 工位    /    24 组设备</desc><defs><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.3" fill="#c9d4ca"/></pattern></defs>
+<rect x="0.00" y="0.00" width="1900.00" height="2410.00" rx="0" fill="#f5f5ef" stroke="none" stroke-width="1"/>
+<rect x="0.00" y="0.00" width="1900.00" height="144.00" rx="0" fill="#183f42" stroke="none" stroke-width="1"/>
+<text x="44.00" y="42.00" font-size="19" font-weight="550" text-anchor="start" fill="#acded2" >活着就满组    /    胶州湾口    +    百万立方                              2 500 人     ·     岸基方案     /     2026.12</text>
+<text x="42.00" y="107.00" font-size="47" font-weight="720" text-anchor="start" fill="white" >日用品产线与十二坊配送</text>
+<text x="1855.00" y="54.00" font-size="26" font-weight="700" text-anchor="end" fill="#ffcf80" >D 01    /    生活制造</text>
+<text x="1855.00" y="108.00" font-size="21" font-weight="450" text-anchor="end" fill="#f4f9f2" >两处工坊各 36 × 24 m    /    12 工位    /    24 组设备</text>
+<text x="45.00" y="202.00" font-size="30" font-weight="700" text-anchor="start" fill="#007b70" >X   西北工坊</text>
+<text x="923.00" y="202.00" font-size="19" font-weight="550" text-anchor="end" fill="#506869" >局部坐标    x 向东 / y 向北</text>
+<rect x="45.00" y="255.00" width="864.00" height="576.00" rx="0" fill="white" stroke="#183f42" stroke-width="2"/>
+<rect x="45.00" y="255.00" width="96.00" height="576.00" rx="0" fill="#e7ece5" stroke="#183f42" stroke-width="1"/>
+<rect x="813.00" y="255.00" width="96.00" height="576.00" rx="0" fill="#e7ece5" stroke="#183f42" stroke-width="1"/>
+<rect x="141.00" y="495.00" width="672.00" height="96.00" rx="0" fill="#e7ece5" stroke="#183f42" stroke-width="1"/>
+<polyline points="357.00,255.00 357.00,495.00" fill="none" stroke="#183f42" stroke-width="2"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="357.00,591.00 357.00,831.00" fill="none" stroke="#183f42" stroke-width="2"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="597.00,255.00 597.00,495.00" fill="none" stroke="#183f42" stroke-width="2"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="597.00,591.00 597.00,831.00" fill="none" stroke="#183f42" stroke-width="2"  stroke-linejoin="round" stroke-linecap="round"/>
+<text x="45.00" y="245.00" font-size="16" font-weight="500" text-anchor="middle" fill="#506869" >0</text>
+<text x="141.00" y="245.00" font-size="16" font-weight="500" text-anchor="middle" fill="#506869" >4</text>
+<text x="357.00" y="245.00" font-size="16" font-weight="500" text-anchor="middle" fill="#506869" >13</text>
+<text x="597.00" y="245.00" font-size="16" font-weight="500" text-anchor="middle" fill="#506869" >23</text>
+<text x="813.00" y="245.00" font-size="16" font-weight="500" text-anchor="middle" fill="#506869" >32</text>
+<text x="909.00" y="245.00" font-size="16" font-weight="500" text-anchor="middle" fill="#506869" >36</text>
+<rect x="189.00" y="322.20" width="120.00" height="57.60" rx="3" fill="#f0f5ef" stroke="#007b70" stroke-width="2"/>
+<text x="249.00" y="356.00" font-size="18" font-weight="700" text-anchor="middle" fill="#007b70" >X1a</text>
+<rect x="177.00" y="406.20" width="144.00" height="72.00" rx="3" fill="#f0f5ef" stroke="#007b70" stroke-width="2"/>
+<text x="249.00" y="447.20" font-size="18" font-weight="700" text-anchor="middle" fill="#007b70" >X1b</text>
+<circle cx="213.00" cy="461.40" r="4" fill="#007b70" stroke="none" stroke-width="1"/>
+<circle cx="285.00" cy="461.40" r="4" fill="#007b70" stroke="none" stroke-width="1"/>
+<text x="249.00" y="291.00" font-size="18" font-weight="700" text-anchor="middle" fill="#007b70" >X1  纱线与针织</text>
+<rect x="393.00" y="319.80" width="168.00" height="62.40" rx="3" fill="#f0f5ef" stroke="#007b70" stroke-width="2"/>
+<text x="477.00" y="356.00" font-size="18" font-weight="700" text-anchor="middle" fill="#007b70" >X2a</text>
+<rect x="390.60" y="406.20" width="172.80" height="72.00" rx="3" fill="#f0f5ef" stroke="#007b70" stroke-width="2"/>
+<text x="477.00" y="447.20" font-size="18" font-weight="700" text-anchor="middle" fill="#007b70" >X2b</text>
+<circle cx="412.20" cy="461.40" r="4" fill="#007b70" stroke="none" stroke-width="1"/>
+<circle cx="412.20" cy="423.00" r="4" fill="#007b70" stroke="none" stroke-width="1"/>
+<circle cx="455.40" cy="461.40" r="4" fill="#007b70" stroke="none" stroke-width="1"/>
+<circle cx="455.40" cy="423.00" r="4" fill="#007b70" stroke="none" stroke-width="1"/>
+<circle cx="498.60" cy="461.40" r="4" fill="#007b70" stroke="none" stroke-width="1"/>
+<circle cx="498.60" cy="423.00" r="4" fill="#007b70" stroke="none" stroke-width="1"/>
+<circle cx="541.80" cy="461.40" r="4" fill="#007b70" stroke="none" stroke-width="1"/>
+<circle cx="541.80" cy="423.00" r="4" fill="#007b70" stroke="none" stroke-width="1"/>
+<text x="477.00" y="291.00" font-size="18" font-weight="700" text-anchor="middle" fill="#007b70" >X2  成衣与家纺</text>
+<rect x="633.00" y="322.20" width="144.00" height="57.60" rx="3" fill="#f0f5ef" stroke="#007b70" stroke-width="2"/>
+<text x="705.00" y="356.00" font-size="18" font-weight="700" text-anchor="middle" fill="#007b70" >X3a</text>
+<rect x="633.00" y="406.20" width="144.00" height="72.00" rx="3" fill="#f0f5ef" stroke="#007b70" stroke-width="2"/>
+<text x="705.00" y="447.20" font-size="18" font-weight="700" text-anchor="middle" fill="#007b70" >X3b</text>
+<circle cx="657.00" cy="461.40" r="4" fill="#007b70" stroke="none" stroke-width="1"/>
+<circle cx="705.00" cy="461.40" r="4" fill="#007b70" stroke="none" stroke-width="1"/>
+<circle cx="753.00" cy="461.40" r="4" fill="#007b70" stroke="none" stroke-width="1"/>
+<text x="705.00" y="291.00" font-size="18" font-weight="700" text-anchor="middle" fill="#007b70" >X3  照护与卫生</text>
+<rect x="177.00" y="658.20" width="144.00" height="57.60" rx="3" fill="#f0f5ef" stroke="#007b70" stroke-width="2"/>
+<text x="249.00" y="692.00" font-size="18" font-weight="700" text-anchor="middle" fill="#007b70" >X4a</text>
+<rect x="177.00" y="742.20" width="144.00" height="72.00" rx="3" fill="#f0f5ef" stroke="#007b70" stroke-width="2"/>
+<text x="249.00" y="783.20" font-size="18" font-weight="700" text-anchor="middle" fill="#007b70" >X4b</text>
+<circle cx="213.00" cy="797.40" r="4" fill="#007b70" stroke="none" stroke-width="1"/>
+<circle cx="285.00" cy="797.40" r="4" fill="#007b70" stroke="none" stroke-width="1"/>
+<text x="249.00" y="627.00" font-size="18" font-weight="700" text-anchor="middle" fill="#007b70" >X4  制鞋与换底</text>
+<rect x="405.00" y="653.40" width="144.00" height="67.20" rx="3" fill="#f0f5ef" stroke="#007b70" stroke-width="2"/>
+<text x="477.00" y="692.00" font-size="18" font-weight="700" text-anchor="middle" fill="#007b70" >X5a</text>
+<rect x="405.00" y="742.20" width="144.00" height="72.00" rx="3" fill="#f0f5ef" stroke="#007b70" stroke-width="2"/>
+<text x="477.00" y="783.20" font-size="18" font-weight="700" text-anchor="middle" fill="#007b70" >X5b</text>
+<text x="477.00" y="627.00" font-size="18" font-weight="700" text-anchor="middle" fill="#007b70" >X5  旧物清理</text>
+<rect x="633.00" y="653.40" width="144.00" height="67.20" rx="3" fill="#f0f5ef" stroke="#007b70" stroke-width="2"/>
+<text x="705.00" y="692.00" font-size="18" font-weight="700" text-anchor="middle" fill="#007b70" >X6a</text>
+<rect x="633.00" y="749.40" width="144.00" height="57.60" rx="3" fill="#f0f5ef" stroke="#007b70" stroke-width="2"/>
+<text x="705.00" y="783.20" font-size="18" font-weight="700" text-anchor="middle" fill="#007b70" >X6b</text>
+<text x="705.00" y="627.00" font-size="18" font-weight="700" text-anchor="middle" fill="#007b70" >X6  纸品与文具</text>
+<text x="477.00" y="551.00" font-size="19" font-weight="650" text-anchor="middle" fill="#183f42" >净货中廊    /    4 m     →     东侧专用收发口</text>
+<polyline points="45.00,399.00 141.00,399.00" fill="none" stroke="#183f42" stroke-width="1.5"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="813.00,399.00 909.00,399.00" fill="none" stroke="#183f42" stroke-width="1.5"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="45.00,495.00 141.00,495.00" fill="none" stroke="#183f42" stroke-width="1.5"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="813.00,495.00 909.00,495.00" fill="none" stroke="#183f42" stroke-width="1.5"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="45.00,591.00 141.00,591.00" fill="none" stroke="#183f42" stroke-width="1.5"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="813.00,591.00 909.00,591.00" fill="none" stroke="#183f42" stroke-width="1.5"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="45.00,687.00 141.00,687.00" fill="none" stroke="#183f42" stroke-width="1.5"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="813.00,687.00 909.00,687.00" fill="none" stroke="#183f42" stroke-width="1.5"  stroke-linejoin="round" stroke-linecap="round"/>
+<text x="93.00" y="332.00" font-size="17" font-weight="650" text-anchor="middle" fill="#183f42" >轴功</text>
+<text x="861.00" y="332.00" font-size="17" font-weight="650" text-anchor="middle" fill="#183f42" >疏散</text>
+<text x="93.00" y="452.00" font-size="17" font-weight="650" text-anchor="middle" fill="#183f42" >更衣</text>
+<text x="861.00" y="452.00" font-size="17" font-weight="650" text-anchor="middle" fill="#183f42" >气闸</text>
+<text x="93.00" y="548.00" font-size="17" font-weight="650" text-anchor="middle" fill="#183f42" >回收梯</text>
+<text x="861.00" y="548.00" font-size="17" font-weight="650" text-anchor="middle" fill="#183f42" >净货梯</text>
+<text x="93.00" y="644.00" font-size="17" font-weight="650" text-anchor="middle" fill="#183f42" >退件</text>
+<text x="861.00" y="644.00" font-size="17" font-weight="650" text-anchor="middle" fill="#183f42" >收发</text>
+<text x="93.00" y="764.00" font-size="17" font-weight="650" text-anchor="middle" fill="#183f42" >疏散</text>
+<text x="861.00" y="764.00" font-size="17" font-weight="650" text-anchor="middle" fill="#183f42" >集液</text>
+<text x="47.00" y="877.00" font-size="20" font-weight="700" text-anchor="start" fill="#007b70" >X1</text>
+<text x="110.00" y="877.00" font-size="19" font-weight="500" text-anchor="start" fill="#183f42" >a  复绕并线机</text>
+<text x="456.00" y="877.00" font-size="19" font-weight="500" text-anchor="start" fill="#183f42" >b  针织机组</text>
+<text x="47.00" y="912.00" font-size="20" font-weight="700" text-anchor="start" fill="#007b70" >X2</text>
+<text x="110.00" y="912.00" font-size="19" font-weight="500" text-anchor="start" fill="#183f42" >a  铺布裁床</text>
+<text x="456.00" y="912.00" font-size="19" font-weight="500" text-anchor="start" fill="#183f42" >b  缝制台组</text>
+<text x="47.00" y="947.00" font-size="20" font-weight="700" text-anchor="start" fill="#007b70" >X3</text>
+<text x="110.00" y="947.00" font-size="19" font-weight="500" text-anchor="start" fill="#183f42" >a  洁净模切台</text>
+<text x="456.00" y="947.00" font-size="19" font-weight="500" text-anchor="start" fill="#183f42" >b  护品缝合组</text>
+<text x="47.00" y="982.00" font-size="20" font-weight="700" text-anchor="start" fill="#007b70" >X4</text>
+<text x="110.00" y="982.00" font-size="19" font-weight="500" text-anchor="start" fill="#183f42" >a  鞋面绷楦台</text>
+<text x="456.00" y="982.00" font-size="19" font-weight="500" text-anchor="start" fill="#183f42" >b  压底缝合组</text>
+<text x="47.00" y="1017.00" font-size="20" font-weight="700" text-anchor="start" fill="#007b70" >X5</text>
+<text x="110.00" y="1017.00" font-size="19" font-weight="500" text-anchor="start" fill="#183f42" >a  分拣洗脱组</text>
+<text x="456.00" y="1017.00" font-size="19" font-weight="500" text-anchor="start" fill="#183f42" >b  干燥压包组</text>
+<text x="47.00" y="1052.00" font-size="20" font-weight="700" text-anchor="start" fill="#007b70" >X6</text>
+<text x="110.00" y="1052.00" font-size="19" font-weight="500" text-anchor="start" fill="#183f42" >a  碎浆抄片组</text>
+<text x="456.00" y="1052.00" font-size="19" font-weight="500" text-anchor="start" fill="#183f42" >b  压光装订台</text>
+<text x="970.00" y="202.00" font-size="30" font-weight="700" text-anchor="start" fill="#146f9f" >D   东北工坊</text>
+<text x="1848.00" y="202.00" font-size="19" font-weight="550" text-anchor="end" fill="#506869" >局部坐标    x 向东 / y 向北</text>
+<rect x="970.00" y="255.00" width="864.00" height="576.00" rx="0" fill="white" stroke="#183f42" stroke-width="2"/>
+<rect x="970.00" y="255.00" width="96.00" height="576.00" rx="0" fill="#e7ece5" stroke="#183f42" stroke-width="1"/>
+<rect x="1738.00" y="255.00" width="96.00" height="576.00" rx="0" fill="#e7ece5" stroke="#183f42" stroke-width="1"/>
+<rect x="1066.00" y="495.00" width="672.00" height="96.00" rx="0" fill="#e7ece5" stroke="#183f42" stroke-width="1"/>
+<polyline points="1282.00,255.00 1282.00,495.00" fill="none" stroke="#183f42" stroke-width="2"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1282.00,591.00 1282.00,831.00" fill="none" stroke="#183f42" stroke-width="2"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1522.00,255.00 1522.00,495.00" fill="none" stroke="#183f42" stroke-width="2"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1522.00,591.00 1522.00,831.00" fill="none" stroke="#183f42" stroke-width="2"  stroke-linejoin="round" stroke-linecap="round"/>
+<text x="970.00" y="245.00" font-size="16" font-weight="500" text-anchor="middle" fill="#506869" >0</text>
+<text x="1066.00" y="245.00" font-size="16" font-weight="500" text-anchor="middle" fill="#506869" >4</text>
+<text x="1282.00" y="245.00" font-size="16" font-weight="500" text-anchor="middle" fill="#506869" >13</text>
+<text x="1522.00" y="245.00" font-size="16" font-weight="500" text-anchor="middle" fill="#506869" >23</text>
+<text x="1738.00" y="245.00" font-size="16" font-weight="500" text-anchor="middle" fill="#506869" >32</text>
+<text x="1834.00" y="245.00" font-size="16" font-weight="500" text-anchor="middle" fill="#506869" >36</text>
+<rect x="1102.00" y="315.00" width="144.00" height="72.00" rx="3" fill="#f0f5ef" stroke="#146f9f" stroke-width="2"/>
+<text x="1174.00" y="356.00" font-size="18" font-weight="700" text-anchor="middle" fill="#146f9f" >D1a</text>
+<rect x="1102.00" y="411.00" width="144.00" height="62.40" rx="3" fill="#f0f5ef" stroke="#146f9f" stroke-width="2"/>
+<text x="1174.00" y="447.20" font-size="18" font-weight="700" text-anchor="middle" fill="#146f9f" >D1b</text>
+<text x="1174.00" y="291.00" font-size="18" font-weight="700" text-anchor="middle" fill="#146f9f" >D1  洗浴与洗涤</text>
+<rect x="1330.00" y="319.80" width="144.00" height="62.40" rx="3" fill="#f0f5ef" stroke="#146f9f" stroke-width="2"/>
+<text x="1402.00" y="356.00" font-size="18" font-weight="700" text-anchor="middle" fill="#146f9f" >D2a</text>
+<rect x="1330.00" y="413.40" width="144.00" height="57.60" rx="3" fill="#f0f5ef" stroke="#146f9f" stroke-width="2"/>
+<text x="1402.00" y="447.20" font-size="18" font-weight="700" text-anchor="middle" fill="#146f9f" >D2b</text>
+<text x="1402.00" y="291.00" font-size="18" font-weight="700" text-anchor="middle" fill="#146f9f" >D2  口腔与个护</text>
+<rect x="1558.00" y="319.80" width="144.00" height="62.40" rx="3" fill="#f0f5ef" stroke="#146f9f" stroke-width="2"/>
+<text x="1630.00" y="356.00" font-size="18" font-weight="700" text-anchor="middle" fill="#146f9f" >D3a</text>
+<rect x="1558.00" y="406.20" width="144.00" height="72.00" rx="3" fill="#f0f5ef" stroke="#146f9f" stroke-width="2"/>
+<text x="1630.00" y="447.20" font-size="18" font-weight="700" text-anchor="middle" fill="#146f9f" >D3b</text>
+<text x="1630.00" y="291.00" font-size="18" font-weight="700" text-anchor="middle" fill="#146f9f" >D3  食器与周转</text>
+<rect x="1102.00" y="657.00" width="144.00" height="60.00" rx="3" fill="#f0f5ef" stroke="#146f9f" stroke-width="2"/>
+<text x="1174.00" y="692.00" font-size="18" font-weight="700" text-anchor="middle" fill="#146f9f" >D4a</text>
+<rect x="1114.00" y="749.40" width="120.00" height="57.60" rx="3" fill="#f0f5ef" stroke="#146f9f" stroke-width="2"/>
+<text x="1174.00" y="783.20" font-size="18" font-weight="700" text-anchor="middle" fill="#146f9f" >D4b</text>
+<text x="1174.00" y="627.00" font-size="18" font-weight="700" text-anchor="middle" fill="#146f9f" >D4  五金与辅具</text>
+<rect x="1330.00" y="653.40" width="144.00" height="67.20" rx="3" fill="#f0f5ef" stroke="#146f9f" stroke-width="2"/>
+<text x="1402.00" y="692.00" font-size="18" font-weight="700" text-anchor="middle" fill="#146f9f" >D5a</text>
+<rect x="1330.00" y="742.20" width="144.00" height="72.00" rx="3" fill="#f0f5ef" stroke="#146f9f" stroke-width="2"/>
+<text x="1402.00" y="783.20" font-size="18" font-weight="700" text-anchor="middle" fill="#146f9f" >D5b</text>
+<text x="1402.00" y="627.00" font-size="18" font-weight="700" text-anchor="middle" fill="#146f9f" >D5  家具与杂件</text>
+<rect x="1558.00" y="658.20" width="144.00" height="57.60" rx="3" fill="#f0f5ef" stroke="#146f9f" stroke-width="2"/>
+<text x="1630.00" y="692.00" font-size="18" font-weight="700" text-anchor="middle" fill="#146f9f" >D6a</text>
+<rect x="1570.00" y="749.40" width="120.00" height="57.60" rx="3" fill="#f0f5ef" stroke="#146f9f" stroke-width="2"/>
+<text x="1630.00" y="783.20" font-size="18" font-weight="700" text-anchor="middle" fill="#146f9f" >D6b</text>
+<text x="1630.00" y="627.00" font-size="18" font-weight="700" text-anchor="middle" fill="#146f9f" >D6  灯具与小修</text>
+<text x="1402.00" y="551.00" font-size="19" font-weight="650" text-anchor="middle" fill="#183f42" >净货中廊    /    4 m     →     东侧专用收发口</text>
+<polyline points="970.00,399.00 1066.00,399.00" fill="none" stroke="#183f42" stroke-width="1.5"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1738.00,399.00 1834.00,399.00" fill="none" stroke="#183f42" stroke-width="1.5"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="970.00,495.00 1066.00,495.00" fill="none" stroke="#183f42" stroke-width="1.5"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1738.00,495.00 1834.00,495.00" fill="none" stroke="#183f42" stroke-width="1.5"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="970.00,591.00 1066.00,591.00" fill="none" stroke="#183f42" stroke-width="1.5"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1738.00,591.00 1834.00,591.00" fill="none" stroke="#183f42" stroke-width="1.5"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="970.00,687.00 1066.00,687.00" fill="none" stroke="#183f42" stroke-width="1.5"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1738.00,687.00 1834.00,687.00" fill="none" stroke="#183f42" stroke-width="1.5"  stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1018.00" y="332.00" font-size="17" font-weight="650" text-anchor="middle" fill="#183f42" >轴功</text>
+<text x="1786.00" y="332.00" font-size="17" font-weight="650" text-anchor="middle" fill="#183f42" >疏散</text>
+<text x="1018.00" y="452.00" font-size="17" font-weight="650" text-anchor="middle" fill="#183f42" >更衣</text>
+<text x="1786.00" y="452.00" font-size="17" font-weight="650" text-anchor="middle" fill="#183f42" >气闸</text>
+<text x="1018.00" y="548.00" font-size="17" font-weight="650" text-anchor="middle" fill="#183f42" >回收梯</text>
+<text x="1786.00" y="548.00" font-size="17" font-weight="650" text-anchor="middle" fill="#183f42" >净货梯</text>
+<text x="1018.00" y="644.00" font-size="17" font-weight="650" text-anchor="middle" fill="#183f42" >退件</text>
+<text x="1786.00" y="644.00" font-size="17" font-weight="650" text-anchor="middle" fill="#183f42" >收发</text>
+<text x="1018.00" y="764.00" font-size="17" font-weight="650" text-anchor="middle" fill="#183f42" >疏散</text>
+<text x="1786.00" y="764.00" font-size="17" font-weight="650" text-anchor="middle" fill="#183f42" >集液</text>
+<text x="972.00" y="877.00" font-size="20" font-weight="700" text-anchor="start" fill="#146f9f" >D1</text>
+<text x="1035.00" y="877.00" font-size="19" font-weight="500" text-anchor="start" fill="#183f42" >a  计量中和组</text>
+<text x="1381.00" y="877.00" font-size="19" font-weight="500" text-anchor="start" fill="#183f42" >b  压条切皂组</text>
+<text x="972.00" y="912.00" font-size="20" font-weight="700" text-anchor="start" fill="#146f9f" >D2</text>
+<text x="1035.00" y="912.00" font-size="19" font-weight="500" text-anchor="start" fill="#183f42" >a  洁齿剂灌装</text>
+<text x="1381.00" y="912.00" font-size="19" font-weight="500" text-anchor="start" fill="#183f42" >b  刷头装配台</text>
+<text x="972.00" y="947.00" font-size="20" font-weight="700" text-anchor="start" fill="#146f9f" >D3</text>
+<text x="1035.00" y="947.00" font-size="19" font-weight="500" text-anchor="start" fill="#183f42" >a  洁净卷边台</text>
+<text x="1381.00" y="947.00" font-size="19" font-weight="500" text-anchor="start" fill="#183f42" >b  检漏洗验组</text>
+<text x="972.00" y="982.00" font-size="20" font-weight="700" text-anchor="start" fill="#146f9f" >D4</text>
+<text x="1035.00" y="982.00" font-size="19" font-weight="500" text-anchor="start" fill="#183f42" >a  压铆装配台</text>
+<text x="1381.00" y="982.00" font-size="19" font-weight="500" text-anchor="start" fill="#183f42" >b  镜片磨边台</text>
+<text x="972.00" y="1017.00" font-size="20" font-weight="700" text-anchor="start" fill="#146f9f" >D5</text>
+<text x="1035.00" y="1017.00" font-size="19" font-weight="500" text-anchor="start" fill="#183f42" >a  定尺钻切组</text>
+<text x="1381.00" y="1017.00" font-size="19" font-weight="500" text-anchor="start" fill="#183f42" >b  榫接装配台</text>
+<text x="972.00" y="1052.00" font-size="20" font-weight="700" text-anchor="start" fill="#146f9f" >D6</text>
+<text x="1035.00" y="1052.00" font-size="19" font-weight="500" text-anchor="start" fill="#183f42" >a  拆检换件台</text>
+<text x="1381.00" y="1052.00" font-size="19" font-weight="500" text-anchor="start" fill="#183f42" >b  绝缘试验台</text>
+<rect x="42.00" y="1090.00" width="939.00" height="721.00" rx="8" fill="white" stroke="#b8c9be" stroke-width="1"/>
+<text x="70.00" y="1140.00" font-size="24" font-weight="700" text-anchor="start" fill="#183f42" >总图位置    /    西北框角向东、南量米</text>
+<polygon points="102.00,1672.04 102.00,1422.91 340.91,1184.00 678.73,1184.00 917.64,1422.91 917.64,1760.73 102.00,1760.73" fill="#fcfbf4" stroke="#183f42" stroke-width="2"  stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="140.18" y="1424.70" width="152.72" height="209.16" rx="0" fill="#e3e9e4" stroke="#183f42" stroke-width="1.3"/>
+<text x="216.54" y="1534.26" font-size="16" font-weight="700" text-anchor="middle" fill="#183f42" >W   西工业</text>
+<rect x="351.00" y="1235.46" width="318.72" height="152.72" rx="0" fill="#e3e9e4" stroke="#183f42" stroke-width="1.3"/>
+<text x="510.36" y="1316.80" font-size="16" font-weight="700" text-anchor="middle" fill="#183f42" >N   北工业</text>
+<rect x="256.38" y="1328.42" width="59.76" height="39.84" rx="0" fill="#007b70" stroke="#183f42" stroke-width="1.3"/>
+<text x="286.26" y="1353.32" font-size="16" font-weight="700" text-anchor="middle" fill="white" >X</text>
+<rect x="709.56" y="1328.42" width="59.76" height="39.84" rx="0" fill="#146f9f" stroke="#183f42" stroke-width="1.3"/>
+<text x="739.44" y="1353.32" font-size="16" font-weight="700" text-anchor="middle" fill="white" >D</text>
+<rect x="140.18" y="1643.82" width="156.04" height="69.72" rx="0" fill="#e3e9e4" stroke="#183f42" stroke-width="1.3"/>
+<text x="218.20" y="1683.66" font-size="16" font-weight="700" text-anchor="middle" fill="#183f42" >A1   岸农</text>
+<rect x="322.78" y="1421.38" width="102.92" height="79.68" rx="0" fill="#e3e9e4" stroke="#183f42" stroke-width="1.3"/>
+<text x="374.24" y="1466.20" font-size="16" font-weight="700" text-anchor="middle" fill="#183f42" >主医院</text>
+<rect x="322.78" y="1522.64" width="102.92" height="149.40" rx="0" fill="#e3e9e4" stroke="#183f42" stroke-width="1.3"/>
+<text x="374.24" y="1602.32" font-size="16" font-weight="700" text-anchor="middle" fill="#183f42" >水务区</text>
+<rect x="450.60" y="1414.74" width="119.52" height="71.38" rx="0" fill="#e3e9e4" stroke="#183f42" stroke-width="1.3"/>
+<text x="510.36" y="1455.41" font-size="16" font-weight="700" text-anchor="middle" fill="#183f42" >五局合署</text>
+<rect x="601.66" y="1421.38" width="102.92" height="79.68" rx="0" fill="#e3e9e4" stroke="#183f42" stroke-width="1.3"/>
+<text x="653.12" y="1466.20" font-size="16" font-weight="700" text-anchor="middle" fill="#183f42" >拘留所</text>
+<rect x="601.66" y="1524.30" width="102.92" height="152.72" rx="0" fill="#e3e9e4" stroke="#183f42" stroke-width="1.3"/>
+<text x="653.12" y="1605.64" font-size="16" font-weight="700" text-anchor="middle" fill="#183f42" >铜穹汤</text>
+<rect x="727.82" y="1423.04" width="164.34" height="293.82" rx="0" fill="#e3e9e4" stroke="#183f42" stroke-width="1.3"/>
+<text x="809.99" y="1574.93" font-size="16" font-weight="700" text-anchor="middle" fill="#183f42" >光影城</text>
+<rect x="475.50" y="1638.84" width="69.72" height="28.22" rx="0" fill="#e3e9e4" stroke="#183f42" stroke-width="1.3"/>
+<text x="510.36" y="1657.93" font-size="16" font-weight="700" text-anchor="middle" fill="#183f42" >差分机</text>
+<circle cx="468.42" cy="1605.23" r="10" fill="#487354" stroke="none" stroke-width="1"/>
+<text x="468.42" y="1608.55" font-size="11" font-weight="600" text-anchor="middle" fill="white" >1</text>
+<circle cx="456.68" cy="1584.90" r="10" fill="#487354" stroke="none" stroke-width="1"/>
+<text x="456.68" y="1588.22" font-size="11" font-weight="600" text-anchor="middle" fill="white" >2</text>
+<circle cx="454.23" cy="1561.56" r="10" fill="#487354" stroke="none" stroke-width="1"/>
+<text x="454.23" y="1564.88" font-size="11" font-weight="600" text-anchor="middle" fill="white" >3</text>
+<circle cx="461.48" cy="1539.24" r="10" fill="#487354" stroke="none" stroke-width="1"/>
+<text x="461.48" y="1542.56" font-size="11" font-weight="600" text-anchor="middle" fill="white" >4</text>
+<circle cx="477.19" cy="1521.80" r="10" fill="#487354" stroke="none" stroke-width="1"/>
+<text x="477.19" y="1525.12" font-size="11" font-weight="600" text-anchor="middle" fill="white" >5</text>
+<circle cx="498.63" cy="1512.25" r="10" fill="#487354" stroke="none" stroke-width="1"/>
+<text x="498.63" y="1515.57" font-size="11" font-weight="600" text-anchor="middle" fill="white" >6</text>
+<circle cx="522.09" cy="1512.25" r="10" fill="#487354" stroke="none" stroke-width="1"/>
+<text x="522.09" y="1515.57" font-size="11" font-weight="600" text-anchor="middle" fill="white" >7</text>
+<circle cx="543.53" cy="1521.80" r="10" fill="#487354" stroke="none" stroke-width="1"/>
+<text x="543.53" y="1525.12" font-size="11" font-weight="600" text-anchor="middle" fill="white" >8</text>
+<circle cx="559.24" cy="1539.24" r="10" fill="#487354" stroke="none" stroke-width="1"/>
+<text x="559.24" y="1542.56" font-size="11" font-weight="600" text-anchor="middle" fill="white" >9</text>
+<circle cx="566.49" cy="1561.56" r="10" fill="#487354" stroke="none" stroke-width="1"/>
+<text x="566.49" y="1564.88" font-size="11" font-weight="600" text-anchor="middle" fill="white" >10</text>
+<circle cx="564.04" cy="1584.90" r="10" fill="#487354" stroke="none" stroke-width="1"/>
+<text x="564.04" y="1588.22" font-size="11" font-weight="600" text-anchor="middle" fill="white" >11</text>
+<circle cx="552.30" cy="1605.23" r="10" fill="#487354" stroke="none" stroke-width="1"/>
+<text x="552.30" y="1608.55" font-size="11" font-weight="600" text-anchor="middle" fill="white" >12</text>
+<polyline points="316.14,1350.00 316.14,1403.12 435.66,1403.12 435.66,1512.68" fill="none" stroke="#007b70" stroke-width="4" stroke-dasharray="9 4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="435.66,1512.68 428.98,1501.53 442.34,1501.53" fill="#007b70" stroke="#007b70" stroke-width="1"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="769.32,1350.00 769.32,1403.12 586.72,1403.12 586.72,1512.68" fill="none" stroke="#146f9f" stroke-width="4" stroke-dasharray="9 4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="586.72,1512.68 580.04,1501.53 593.40,1501.53" fill="#146f9f" stroke="#146f9f" stroke-width="1"  stroke-linejoin="round" stroke-linecap="round"/>
+<text x="508.70" y="1572.44" font-size="16" font-weight="700" text-anchor="middle" fill="#487354" >十二坊</text>
+<rect x="1008.00" y="1091.00" width="849.00" height="304.00" rx="9" fill="white" stroke="#cddbd4" stroke-width="1.6"/>
+<rect x="1008.00" y="1109.00" width="6.00" height="32.00" rx="0" fill="#007b70" stroke="none" stroke-width="1"/>
+<text x="1031.00" y="1134.00" font-size="26" font-weight="700" text-anchor="start" fill="#007b70" >01   坐标与空间</text>
+<text x="1031.00" y="1176.00" font-size="21" font-weight="450" text-anchor="start" fill="#183f42" >X 西北角 (93,87)，D 西北角 (366,87)。</text>
+<text x="1031.00" y="1216.00" font-size="21" font-weight="450" text-anchor="start" fill="#183f42" >去往 R西 / R东 的净货与退件走不同门。</text>
+<text x="1031.00" y="1256.00" font-size="21" font-weight="450" text-anchor="start" fill="#183f42" >每处首层加工，地下两层独立分仓。</text>
+<text x="1031.00" y="1296.00" font-size="21" font-weight="450" text-anchor="start" fill="#183f42" >仓库与重工业厂界无平面交集，最小距离 21 m。</text>
+<text x="1031.00" y="1336.00" font-size="21" font-weight="450" text-anchor="start" fill="#183f42" >首层和地下合计从居住配套调出 24,192 m³。</text>
+<rect x="1008.00" y="1420.00" width="849.00" height="390.00" rx="9" fill="white" stroke="#cddbd4" stroke-width="1.6"/>
+<rect x="1008.00" y="1438.00" width="6.00" height="32.00" rx="0" fill="#146f9f" stroke="none" stroke-width="1"/>
+<text x="1031.00" y="1463.00" font-size="26" font-weight="700" text-anchor="start" fill="#146f9f" >02   机组和交班</text>
+<text x="1031.00" y="1505.00" font-size="21" font-weight="450" text-anchor="start" fill="#183f42" >a、b 为各工位的北台与南台，实心点为并列机头。</text>
+<text x="1031.00" y="1546.00" font-size="21" font-weight="450" text-anchor="start" fill="#183f42" >两排分室，西侧封闭退料，东侧净货专梯。</text>
+<text x="1031.00" y="1587.00" font-size="21" font-weight="450" text-anchor="start" fill="#183f42" >按 250 天、每天净 6 h，工坊合计 25 个岗位。</text>
+<text x="1031.00" y="1628.00" font-size="21" font-weight="450" text-anchor="start" fill="#183f42" >每坊设领用与修补点，旧衣回 X5，不入护理净线。</text>
+<text x="1031.00" y="1669.00" font-size="21" font-weight="450" text-anchor="start" fill="#183f42" >09:30 与 15:30 分批送货，全年成品约 33.40 t。</text>
+<text x="1031.00" y="1710.00" font-size="21" font-weight="450" text-anchor="start" fill="#183f42" >污水预处理后接西厂，分质站异常时本地先截留。</text>
+<text x="1031.00" y="1751.00" font-size="21" font-weight="450" text-anchor="start" fill="#183f42" >局部机组中心和各库格对应《百年日用品生产与储备》。</text>
+<rect x="43.00" y="1848.00" width="884.00" height="450.00" rx="8" fill="white" stroke="#c0d1c9" stroke-width="1"/>
+<text x="68.00" y="1895.00" font-size="25" font-weight="700" text-anchor="start" fill="#007b70" >B1    /    衣料与纸品</text>
+<text x="896.00" y="1895.00" font-size="21" font-weight="600" text-anchor="end" fill="#183f42" >1,401 / 1,536 m³</text>
+<rect x="82.00" y="1921.00" width="250.00" height="60.00" rx="4" fill="#eff5ef" stroke="#007b70" stroke-width="1.5"/>
+<text x="102.00" y="1960.00" font-size="21" font-weight="700" text-anchor="start" fill="#007b70" >01</text>
+<text x="231.00" y="1960.00" font-size="20" font-weight="550" text-anchor="middle" fill="#183f42" >纱线与布</text>
+<rect x="359.00" y="1921.00" width="250.00" height="60.00" rx="4" fill="#eff5ef" stroke="#007b70" stroke-width="1.5"/>
+<text x="379.00" y="1960.00" font-size="21" font-weight="700" text-anchor="start" fill="#007b70" >02</text>
+<text x="508.00" y="1960.00" font-size="20" font-weight="550" text-anchor="middle" fill="#183f42" >纱线与布</text>
+<rect x="636.00" y="1921.00" width="250.00" height="60.00" rx="4" fill="#eff5ef" stroke="#007b70" stroke-width="1.5"/>
+<text x="656.00" y="1960.00" font-size="21" font-weight="700" text-anchor="start" fill="#007b70" >03</text>
+<text x="785.00" y="1960.00" font-size="20" font-weight="550" text-anchor="middle" fill="#183f42" >纱线与布</text>
+<rect x="82.00" y="2001.00" width="250.00" height="60.00" rx="4" fill="#eff5ef" stroke="#007b70" stroke-width="1.5"/>
+<text x="102.00" y="2040.00" font-size="21" font-weight="700" text-anchor="start" fill="#007b70" >04</text>
+<text x="231.00" y="2040.00" font-size="20" font-weight="550" text-anchor="middle" fill="#183f42" >纱线与布</text>
+<rect x="359.00" y="2001.00" width="250.00" height="60.00" rx="4" fill="#eff5ef" stroke="#007b70" stroke-width="1.5"/>
+<text x="379.00" y="2040.00" font-size="21" font-weight="700" text-anchor="start" fill="#007b70" >05</text>
+<text x="508.00" y="2040.00" font-size="20" font-weight="550" text-anchor="middle" fill="#183f42" >纱线与布</text>
+<rect x="636.00" y="2001.00" width="250.00" height="60.00" rx="4" fill="#eff5ef" stroke="#007b70" stroke-width="1.5"/>
+<text x="656.00" y="2040.00" font-size="21" font-weight="700" text-anchor="start" fill="#007b70" >06</text>
+<text x="785.00" y="2040.00" font-size="20" font-weight="550" text-anchor="middle" fill="#183f42" >纱线与布</text>
+<rect x="82.00" y="2081.00" width="250.00" height="60.00" rx="4" fill="#eff5ef" stroke="#007b70" stroke-width="1.5"/>
+<text x="102.00" y="2120.00" font-size="21" font-weight="700" text-anchor="start" fill="#007b70" >07</text>
+<text x="231.00" y="2120.00" font-size="20" font-weight="550" text-anchor="middle" fill="#183f42" >纱线与布</text>
+<rect x="359.00" y="2081.00" width="250.00" height="60.00" rx="4" fill="#eff5ef" stroke="#007b70" stroke-width="1.5"/>
+<text x="379.00" y="2120.00" font-size="21" font-weight="700" text-anchor="start" fill="#007b70" >08</text>
+<text x="508.00" y="2120.00" font-size="20" font-weight="550" text-anchor="middle" fill="#183f42" >纱线与布</text>
+<rect x="636.00" y="2081.00" width="250.00" height="60.00" rx="4" fill="#eff5ef" stroke="#007b70" stroke-width="1.5"/>
+<text x="656.00" y="2120.00" font-size="21" font-weight="700" text-anchor="start" fill="#007b70" >09</text>
+<text x="785.00" y="2120.00" font-size="20" font-weight="550" text-anchor="middle" fill="#183f42" >纱线与布</text>
+<rect x="82.00" y="2161.00" width="250.00" height="60.00" rx="4" fill="#eff5ef" stroke="#007b70" stroke-width="1.5"/>
+<text x="102.00" y="2200.00" font-size="21" font-weight="700" text-anchor="start" fill="#007b70" >10</text>
+<text x="231.00" y="2200.00" font-size="20" font-weight="550" text-anchor="middle" fill="#183f42" >纱线与布</text>
+<rect x="359.00" y="2161.00" width="250.00" height="60.00" rx="4" fill="#eff5ef" stroke="#007b70" stroke-width="1.5"/>
+<text x="379.00" y="2200.00" font-size="21" font-weight="700" text-anchor="start" fill="#007b70" >11</text>
+<text x="508.00" y="2200.00" font-size="20" font-weight="550" text-anchor="middle" fill="#183f42" >鞋材 · 笔料</text>
+<rect x="636.00" y="2161.00" width="250.00" height="60.00" rx="4" fill="#eff5ef" stroke="#007b70" stroke-width="1.5"/>
+<text x="656.00" y="2200.00" font-size="21" font-weight="700" text-anchor="start" fill="#007b70" >12</text>
+<text x="785.00" y="2200.00" font-size="20" font-weight="550" text-anchor="middle" fill="#183f42" >原生母卷</text>
+<text x="68.00" y="2274.00" font-size="19" font-weight="500" text-anchor="start" fill="#506869" >X、D 各一层，同号同位。单格 8 × 4 × 4 m，封存格不作商品位。</text>
+<rect x="968.00" y="1848.00" width="884.00" height="450.00" rx="8" fill="white" stroke="#c0d1c9" stroke-width="1"/>
+<text x="993.00" y="1895.00" font-size="25" font-weight="700" text-anchor="start" fill="#146f9f" >B2    /    日化与备件</text>
+<text x="1821.00" y="1895.00" font-size="21" font-weight="600" text-anchor="end" fill="#183f42" >1,202 / 1,536 m³</text>
+<rect x="1007.00" y="1921.00" width="250.00" height="60.00" rx="4" fill="#eff5ef" stroke="#146f9f" stroke-width="1.5"/>
+<text x="1027.00" y="1960.00" font-size="21" font-weight="700" text-anchor="start" fill="#146f9f" >01</text>
+<text x="1156.00" y="1960.00" font-size="20" font-weight="550" text-anchor="middle" fill="#183f42" >脂肪酸</text>
+<rect x="1284.00" y="1921.00" width="250.00" height="60.00" rx="4" fill="#eff5ef" stroke="#146f9f" stroke-width="1.5"/>
+<text x="1304.00" y="1960.00" font-size="21" font-weight="700" text-anchor="start" fill="#146f9f" >02</text>
+<text x="1433.00" y="1960.00" font-size="20" font-weight="550" text-anchor="middle" fill="#183f42" >脂肪酸</text>
+<rect x="1561.00" y="1921.00" width="250.00" height="60.00" rx="4" fill="#eff5ef" stroke="#146f9f" stroke-width="1.5"/>
+<text x="1581.00" y="1960.00" font-size="21" font-weight="700" text-anchor="start" fill="#146f9f" >03</text>
+<text x="1710.00" y="1960.00" font-size="20" font-weight="550" text-anchor="middle" fill="#183f42" >脂肪酸</text>
+<rect x="1007.00" y="2001.00" width="250.00" height="60.00" rx="4" fill="#eff5ef" stroke="#146f9f" stroke-width="1.5"/>
+<text x="1027.00" y="2040.00" font-size="21" font-weight="700" text-anchor="start" fill="#146f9f" >04</text>
+<text x="1156.00" y="2040.00" font-size="20" font-weight="550" text-anchor="middle" fill="#183f42" >脂肪酸</text>
+<rect x="1284.00" y="2001.00" width="250.00" height="60.00" rx="4" fill="#eff5ef" stroke="#146f9f" stroke-width="1.5"/>
+<text x="1304.00" y="2040.00" font-size="21" font-weight="700" text-anchor="start" fill="#146f9f" >05</text>
+<text x="1433.00" y="2040.00" font-size="20" font-weight="550" text-anchor="middle" fill="#183f42" >脂肪酸</text>
+<rect x="1561.00" y="2001.00" width="250.00" height="60.00" rx="4" fill="#eff5ef" stroke="#146f9f" stroke-width="1.5"/>
+<text x="1581.00" y="2040.00" font-size="21" font-weight="700" text-anchor="start" fill="#146f9f" >06</text>
+<text x="1710.00" y="2040.00" font-size="20" font-weight="550" text-anchor="middle" fill="#183f42" >脂肪酸</text>
+<rect x="1007.00" y="2081.00" width="250.00" height="60.00" rx="4" fill="#eff5ef" stroke="#146f9f" stroke-width="1.5"/>
+<text x="1027.00" y="2120.00" font-size="21" font-weight="700" text-anchor="start" fill="#146f9f" >07</text>
+<text x="1156.00" y="2120.00" font-size="20" font-weight="550" text-anchor="middle" fill="#183f42" >纯碱</text>
+<rect x="1284.00" y="2081.00" width="250.00" height="60.00" rx="4" fill="#eff5ef" stroke="#146f9f" stroke-width="1.5"/>
+<text x="1304.00" y="2120.00" font-size="21" font-weight="700" text-anchor="start" fill="#146f9f" >08</text>
+<text x="1433.00" y="2120.00" font-size="20" font-weight="550" text-anchor="middle" fill="#183f42" >纯碱 · 分隔</text>
+<rect x="1561.00" y="2081.00" width="250.00" height="60.00" rx="4" fill="#eff5ef" stroke="#146f9f" stroke-width="1.5"/>
+<text x="1581.00" y="2120.00" font-size="21" font-weight="700" text-anchor="start" fill="#146f9f" >09</text>
+<text x="1710.00" y="2120.00" font-size="20" font-weight="550" text-anchor="middle" fill="#183f42" >个护 · 食器</text>
+<rect x="1007.00" y="2161.00" width="250.00" height="60.00" rx="4" fill="#eff5ef" stroke="#146f9f" stroke-width="1.5"/>
+<text x="1027.00" y="2200.00" font-size="21" font-weight="700" text-anchor="start" fill="#146f9f" >10</text>
+<text x="1156.00" y="2200.00" font-size="20" font-weight="550" text-anchor="middle" fill="#183f42" >五金 · 板件</text>
+<rect x="1284.00" y="2161.00" width="250.00" height="60.00" rx="4" fill="#eff5ef" stroke="#146f9f" stroke-width="1.5"/>
+<text x="1304.00" y="2200.00" font-size="21" font-weight="700" text-anchor="start" fill="#146f9f" >11</text>
+<text x="1433.00" y="2200.00" font-size="20" font-weight="550" text-anchor="middle" fill="#183f42" >备件 · 分隔</text>
+<rect x="1561.00" y="2161.00" width="250.00" height="60.00" rx="4" fill="#f9e4d9" stroke="#bd4936" stroke-width="1.5"/>
+<text x="1581.00" y="2200.00" font-size="21" font-weight="700" text-anchor="start" fill="#146f9f" >12</text>
+<text x="1710.00" y="2200.00" font-size="20" font-weight="550" text-anchor="middle" fill="#183f42" >独立封存</text>
+<text x="993.00" y="2274.00" font-size="19" font-weight="500" text-anchor="start" fill="#506869" >X、D 各一层，同号同位。单格 8 × 4 × 4 m，封存格不作商品位。</text>
+<polyline points="42.00,2348.00 1858.00,2348.00" fill="none" stroke="#acbfb9" stroke-width="2"  stroke-linejoin="round" stroke-linecap="round"/>
+<text x="44.00" y="2386.00" font-size="19" font-weight="500" text-anchor="start" fill="#506869" >外侧服务间名称表示功能，详图尺寸按设备表和正文。加工区 36 × 24 m，方向与全域图一致。</text>
+<text x="1856.00" y="2386.00" font-size="18" font-weight="650" text-anchor="end" fill="#183f42" >方案设计     /     非施工图</text>
+</svg>

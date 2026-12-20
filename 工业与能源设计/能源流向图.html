@@ -1,0 +1,734 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>能源流向图 · 百万立方</title>
+<style>
+:root{color-scheme:light;--ink:#1c3433;--muted:#536a66;--line:#d3dfd8;--teal:#176c5b;--wash:#e4f1e9;--paper:#f4f6f1;--mono:"IBM Plex Mono","SFMono-Regular",Consolas,monospace;font-family:"Inter","Noto Sans CJK SC","Microsoft YaHei",system-ui,sans-serif;color:var(--ink);background:var(--paper)}
+*{box-sizing:border-box}
+body{margin:0;font-size:16px;line-height:1.55}
+button,select{font:inherit;color:inherit}
+button{cursor:pointer}
+button:focus-visible,select:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #ae670d;outline-offset:3px}
+button:disabled{cursor:default}
+[hidden]{display:none!important}
+.symbols{position:absolute;width:0;height:0;overflow:hidden}
+.icon,.cube{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round;flex:none;vertical-align:middle}
+.mast{background:#163833;color:#f3faf5;border-bottom:3px solid #b6d2b7}
+.mast-content,.shell{max-width:1600px;margin:auto;padding-inline:clamp(18px,3.2vw,52px)}
+.mast-content{height:56px;display:flex;align-items:center;justify-content:space-between}
+.brand,.reference,.aside-head h2,.tabs button,.segments button,.icon-button{display:inline-flex;align-items:center;justify-content:center;gap:8px}
+.brand{gap:12px;line-height:1}.cube{width:29px;height:29px;color:#d1e8bc}.brand strong{font-size:19px;letter-spacing:.08em}
+.brand-rule{height:19px;width:1px;background:#58766c;margin:0 3px}.world-name{font-size:14px;color:#d0e0d4;letter-spacing:.06em}
+.reference{background:transparent;border:0;color:#e3eee7;font-weight:500;font-size:14px;padding:9px 0 9px 10px}.reference:hover{color:white;text-decoration:underline;text-underline-offset:4px}
+.intro{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:30px 0 24px}
+h1,h2,p{margin:0}h1{font-size:clamp(32px,3.3vw,48px);font-weight:750;letter-spacing:-.05em;line-height:1.23}.intro p{margin-top:7px;color:var(--muted);font-size:16px}
+.conditions{display:flex;gap:18px;align-items:center}.control-label,.eyebrow{display:block;color:var(--muted);font-size:13px;letter-spacing:.04em;font-weight:650}
+.control-label{margin:0 0 5px 2px}.segments{display:inline-flex;gap:2px;border:1px solid #cbd8d0;border-radius:7px;padding:3px;background:#e9eee8;white-space:nowrap}
+.segments button,.tabs button{border:0;background:transparent;font-size:14px;font-weight:600}.segments button{border-radius:4px;min-height:31px;padding:3px 12px;color:#46615a}
+.segments button[aria-pressed="true"]{color:#fff;background:#25624f}.segments button[aria-pressed="false"]:hover{background:#dbe6de;color:#203d32}.segments .icon{width:15px;height:15px}
+.workspace{display:grid;grid-template-columns:minmax(0,2.45fr) minmax(304px,.95fr);gap:18px;align-items:start}
+.panel{background:#fff;border:1px solid var(--line);border-radius:10px;min-width:0;overflow:hidden}
+.tabs{display:flex;align-items:stretch;border-bottom:1px solid var(--line);padding:0 19px;gap:24px;height:58px}
+.tabs button{position:relative;color:var(--muted);font-size:16px;padding:0 2px;gap:9px}
+.tabs button[aria-pressed="true"]{color:#125e4d}.tabs button[aria-pressed="true"]::after{content:"";position:absolute;bottom:-1px;left:0;right:0;height:3px;background:var(--teal);border-radius:3px 3px 0 0}
+.graph-tools,.annual-tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:13px 18px;border-bottom:1px solid #dfe7e1;min-height:61px}
+.direction{background:#f3f6f2}.direction button[aria-pressed="true"]{background:#d9eade;color:#174e3e}.direction button{padding:3px 12px}
+.toolbar-note,.legend-direction{margin-left:auto;color:var(--muted);font-size:13px}
+.select-wrap{position:relative;display:inline-flex;align-items:center;max-width:100%}
+.select-wrap::after{content:"";position:absolute;right:13px;top:calc(50% - 5px);width:7px;height:7px;border-right:1.7px solid #546c62;border-bottom:1.7px solid #546c62;transform:rotate(45deg);pointer-events:none}
+select{border:1px solid #bacbc0;appearance:none;background:#fff;padding:5px 32px 5px 10px;border-radius:5px;min-height:35px;max-width:100%;font-size:14px}
+.graph-field{position:relative;background-color:#fafbf7;background-image:radial-gradient(#d6dfd4 .8px,transparent .9px);background-size:15px 15px;isolation:isolate}
+#graph-lines{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:-1;overflow:visible}
+.lanes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(18px,2.1vw,42px);padding:16px clamp(14px,1.5vw,26px) 19px;min-height:336px}
+.lane{display:flex;flex-direction:column;min-width:0}
+.stage{display:flex;align-items:center;gap:7px;color:#455d52;font-weight:650;font-size:14px;margin:0 0 10px;border-bottom:1px solid #cedbd0;padding-bottom:8px;white-space:nowrap}
+.stage::before{content:"";width:6px;height:6px;background:#8aa495;transform:rotate(45deg);flex:none}
+.nodes{display:flex;flex:1;flex-direction:column;justify-content:center;gap:9px;min-width:0}
+.node{text-align:left;position:relative;background:#fff;border:1px solid #c6d4ca;border-radius:7px;padding:8px 9px;min-height:50px;display:flex;align-items:center;gap:7px;line-height:1.25;width:100%;overflow-wrap:anywhere}
+.node:hover{border-color:#5a907a;background:#f7fbf6}.node.chosen{background:#e4f3ea;border:1.7px solid #317a60;box-shadow:0 0 0 1px #317a6011}
+.node.chosen[data-state="off"]{background:#edf0ec;border-color:#718477}.node.chosen[data-state="reserve"]{border-style:dashed}
+.node[data-state="off"]{color:#59675e;background:#f3f4ef}.node[data-state="reserve"]:not(.chosen){border-style:dashed}
+.node .node-icon{display:grid;place-items:center;flex:none;width:29px;height:29px;border-radius:7px;background:var(--badge,#e7efe8);color:var(--pigment,#216652)}.node .node-icon .icon{width:19px;height:19px}
+.node-text{display:block;min-width:0}.node-name{display:block;font-size:clamp(14px,1.08vw,17px);font-weight:650}.node-meta{display:block;font-size:12px;color:#52685e;font-variant-numeric:tabular-nums;margin-top:4px;line-height:1.3}
+.placeholder{padding:12px 7px;text-align:center;color:#667b6e;font-size:13px;border:1px dashed #bdccbf;background:#f8faf4e8;border-radius:5px}
+.legend{display:flex;align-items:center;flex-wrap:wrap;gap:18px;padding:9px 18px;border-block:1px solid var(--line);color:var(--muted);font-size:13px}.legend span:not(.legend-direction){display:inline-flex;align-items:center;gap:6px}
+.legend i{width:23px;border-top:2px solid #23715e}.legend i.reserve{border-top:2px dashed #987034}.legend i.off{border-top:2px dotted #738177}
+.route-info{padding:14px 20px 17px}.detail-top{display:flex;align-items:center;justify-content:space-between;gap:12px}.eyebrow{font-size:12px}
+h2{font-size:21px;letter-spacing:-.025em}.route-info h2{margin-top:1px}.status{font-size:13px;border-radius:4px;padding:2px 9px;font-weight:650;background:#e2f2e7;color:#235c42;white-space:nowrap}
+.status[data-state="off"]{color:#46554b;background:#e9eee9}.status[data-state="reserve"]{color:#754d18;background:#f8eed9}
+.route-info p,.annual-description{font-size:15px;color:#466057;margin-top:7px}.route-info .chain{font-size:16px;font-weight:620;color:#1a4c3f}
+.route-action button,.text-button{display:inline-flex;align-items:center;gap:6px;margin-top:10px;border:1px solid #b8d1be;border-radius:5px;background:#f2f8f1;color:#1c6047;font-size:14px;font-weight:600;padding:5px 10px}.route-action button:hover{background:#e3f1e5}
+.aside-head{display:flex;align-items:center;justify-content:space-between;padding:0 15px 0 18px;height:58px}.aside-head h2{justify-content:flex-start;font-size:18px;gap:7px}.aside-head h2 .icon{color:#326654}
+.icon-button{background:transparent;border:1px solid #d1dfd5;border-radius:5px;width:32px;height:32px;padding:5px;color:#426356}.icon-button:hover{background:#edf5ef}
+.map{background:#143637;color:#eff8ed;line-height:0}.map svg{display:block;width:100%;height:auto;max-height:320px}
+.site-list,.metrics{padding:12px 17px 14px}.site-list{border-bottom:1px solid var(--line)}.site-list h3,.metrics h3{font-size:14px;font-weight:650;margin:0 0 7px;color:#4e655a}
+.places{display:flex;flex-wrap:wrap;gap:5px}.place{font-size:13px;color:#2d5946;background:#f0f5ef;border-radius:4px;padding:2px 6px}
+.metric-row{padding:7px 0;display:flex;justify-content:space-between;align-items:baseline;gap:10px;border-top:1px solid #e1e9e2}.metric-row span{font-size:13px;color:#50665b}.metric-row strong{font-family:var(--mono),"Noto Sans CJK SC",sans-serif;font-size:16px;font-weight:650;text-align:right;color:#173f38}
+footer{display:flex;justify-content:space-between;gap:12px;color:#576d60;font-size:12px;padding:16px 2px 22px}
+.annual-tools label{font-size:14px;font-weight:650}.annual-heading{display:flex;align-items:baseline;justify-content:space-between;gap:14px;padding:17px 19px 0}.annual-heading h2{font-size:21px}.annual-heading span{font:13px var(--mono);color:var(--muted)}
+.sankey{background:#fafbf7;margin-top:10px;overflow-x:auto}.sankey svg{display:block;width:100%;min-width:555px;height:auto}.sankey .empty{padding:45px 23px;color:var(--muted)}
+.annual-description{margin:0;padding:13px 20px;line-height:1.65}.values{padding:0 20px 16px;font-size:14px}.values summary{cursor:pointer;color:#256246;font-weight:650;width:fit-content}.values table{width:100%;border-collapse:collapse;margin-top:8px}td,th{text-align:left;padding:6px;border-bottom:1px solid #dbe5dd}th{color:var(--muted)}td:last-child,th:last-child{text-align:right;font-variant-numeric:tabular-nums}
+dialog{border:1px solid #b7cbbf;border-radius:12px;padding:0;width:min(660px,calc(100vw - 26px));max-height:92vh;color:var(--ink);background:#fff;box-shadow:0 18px 78px #112c2b40}dialog::backdrop{background:#132f2bb3}
+.dialog-head{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding:13px 18px}.dialog-copy{padding:16px 21px 22px}.dialog-copy h3{margin:12px 0 3px;font-size:16px}.dialog-copy p{color:#486156;font-size:15px}.dialog-copy a{color:#165e49;text-underline-offset:3px}
+.big-map{background:#143637}.big-map svg{display:block;width:100%;height:min(53vh,490px)}.map-note{padding:12px 20px;font-size:14px;color:var(--muted)}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(max-width:1150px){.workspace{grid-template-columns:minmax(0,2.15fr) minmax(260px,.9fr);gap:12px}.lanes{gap:18px;padding-inline:12px}.node{padding:8px 6px;gap:5px}.node .node-icon{width:23px;height:25px}.toolbar-note{font-size:12px}}
+@media(max-width:930px){.workspace{grid-template-columns:1fr}.spatial{display:grid;grid-template-columns:1fr 1fr}.aside-head{grid-column:1/-1}.map{grid-column:1;grid-row:2/4}.site-list,.metrics{grid-column:2}.spatial .map svg{max-height:290px}.conditions{gap:9px}.intro{padding-block:23px 21px}.lanes{gap:24px}.node{padding:8px 10px}}
+@media(max-width:650px){.mast-content,.shell{padding-inline:14px}.mast-content{height:49px}.brand{gap:7px}.brand strong{font-size:17px}.world-name{font-size:13px}.intro{display:block;padding:19px 1px 15px}.intro p{font-size:14px}.conditions{gap:18px;margin-top:14px}.conditions>div{display:flex;align-items:center;gap:5px}.control-label{font-size:12px;margin:0}.segments button{padding:3px 8px}.segments .icon{display:none}.conditions .segments button{font-size:13px}.tabs{height:48px}.graph-tools,.annual-tools{padding:9px 11px;gap:8px}.graph-tools{min-height:50px}.toolbar-note{font-size:12px}.graph-field{padding:5px 0}#graph-lines{display:none}.lanes{display:flex;flex-direction:column;padding:4px 11px;gap:0;min-height:auto}.lane{display:grid;grid-template-columns:66px 1fr;align-items:start;gap:7px;border-bottom:1px solid #d9e4d9;padding:8px 0}.lane:last-child{border:0}.stage{font-size:12px;white-space:normal;margin:4px 0;border:0;padding:0;gap:4px}.stage::before{width:4px;height:4px}.nodes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;justify-content:start}.nodes>.placeholder:only-child{grid-column:1/-1;padding:5px}.node{min-height:39px;padding:5px 6px;gap:4px}.node .node-icon{width:18px;height:21px}.node .node-icon .icon{width:15px;height:15px}.node-name{font-size:13px}.node-meta{font-size:11px;margin-top:2px}.legend{padding:7px 11px;gap:10px;font-size:12px}.legend-direction{display:none}.route-info{padding:12px}.route-info p{font-size:14px}.spatial{display:block}.spatial .map svg{max-height:305px}.route-info h2,.annual-heading h2{font-size:19px}footer{display:block}footer span{display:block}.annual-heading{padding:12px 12px 0}.annual-description,.values{padding-inline:12px}.select-wrap select{font-size:13px}.route-info .chain{font-size:14px}.reference{font-size:13px}}
+@media(max-width:380px){.conditions{gap:6px;justify-content:space-between}.control-label{font-size:11px}.conditions .segments button{padding-inline:6px}.toolbar-note{display:none}.brand-rule{margin:0}.node-name{font-size:12px}}
+
+@media(max-width:650px){
+  .lane{position:relative;grid-template-columns:75px minmax(0,1fr)}
+  .stage{padding-left:8px;gap:0;position:relative}
+  .stage::before{position:absolute;left:0;top:7px;background:#53846d}
+  .lane.connected::after{content:"";position:absolute;left:1px;top:24px;bottom:-16px;border-left:1px solid #48856a;pointer-events:none}
+  .lane.connected[data-state="reserve"]::after{border-left:1px dashed #906630}
+  .lane.connected[data-state="off"]::after{border-left:1px dotted #657668}
+  .sankey svg{min-width:0}
+}
+
+</style>
+</head>
+<body>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+<symbol id="i-cube" viewBox="0 0 32 32"><path d="m16 2 12 7v14l-12 7-12-7V9Z M4 9l12 7 12-7 M16 16v14 M10 5.5l12 7v7"/></symbol>
+<symbol id="i-flow" viewBox="0 0 24 24"><rect x="2" y="9" width="5" height="6" rx="1"/><rect x="17" y="3" width="5" height="6" rx="1"/><rect x="17" y="15" width="5" height="6" rx="1"/><path d="M7 12h3q2 0 2-2V8q0-2 2-2h3 M10 12q2 0 2 2v2q0 2 2 2h3"/></symbol>
+<symbol id="i-bands" viewBox="0 0 24 24"><path d="M2 4h4c5 0 7 0 11 0h5v5h-5c-4 0-6-1-11-1H2Z M2 11h4c5 0 8 5 11 5h5v4h-5c-5 0-8-6-11-6H2Z"/></symbol>
+<symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.5 1.5m11.2 11.2 1.5 1.5m0-14.2-1.5 1.5M6.4 17.6l-1.5 1.5"/></symbol>
+<symbol id="i-geo" viewBox="0 0 24 24"><path d="m2 19 5-7 3 4 5-9 7 12H2Zm6-14c-2-2 1-2 0-4m5 4c-2-2 1-2 0-4"/></symbol>
+<symbol id="i-wind" viewBox="0 0 24 24"><path d="M2 8h12a3 3 0 1 0-3-3M2 12h17a3 3 0 1 1-3 3M3 16h5a3 3 0 1 1-3 3"/></symbol>
+<symbol id="i-tide" viewBox="0 0 24 24"><path d="M2 7c3-4 6 4 10 0s7 3 10-1M2 12c3-4 6 4 10 0s7 3 10-1M2 17c3-4 6 4 10 0s7 3 10-1"/></symbol>
+<symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 15.5A9 9 0 0 1 8.5 4a9 9 0 1 0 11.5 11.5Z"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2"/></symbol>
+<symbol id="i-expand" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M3 4h6q3 0 3 3 0-3 3-3h6v15h-6q-2 0-3 2-1-2-3-2H3Z M12 7v14"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+<symbol id="i-link" viewBox="0 0 24 24"><path d="m9 15 6-6M6 13l-1 1a4 4 0 0 0 6 6l4-4m3-5 1-1a4 4 0 0 0-6-6L9 8"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></symbol>
+</defs></svg>
+<header class="mast">
+  <div class="mast-content"><div class="brand"><svg class="cube" aria-hidden="true"><use href="#i-cube"/></svg><strong>百万立方</strong><span class="brand-rule"></span><span class="world-name">活着就满组</span></div>
+  <button class="reference" id="reference"><svg class="icon"><use href="#i-book"/></svg>设计依据</button></div>
+</header>
+<main class="shell">
+  <div class="intro">
+    <div><h1>能源流向图</h1><p>从自然来源逐层追踪能量，也可以从用能终端反查供给。</p></div>
+    <div class="conditions" id="conditions" role="group" aria-label="运行工况">
+      <div><span class="control-label">光照工况</span><div class="segments" role="group" aria-label="光照工况"><button data-light="day"><svg class="icon"><use href="#i-sun"/></svg>日间</button><button data-light="night"><svg class="icon"><use href="#i-moon"/></svg>夜间</button></div></div>
+      <div><span class="control-label">西南潮泵</span><div class="segments" role="group" aria-label="西南潮泵"><button data-pump="on">运行</button><button data-pump="off">停运</button></div></div>
+    </div>
+  </div>
+  <div class="workspace">
+    <section class="panel explore" aria-label="能源图表">
+      <div class="tabs" role="group" aria-label="图表视图">
+        <button id="tab-graph" data-view="graph"><svg class="icon"><use href="#i-flow"/></svg>路径拓扑</button>
+        <button id="tab-annual" data-view="annual"><svg class="icon"><use href="#i-bands"/></svg>年度桑基图</button>
+      </div>
+      <div id="graph-view"><h2 class="sr-only">分层能源路径</h2>
+        <div class="graph-tools"><div class="segments direction" role="group" aria-label="追踪方向"><button data-mode="source">按来源展开</button><button data-mode="end">按终端反查</button></div>
+          <label id="terminal-control" class="select-wrap" hidden><span class="sr-only">选择用能终端</span><select id="terminal"></select></label>
+          <span id="direction-hint" class="toolbar-note">点击节点展开下一层</span>
+        </div>
+        <div class="graph-field" id="graph-field"><svg id="graph-lines" aria-hidden="true"></svg><div id="lanes" class="lanes"></div></div>
+        <div class="legend"><span><i></i>供给</span><span><i class="reserve"></i>后备</span><span><i class="off"></i>停供</span><span class="legend-direction">能量从来源流向终端</span></div>
+        <section class="route-info" aria-labelledby="route-title"><div class="detail-top"><div><div class="eyebrow">所选路径</div><h2 id="route-title"></h2></div><span id="route-status" class="status"></span></div>
+          <p class="chain" id="route-chain"></p><p id="route-explain"></p><div class="route-action" id="route-action"></div>
+        </section>
+      </div>
+      <div id="annual-view" hidden>
+        <div class="annual-tools"><label for="ledger">年度账目</label><span class="select-wrap"><select id="ledger"></select></span><div id="bound-control" class="segments" role="group" aria-label="潮流资源估算端点" hidden><button data-bound="low">下限</button><button data-bound="high">上限</button></div></div>
+        <div class="annual-heading"><h2 id="annual-name"></h2><span id="annual-unit"></span></div>
+        <div id="sankey" class="sankey"></div><div id="annual-description" class="annual-description"></div>
+        <details class="values" id="values"><summary>逐项数值</summary><div id="values-table"></div></details>
+      </div>
+    </section>
+    <aside class="panel spatial" aria-labelledby="map-heading">
+      <header class="aside-head"><h2 id="map-heading"><svg class="icon"><use href="#i-pin"/></svg>设施区位</h2><button id="enlarge" class="icon-button" aria-label="放大区位图" title="放大区位图"><svg class="icon"><use href="#i-expand"/></svg></button></header>
+      <div id="map" class="map"></div>
+      <div class="site-list" id="site-list"></div>
+      <div class="metrics" id="metrics"></div>
+    </aside>
+  </div>
+  <footer><span>百万立方 · 工业与能源设计</span><span>城市平面图 · 农业 V1.5 · 公建与主医院分表</span></footer>
+</main>
+<dialog id="dialog" aria-labelledby="dialog-title"><div class="dialog-head"><h2 id="dialog-title"></h2><button class="icon-button" id="dismiss" aria-label="关闭"><svg class="icon"><use href="#i-close"/></svg></button></div><div id="dialog-content"></div></dialog>
+<div id="announcement" class="sr-only" aria-live="polite"></div>
+<noscript>请启用浏览器的 JavaScript 以展开能源路径和切换工况。</noscript>
+<script>
+'use strict';
+
+// Metres east and south from the bounding square's NW corner.
+const places = {
+ mirrorsW:[201,79,'北区西镜场'],mirrorsE:[267,79,'北区东镜场'],northPV:[313,85,'北区东屋面'],cityPV:[425,190,'光影城屋面'],westRoof:[68,193,'西区屋面'],waterRoof:[163,245,'水务屋面'],
+ cityRoof:[244,205,'院坊屋面'],medPV:[165,153,'医院光伏'], geo:[270.5,103.5,'北厂 B1'],north:[207,96,'北工业区'],west:[37,162,'西区机床'],westPlant:[68,204,'西工业区'],electronics:[311,91,'电子间'],
+ bus:[245,132,'直流母线'],home:[246,231,'院坊与诊所'],hospital:[164,169,'主医院'],cinema:[426,230,'光影城'],food:[80,250,'食品厂'],water:[154,273,'水厂岸泵'],mbr:[148,228,'污水处理厂'],spa:[329,246,'铜穹汤'],publicB:[246,160,'五局合署'],det:[332,168,'拘留所'],workX:[111,99,'西北工坊'],workD:[384,99,'东北工坊'],
+ ta:[177,395,'潮泵甲'],tb:[197,415,'潮泵乙'],a1:[70,298,'A1 岸基农业'],wn1:[39,149,'西风机 1'],wn2:[81,149,'西风机 2'],nn1:[285,37,'北风机 1'],nn2:[318,37,'北风机 2'],
+ t1:[0,294,'T1 西货运站'],t2:[491.35,246,'T2 东客运站'],n0:[245.68,0,'N0 北站'],g1:[330.62,459.20,'G1 观测岛'],g2:[286.05,388,'G2 运动岛'],g3:[370,385,'G3 换乘岛']
+};
+const nodes = {};
+function node(id, name, meta, siteIds, detail, opts={}) {
+  nodes[id] = {name, meta, sites:siteIds ? siteIds.split(' ') : [], detail, ...opts};
+}
+
+node('solar','太阳能','屋面与步廊','','日照分别转化为电、热和作物化学能。',{icon:'sun',color:'#965700',wash:'#faedd3'});
+node('geo','地热能','北区地下 B1','geo','下列地热设备共用两对生产／回注井。原上限 194 GWh，扩容校核建议 224 GWh，须井试。',{icon:'geo',color:'#a04135',wash:'#f7e4de'});
+node('wind','风能','工业屋面','','屋面微风机就近带泵，岸基农业接公共液压网。',{icon:'wind',color:'#176e4f',wash:'#dfefe5'});
+node('tide','潮流能','西南内湾','','西南潮泵向岸上送有压海水。当地潮流不作保底。',{icon:'tide',color:'#22658b',wash:'#deedf4'});
+
+node('pumps','潮泵甲、乙','每架 4 × 5 kW','ta tb','两架各有四个转子，各用短轴驱动同架海水泵。');
+node('pv','光伏板','PV 与医院专表','northPV cityPV cityRoof medPV','北厂、光影城、院坊共 1.50 ha，另有院顶 60.5 kWp。满配年电合计 4.28 GWh。院坊屋面净面积待核。');
+node('pvt','光伏光热板','1.50 ha','westRoof waterRoof cityRoof','西厂 6000、水务 2000、院坊 7000 m²，电与热分支计量。');
+node('flat','平板集热器','院坊 0.40 ha','cityRoof','01–04 坊各 1000 m²，合计热 3.36 GWh/年。');
+node('dish','碟式聚光镜','北区 · 40 台','mirrorsW mirrorsE','西侧六列 30 台用于金属与玻陶，东侧两列 10 台接制氢工序。');
+node('canopy','玻璃采光廊','约 5.3 ha','a1','48 段净宽 12 m 的候选步道，满铺投影 53,208 m²。生产与步行共用。');
+node('engine','井对与动力机','闪蒸二元机','geo','生产井与回注井各两口。闪蒸二元机提供北区短轴功，也可驱动液压站向西输送。');
+node('steamPlant','井对与分汽站','B1 分汽换热','geo','同一组井通过独立分汽支路直接供热，并可驱动吸收制冷。');
+node('generator','井对与轴发机','2 × 2.5 MW','geo','地热动力机带两台轴发电机，承担夜间负荷和低光后备。');
+node('roofWind','屋面微风机','四台 · 各 25 kW','wn1 wn2 nn1 nn2','西、北工业区屋面各两台，只驱动附近的泵及液压辅助设备。');
+
+node('seaPipe','承压海水管','转子短轴就地带泵','ta tb water','海上转子把轴功交给同架泵。两支承压管分别从甲、乙把海水送到岸上。');
+node('dc','分段直流母线','市政电网','bus','各路电源接分段直流网。按设计配电效率 90% 核算屋面电的可交付量。');
+node('hot','分级热水管','90 / 70 / 50 ℃','','屋面隔离换热后接入分级热水管。45–60 ℃ 光伏光热水先预热，较高温位由平板或地热补温。');
+node('solarWest','西侧焦点炉','30 台碟镜','mirrorsW','在焦点就地加热金属和玻陶。西区坯件运到北区热处理，再以固体运回。');
+node('solarEast','东侧高温接收器','10 台碟镜','mirrorsE','焦点热在北区高温接收端就地交付给密闭制氢设备。');
+node('daylight','自然采光','步廊直接受光','a1','不用夜间补光，不给连续低光记正常产量。');
+node('shaft','厂内短轴','北区就地做功','geo','地热动力机的短轴直接连接北工业区附近的泵。');
+node('hyd','闭式液压管','20 MPa 供回管','geo','北区液压站经北路、西路管廊送油，末端液压马达将压力能转回轴功，回油返站。');
+node('shorePump','液压站与岸泵','地热轴功驱泵','geo water','北区地热机组带液压站，水厂岸泵就地做功，接替停运潮泵的回洗与工艺补水任务。');
+node('steam','分级蒸汽专管','B1 分汽','geo','按温位分汽，送多效蒸馏、灭菌和 T2 蒸汽绞盘。');
+node('cold','吸收机与冷水管','7 ℃ 冷水','geo','地热抽汽驱动三台 1.5 MW 吸收机，冷水经二次换热供公建和游憩设施。');
+node('lowCold','轴驱低温机','独立二次冷链','geo','食品和医疗分设冷链，低于 0 ℃ 的负荷使用独立低温机。');
+node('nearPump','近端泵与液压辅助','屋面附近','','各屋面微风机就近带动本区小泵。');
+
+node('wash','水厂回洗与补水','水厂西南岸端','water','回洗和工艺补水可接受潮泵的有压海水，也可由地热驱动的岸泵保障。');
+node('tools','西区机床','机械加工','west','西线末端由液压马达驱动机床和压缩机，设计净机械峰值 0.60 MW。');
+node('agDrive','岸基农业机械','A1 与廊道','a1','A1、畜舍与廊道总计 1320 GJ/a 轴功。');
+node('agElec','农业仪控电','岸基 A1','a1','1,970 kWh/a，峰值小于 500 W。');
+node('public','院坊与主院用电','分表核算','home hospital','院坊 3.4854 GWh 已含诊所，主医院另计 0.542 GWh。');
+node('show','公建八项用电','含光影城 A','cinema publicB det home g1 g2 g3','八项年电 429.824 MWh，电峰合计约 247 kW，船艇充电另报。');
+node('travel','交通与充电','客运站务','n0 t1 t2 g2','客运站务 467400 kWh/a，沙滩小船另列 2290。');
+node('domHeat','院坊生活热水','热水专管','home','50 L/人日，升温 40 K，需 2.119 GWh/a，已在生活热额内。');
+node('processHeat','工业干燥','西工业区','westPlant','工艺干燥接入对应温位的供热支路。');
+node('farmHeat','农业干燥','A1 · 80–120 ℃','a1','烘干热 2212 GJ/a，由分汽隔离换热供给。');
+node('pool','G1 台阶温池','36 ℃ 三阶独立','t2 g3 g1','与陆泉共用独立 70/50 ℃ 二次专管，G1 设置 3 × 40 kW 板换。');
+node('metal','金属与玻陶热加工','北工业区','mirrorsW','西侧镜场的到件年能力约 1.30 GWh，对应金属、玻陶等热加工。');
+node('hydrogen','高温制氢','北区工序 28','mirrorsE','东侧镜场的年交付能力约 0.43 GWh，制氢热预算 0.34 GWh/年。');
+node('crops','农业光合','步行廊道','a1','取 30 g/(m²·d) × 330 d，4.4 km 约 522.72 t 干基。48 段候选长 4,434 m，未扣遮阴。');
+node('northPump','北区厂内泵','北工业区','north','短轴在北工业区就地交付机械功。');
+node('freight','T1 岸站货运','西货运站','t1','西岸液压支路接货运设备。');
+node('med','水厂多效蒸馏','海水淡化','water','87,817 m³ 需热 5.489 GWh，最大年度预算 8.5 GWh。潮泵提供的回洗水与蒸馏所需的热分别计量。');
+node('sterile','工业与医疗灭菌','西区与医院','westPlant hospital','对应温位的蒸汽供工业及医疗灭菌。');
+node('winch','T2 蒸汽绞盘','东客运站','t2','地热蒸汽在岸站就地驱动绞盘，服务 T2 至 G3 的轮渡。');
+node('publicCold','医院与公共冷站','院址在西','hospital publicB det','主院 510 MWh 冷，峰值 350 kW。八处公建 638.965 MWh，按建筑分表。');
+node('cityCold','光影城供冷','场馆 A','cinema','场馆 436.254 MWh 已含八处公建，峰值 594.7 kW。');
+node('electroCold','电子间供冷','北工业区','electronics','北区电子间的二次冷水回路按 12 / 18 ℃ 运行。');
+node('playCold','三岛及两冷池','独立换热','g1 g2 g3 spa','三岛建筑 41.115 MWh 冷已在公建项内。两冷池另留 30 MWh。');
+node('coldChain','食品冷藏','西区食品厂','food','食品冷藏按 0–4 ℃ 运行，低于零度的负荷另用独立低温机。');
+node('medicalCold','医疗冷藏','医院独立冷链','hospital','医疗冷藏单独换热，低温端接轴驱压缩机。');
+node('roPump','轴驱高压泵','压力交换回收','water','地热抽汽不足时，轴功带动高压泵，配合压力交换器启动备用反渗透。');
+node('ro','水厂反渗透淡化','抽汽不足时备用','water','备用反渗透与被替代的多效蒸馏按时段分别计量。');
+node('instrument','工业仪控用电','设备台检与控制','westPlant north','工业仪控和在线检测接分段直流网，信息用电预留 0.025 GWh/年子表。');
+node('stageLight','G3 舞台与撤离用电','东南游憩岛','t2 g3','电缆经 T2 接入 G3，值守照明与撤离从站务分表，露天舞台声光仅从公共余额按场次另批。');
+node('smallPump','工业区近端泵','西、北屋面附近','westPlant north','四台微风机供近端泵，全年保底调度取零。');
+
+node('spa','陆上铜穹汤','四热池','spa','4 × 25 kW。两处热池共限年热 400 MWh，夏季独立于海水。');
+node('warm','全年常热专管','HX-0 · 250 kW','geo','盲板上游换热，70/50 ℃，峰时 10.77 m³/h。');
+node('work','日用品工坊','X / D','workX workD','两厂轴功 64 MWh，热端 240 MWh 含 50 MWh 制冷驱动热。');
+node('ww','排水与膜站','水务区北侧','mbr','常年进厂约 256.52 m³/d，设计 400 m³/d，满载等效上限 262.8 MWh/a。');
+node('homeCold','院坊分区冷机','轴驱 · COP 4','home','7.94 GWh 冷量，按 COP 4 验算轴功 1.985 GWh。');
+const sources = ['solar','geo','wind','tide'];
+const paths = [];
+function connect(source, device, carrier, terminals, rule='always') {
+  for (const end of terminals.split(' ')) {
+    paths.push({ids:[source,device,carrier,end],rule});
+  }
+}
+connect('tide','pumps','seaPipe','wash','tidePumps');
+connect('geo','engine','hyd','tools freight ww work agDrive homeCold');
+connect('geo','steamPlant','warm','spa pool');
+connect('geo','engine','shaft','northPump');
+connect('geo','engine','shorePump','wash','washBackup');
+connect('geo','engine','lowCold','coldChain medicalCold');
+connect('geo','engine','roPump','ro','roBackup');
+connect('geo','steamPlant','steam','med sterile winch farmHeat work');
+connect('geo','steamPlant','hot','domHeat processHeat');
+connect('geo','steamPlant','cold','publicCold cityCold electroCold playCold coldChain medicalCold');
+connect('geo','generator','dc','public show travel instrument stageLight agElec ww','nightGen');
+connect('solar','pv','dc','public show travel instrument stageLight agElec ww','sun');
+connect('solar','pvt','dc','public show travel instrument stageLight agElec ww','sun');
+connect('solar','pvt','hot','domHeat processHeat','sun');
+connect('solar','flat','hot','domHeat processHeat','sun');
+connect('solar','dish','solarWest','metal','sun');
+connect('solar','dish','solarEast','hydrogen','sun');
+connect('solar','canopy','daylight','crops','sun');
+connect('wind','roofWind','nearPump','smallPump');
+
+// Each stage of an annual account uses one physical boundary and one unit.
+const account = (name, unit, columns, links, note, sites) => ({name,unit,columns,links,note,sites:sites.split(' ')});
+const ledgers = {
+  geo: account('地热扩容校核','GWh/年',[
+    [['井口取热',224]],[['做功循环',200],['直接供热',24]],
+    [['机端轴功',28.6],['冷端排热',171.4,'loss'],['可交付热',21.6],['供热损失',2.4,'loss']]
+  ],[[[0,0,200],[0,1,24]],[[0,0,28.6],[0,1,171.4],[1,2,21.6],[1,3,2.4]]],
+  '原上限 194 GWh。全年叠加压力测试需机端 22.1455、热 16.607 GWh。新上限待井试，未获支撑时按旧额度限载。','geo'),
+  electric: account('全域屋面发电','GWh/年',[
+    [['光伏含医院',4.28],['光伏光热电',4.20]],[['设备端电量',8.48]],[['可交付电量',7.632],['配电损失',0.848,'loss']]
+  ],[[[0,0,4.28],[1,0,4.20]],[[0,0,7.632],[0,1,0.848]]],
+  '满配含主医院 80 MWh，配电效率 90%。若院坊屋面全撤，年交付降至 4.104 GWh。','northPV cityPV medPV westRoof waterRoof cityRoof bus'),
+  demand: account('终端用电预算','MWh/年',[
+    [['日间电',3269.69],['夜间轴发',2200]],[['供电合计',5469.69]],
+    [['十二坊',3485.4],['主医院',542],['公建八项',429.824],['交通与小船',469.69],['控制等额度',542.776]]
+  ],[[[0,0,3269.69],[1,0,2200]],[[0,0,3485.4],[0,1,542],[0,2,429.824],[0,3,469.69],[0,4,542.776]]],
+  '控制等额度含工业 25、农业 1.97 和剩余公共配额 515.806 MWh。','home hospital cinema a1 t1 t2 bus'),
+  focus: account('北区太阳炉到件热','GWh/年',[
+    [['镜场焦点热',2.17]],[['到达工件',1.74],['焦点至工件损失',0.43,'loss']]
+  ],[[[0,0,1.74],[0,1,0.43]]],'按约 80% 综合交付率取整。到件能力约 1.74 GWh，其中高温工艺的年度需求为 1.38 GWh。','mirrorsW mirrorsE'),
+  roofHeat: account('主平台屋面集热','GWh/年',[
+    [['光伏光热产热',8.40],['平板集热',3.36]],[['设备端热量',11.76]]
+  ],[[[0,0,8.40],[1,0,3.36]]],'此账到集热设备出口。进入热水管后的损失与各建筑分项用热尚无独立年量。','westRoof waterRoof cityRoof'),
+  roofWind: account('工业屋面风机轴功','MWh/年',[
+    [['西区两台',78.84],['北区两台',78.84]],[['机端轴功',157.68]]
+  ],[[[0,0,78.84],[1,0,78.84]]],'每区两台 25 kW，按 8,760 小时、容量因子 0.18 推算。记到机端，泵后交付量待计量。','wn1 wn2 nn1 nn2'),
+  farm: account('岸基农业轴功','GJ/年',[
+    [['循环泵',798],['加工线',356],['辅机',143],['畜舍',23]],[['轴端合计',1320]]
+  ],[[[0,0,798],[1,0,356],[2,0,143],[3,0,23]]],'岸基 V1.5，工艺热 2212 GJ 和电 1970 kWh 另计。','geo a1')
+};
+function tidalLedger(high) {
+  const input=high?41.1:13.7, delivered=high?28.8:9.6, loss=high?12.3:4.1;
+  return account('西南潮泵水力交付','MWh/年',[
+    [['两架转子机端',input]],[['交付水力功',delivered],['泵与管损失',loss,'loss']]
+  ],[[[0,0,delivered],[0,1,loss]]],
+  '两架合计，泵管综合效率按 70%。上下限分别采用 178 与 533 W/m² 当地流能估计，来自同一端点的数值配对核算。全年保底水力功取零。','ta tb water');
+}
+ledgers.tidal=tidalLedger(false);
+const sourceMetrics = {
+  solar:[['光伏单位面积年产电','280 kWh/m²'],['含医院屋面年产电','8.48 GWh']],
+  geo:[['单井对额定热功率','38.3 MW'],['井试前扩容校核','224 GWh']],
+  wind:[['屋顶风机单台额定','25 kW'],['共四台年机端','157.68 MWh']],
+  tide:[['每架潮泵转子额定','20 kW'],['双架年交付水力功','9.6–28.8 MWh']]
+};
+const deviceMetrics = {
+  pv:[['含医院组件面积','15,253 m²'],['全域光伏电','4.28 GWh']],
+  pvt:[['每平方米年产电','280 kWh'],['每平方米年产热','560 kWh']],
+  flat:[['有效组件面积','4,000 m²'],['每平方米年集热','840 kWh']],
+  dish:[['每平方米镜面年焦点热','480 kWh'],['全场年到件热','1.74 GWh']],
+  canopy:[['廊道长','4.4 km'],['受光宽','12 m']],
+  engine:[['单井对额定热功率','38.3 MW'],['拟扩容机端年上限','28.60 GWh']],
+  steamPlant:[['独立供热年取热预算','24 GWh'],['年可交付热量上限','21.60 GWh']],
+  generator:[['地热轴发机','2 × 2.5 MW']],
+  roofWind:[['每台屋顶风机','25 kW'],['四台年机端轴功','0.158 GWh']],
+};
+
+
+
+const $ = id => document.getElementById(id);
+const icon = name => '<svg class="icon" aria-hidden="true"><use href="#i-'+name+'"/></svg>';
+const stageNames = ['自然来源','采集装置','转换与输送','用能终端'];
+const stateNames = {active:'供给',reserve:'后备',off:'停供'};
+const rank = {active:0,reserve:1,off:2};
+const unique = values => [...new Set(values)];
+const nameOf = id => nodes[id].name;
+const state = {view:'graph',mode:'source',light:'day',pump:'on',picked:['geo','steamPlant','warm','spa'],terminal:'spa',pinned:null,ledger:'geo',bound:'low'};
+function availability(path) {
+  switch (path.rule) {
+    case 'sun': return state.light==='night'?'off':'active';
+    case 'nightGen': return state.light==='night'?'active':'reserve';
+    case 'tidePumps': return state.pump==='on'?'active':'off';
+    case 'washBackup': return state.pump==='off'?'active':'reserve';
+    case 'roBackup': return 'reserve';
+    default: return 'active';
+  }
+}
+function preferred(rows) {
+  return rows.reduce((best,p) => !best || rank[availability(p)]<rank[availability(best)] ? p : best,null);
+}
+function matchesPrefix(path,prefix) { return prefix.every((id,i)=>!id || path.ids[i]===id); }
+function terminalPaths() { return paths.filter(p=>p.ids[3]===state.terminal); }
+function upstream() {
+  const rows=terminalPaths();
+  return rows.includes(state.pinned) ? state.pinned : preferred(rows);
+}
+function selection() {
+  return state.mode==='end' ? upstream().ids : state.picked;
+}
+function selectedRoute() {
+  if (state.mode==='end') return upstream();
+  return state.picked.length===4 ? paths.find(p=>matchesPrefix(p,state.picked)) : null;
+}
+function statusFor(rows) { return availability(preferred(rows)); }
+function currentStatus() {
+  const route=selectedRoute();
+  return route ? availability(route) : statusFor(paths.filter(p=>matchesPrefix(p,state.picked)));
+}
+function contextText(p) {
+  switch (p.rule) {
+    case 'tidePumps': return state.pump==='on'?'转子用短轴带动同架水泵。跨海管线送到水厂的是有压海水。':'西南两架潮泵停运，水厂由北区地热驱动的岸泵接替。';
+    case 'washBackup': return state.pump==='off'?'两架潮泵停运，北区地热机组经液压站驱动水厂岸泵，继续供回洗和工艺补水。':'潮泵运行时，地热岸泵为这项用水保留后备能力。';
+    case 'nightGen': return state.light==='night'?'夜间由 B1 轴发机接入分段直流母线，继续供电。':'白天屋面发电可用，B1 轴发机在电量不足时补入同一母线。';
+
+    case 'sun':
+      if(state.light==='night' && p.ids[3]==='crops') return '夜间的自然采光暂停。连续低光时减产并调用粮库。';
+      if(state.light==='night') return '夜间这条太阳直供支路停供。'+(p.ids[3]==='metal'||p.ids[3]==='hydrogen'?'高温工序随直射日照排产。':'可从终端反查本工况下的其他来源。'); break;
+  }
+  if(['coldChain','medicalCold'].includes(p.ids[3])) return 'B1 冷水在独立二次站换热，轴驱低温机提供进一步制冷。这两条输入支路配合服务冷链。';
+  if(p.ids[2]==='hot' && p.ids[0]==='geo') return 'B1 分汽经隔离换热接入分级热水管，向所选终端供热或为低温太阳热补温。';
+  return nodes[p.ids[2]].detail + nodes[p.ids[3]].detail;
+}
+function deriveGraph() {
+  const selected=selection(), reverse=state.mode==='end';
+  let pool=reverse?terminalPaths():paths;
+  if(reverse){
+    // Keep sources feeding a shared carrier on adjacent rows in the reverse view.
+    const carriers=unique(pool.map(p=>p.ids[2]));
+    pool=carriers.flatMap(id=>pool.filter(p=>p.ids[2]===id));
+  }
+  const columns=stageNames.map((_,i)=>{
+    if(reverse) return unique(pool.map(p=>p.ids[i])).map(id=>({id,rows:pool.filter(p=>p.ids[i]===id)}));
+    if(i>selected.length) return [];
+    const candidates=pool.filter(p=>matchesPrefix(p,selected.slice(0,i)));
+    const ids=i===0?sources:unique(candidates.map(p=>p.ids[i]));
+    return ids.map(id=>({id,rows:candidates.filter(p=>p.ids[i]===id)}));
+  });
+  const edges=[];
+  for(let i=0;i<3;i++){
+    if(!reverse && i>=selected.length) break;
+    const rows=reverse?pool:pool.filter(p=>matchesPrefix(p,selected.slice(0,i+1)));
+    const pairs=new Map();
+    for(const p of rows){
+      const key=p.ids[i]+'/'+p.ids[i+1];
+      if(!pairs.has(key)) pairs.set(key,{from:p.ids[i],to:p.ids[i+1],level:i,rows:[]});
+      pairs.get(key).rows.push(p);
+    }
+    for(const pair of pairs.values()) {
+      pair.chosen=selected[i]===pair.from && selected[i+1]===pair.to;
+      edges.push(pair);
+    }
+  }
+  return {columns,edges,selected};
+}
+let graphEdges=[];
+function renderGraph() {
+  const {columns,edges,selected}=deriveGraph();
+  graphEdges=edges;
+  $('lanes').innerHTML=columns.map((items,i)=>{
+    const buttons=items.map(({id,rows})=>{
+      const n=nodes[id], s=statusFor(rows), chosen=selected[i]===id;
+      const badge=n.icon?'<span class="node-icon" style="--pigment:'+n.color+';--badge:'+n.wash+'">'+icon(n.icon)+'</span>':'';
+      let scope=n.meta;
+      if(state.mode==='end' && i===0){
+        if(id==='tide') scope='西南内湾';
+        if(id==='wind') scope='工业区屋面';
+        if(id==='solar'){
+          const dev=rows[0].ids[1];
+          scope={canopy:'A1 岸基农业',dish:'北区镜场'}[dev]||'主平台屋面';
+        }
+      }
+      const meta=scope+(s==='active'?'':' · '+(state.mode==='end'?'本路':'')+stateNames[s]);
+      return '<button class="node'+(chosen?' chosen':'')+'" data-stage="'+i+'" data-node="'+id+'" data-state="'+s+'" aria-pressed="'+chosen+'" aria-label="'+n.name+'，'+meta+'">'+badge+'<span class="node-text"><span class="node-name">'+n.name+'</span><span class="node-meta">'+meta+'</span></span></button>';
+    }).join('');
+    const blank=i===2?'先选择采集装置':'先选择输送支路';
+    return '<section class="lane'+(i<selected.length-1?' connected':'')+'" data-state="'+currentStatus()+'" aria-label="'+stageNames[i]+'"><h3 class="stage">'+stageNames[i]+'</h3><div class="nodes">'+(buttons||'<span class="placeholder">'+blank+'</span>')+'</div></section>';
+  }).join('');
+  requestAnimationFrame(drawEdges);
+}
+function drawEdges(){
+  const field=$('graph-field'), svg=$('graph-lines');
+  if(state.view!=='graph' || !field.clientWidth || getComputedStyle(svg).display==='none') return;
+  const box=field.getBoundingClientRect();
+  const color={active:'#23745e',reserve:'#9a713a',off:'#7d877e'};
+  const defs=Object.entries(color).map(([id,c])=>'<marker id="tip-'+id+'" markerUnits="userSpaceOnUse" markerWidth="6" markerHeight="7" refX="5.4" refY="3.5" orient="auto"><path d="M0 0 6 3.5 0 7Z" fill="'+c+'"/></marker>').join('');
+  const content=[...graphEdges].sort((a,b)=>Number(a.chosen)-Number(b.chosen)).map(e=>{
+    const a=field.querySelector('[data-stage="'+e.level+'"][data-node="'+e.from+'"]').getBoundingClientRect();
+    const b=field.querySelector('[data-stage="'+(e.level+1)+'"][data-node="'+e.to+'"]').getBoundingClientRect();
+    const x1=a.right-box.left, x2=b.left-box.left-1.8, y1=(a.top+a.bottom)/2-box.top, y2=(b.top+b.bottom)/2-box.top;
+    const mid=(x1+x2)/2, s=statusFor(e.rows), dash=s==='reserve'?'6 4':s==='off'?'2 4':'none';
+    return '<path d="M'+x1+' '+y1+' C'+mid+' '+y1+' '+mid+' '+y2+' '+x2+' '+y2+'" fill="none" stroke="'+color[s]+'" stroke-width="'+(e.chosen?2.4:1.5)+'" stroke-dasharray="'+dash+'" opacity="'+(e.chosen?1:.67)+'" marker-end="url(#tip-'+s+')" />';
+  }).join('');
+  svg.setAttribute('viewBox','0 0 '+box.width+' '+box.height);
+  svg.innerHTML='<defs>'+defs+'</defs>'+content;
+}
+function physicalChain(p) {
+  const [src,device,carrier,end]=p.ids;
+  if(carrier==='seaPipe') return ['潮流能','潮泵甲、乙的转子','短轴带动同架泵','承压海水管',nameOf(end)];
+  if(carrier==='shorePump') return ['地热能','生产井与闪蒸二元机','液压站及供回管','水厂岸泵',nameOf(end)];
+  if(carrier==='hyd') return ['地热能','闪蒸二元机','20 MPa 液压供回管','末端液压马达',nameOf(end)];
+  return [nameOf(src),nameOf(device),nameOf(carrier),nameOf(end)];
+}
+function renderDetail() {
+  const picked=selection(),p=selectedRoute(),s=currentStatus(),id=picked[picked.length-1];
+  $('route-title').textContent=nameOf(id);$('route-status').textContent=stateNames[s];$('route-status').dataset.state=s;
+  $('route-chain').textContent=(p?physicalChain(p):picked.map(nameOf)).join('  →  ');
+  $('route-explain').textContent=p?contextText(p):nodes[id].detail;
+  const action=$('route-action');action.replaceChildren();
+  if(p){
+    const btn=document.createElement('button');
+    btn.type='button';btn.dataset.trace=state.mode==='source'?'reverse':'forward';
+    btn.innerHTML=icon(state.mode==='source'?'search':'flow')+(state.mode==='source'?'反查此终端的供给':'沿此来源展开');
+    action.append(btn);
+  }
+}
+function routeSites(picked) {
+  const [src,device,carrier,end]=picked;
+  if(!device) return unique(paths.filter(p=>p.ids[0]===src).flatMap(p=>nodes[p.ids[1]].sites));
+  let deviceSites=nodes[device].sites;
+  if(device==='dish' && carrier) deviceSites=nodes[carrier].sites;
+  const endSites=end?nodes[end].sites:[];
+  return unique([...deviceSites,...(carrier?nodes[carrier].sites:[]),...endSites]);
+}
+function mapTraces(picked){
+  const [,dev,c,end]=picked;
+  if(c==='seaPipe') return [[[177,395],[150,317],[154,273]],[[197,415],[150,317],[154,273]]];
+  const trunk=[[270.5,103.5],[270.5,132]];
+  if(c==='warm'){
+    const split=[...trunk,[371,132],[371,246]];
+    const land=[...split,[329,246]],sea=[...split,[491.35,246],[491.35,347.43],[483.97,347.43],[370,385],[330.62,459.20]];
+    return end==='spa'?[land]:end==='pool'?[sea]:[land,sea];
+  }
+  if(c==='shorePump'||c==='hyd'){
+    const west=[...trunk,[124,132]];
+    const routes={wash:[[124,273],[154,273]],tools:[[124,162],[37,162]],freight:[[124,294],[0,294]],ww:[[124,228],[148,228]],agDrive:[[124,298],[70,298]]};
+    if(end==='work') return [[...west,[111,132],[111,99]],[...trunk,[384,132],[384,99]]];
+    if(end==='homeCold') return [[...trunk,[246,132],[246,231]]];
+    return [[...west,...(routes[end]||[])]];
+  }
+  return [];
+}
+const mapXY=(x,y)=>[50+x*.65,15+y*.65];
+function mapSVG(ids,traces,s,detail=false) {
+  const uid=detail?'large':'small',bright=s==='off'?'#bdc8bd':s==='reserve'?'#f5cc81':'#8ce7c6';
+  const pt=(x,y)=>mapXY(x,y).join(',');
+  const pathPoints=points=>points.map(p=>pt(...p)).join(' ');
+  const rect=(x,y,w,h)=>{const [a,b]=mapXY(x,y);return '<rect x="'+a+'" y="'+b+'" width="'+w*.65+'" height="'+h*.65+'" rx="1.5"/>';};
+  const circle=(x,y,r)=>{const [a,b]=mapXY(x,y);return '<circle cx="'+a+'" cy="'+b+'" r="'+r*.65+'"/>';};
+  const poly=coords=>'<polygon points="'+pathPoints(coords)+'"/>';
+  const oct=(cx,cy,r)=>poly([[-.414,-1],[.414,-1],[1,-.414],[1,.414],[.414,1],[-.414,1],[-1,.414],[-1,-.414]].map(([x,y])=>[cx+r*x,cy+r*y]));
+  let out='<svg viewBox="0 0 420 357" role="img" aria-label="设施区位图，高亮'+ids.map(id=>places[id][2]).join('、')+'" xmlns="http://www.w3.org/2000/svg"><defs><pattern id="grid-'+uid+'" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#416662" stroke-opacity=".42" stroke-width=".65"/></pattern></defs><rect width="420" height="357" fill="#153638"/><rect width="420" height="357" fill="url(#grid-'+uid+')"/>';
+  out+='<g fill="#294e46" stroke="#79978b" stroke-width="1.2">'+poly([[0,347.43],[0,143.92],[143.92,0],[347.43,0],[491.35,143.92],[491.35,347.43]])+'</g>';
+  out+='<g fill="#204547" stroke="#68847a" stroke-dasharray="3 4">'+poly([[0,347.43],[491.35,347.43],[347.43,491.35],[143.92,491.35]])+'</g>';
+  out+='<g fill="#5e624c" stroke="#92916c" stroke-width=".65">'+poly([[0,347.43],[246,294],[491.35,347.43]])+'</g>';
+  out+='<g fill="none" stroke="#587066" stroke-width="4.5" stroke-linecap="round"><polyline points="'+pathPoints([[124,294],[124,132],[371,132],[371,246]])+'"/></g>';
+  out+='<g fill="#3a5c50" stroke="#799282" stroke-width=".7">'+[[23, 145, 92, 126], [150, 31, 192, 92], [93, 87, 36, 24], [366, 87, 36, 24], [23, 277, 94, 42], [133, 143, 62, 48], [133, 204, 62, 90], [210, 139, 72, 43], [301, 143, 62, 48], [301, 205, 62, 92], [377, 144, 99, 177], [225, 274, 42, 17]].map(a=>rect(...a)).join('')+oct(246,231,45)+'</g>';
+  out+='<g fill="#315256" stroke="#749197">'+circle(370,385,24)+circle(286.05,388,24)+circle(330.62,459.20,24)+'</g>';
+  out+='<g stroke="'+bright+'" fill="none" stroke-width="1.7" stroke-linejoin="round" stroke-dasharray="'+(s==='off'?'2 4':'5 3')+'">'+traces.map(t=>'<polyline points="'+pathPoints(t)+'"/>').join('')+'</g>';
+  const marks=ids.map(id=>({id,pos:mapXY(...places[id].slice(0,2))}));
+  for(const {id,pos:[x,y]} of marks) out+='<g data-place="'+id+'"><title>'+places[id][2]+'</title><circle cx="'+x+'" cy="'+y+'" r="7" fill="'+bright+'" fill-opacity=".16"/><circle cx="'+x+'" cy="'+y+'" r="3.35" stroke="#163c39" stroke-width="1" fill="'+bright+'"/></g>';
+  const occupied=marks.map(({pos:[x,y]})=>[x-4,y-4,x+4,y+4]);
+  const intersects=(a,b)=>a[0]<b[2]&&a[2]>b[0]&&a[1]<b[3]&&a[3]>b[1];
+  const textWidth=t=>Array.from(t).reduce((w,c)=>w+(/[^\x00-\x7f]/.test(c)?11:6.4),0);
+  function label(x,y,t,positions,active){
+    const w=textWidth(t);
+    for(const [dx,dy,anchor] of positions){
+      const tx=x+dx,ty=y+dy,l=anchor==='end'?tx-w:anchor==='middle'?tx-w/2:tx;
+      const bounds=[l-1.5,ty-10.8,l+w+1.5,ty+2.5];
+      if(bounds[0]<4 || bounds[2]>416 || bounds[1]<8 || bounds[3]>342 || occupied.some(b=>intersects(b,bounds))) continue;
+      occupied.push(bounds);
+      if(active) out+='<path d="M'+x+' '+y+' L'+(tx+(anchor==='end'?2:-2))+' '+(ty-3)+'" stroke="'+bright+'" opacity=".7" stroke-width=".8"/>';
+      out+='<text x="'+tx+'" y="'+ty+'" text-anchor="'+anchor+'" fill="'+(active?bright:'#c0cfc0')+'" font-size="11" font-weight="'+(active?650:450)+'" stroke="#25463f" stroke-width="2.5" stroke-linejoin="round" paint-order="stroke">'+t+'</text>';
+      return;
+    }
+  }
+  const options=[[9,-7,'start'],[9,13,'start'],[-9,-7,'end'],[-9,13,'end'],[5,-16,'start'],[-5,21,'end']];
+  for(const {id,pos:[x,y]} of marks.slice(0,detail?16:6)) label(x,y,places[id][2],options,true);
+  for(const [x,y,t] of [[232,68,'北工业区'],[69,202,'西工业'],[246,231,'院坊'],[163,250,'水厂'],[426,228,'光影城'],[245,329,'沙滩'],[70,298,'A1'],[286,388,'G2'],[331,459,'G1'],[370,385,'G3'],[491,246,'T2'],[0,294,'T1'],[332,249,'温泉'],[164,167,'医院']]){
+    const [u,v]=mapXY(x,y);label(u,v,t,[[0,4,'middle']],false);
+  }
+  out+='<g fill="#cadec9" font-size="10" font-family="monospace"><path d="M24 40V24m-4 7 4-7 4 7" stroke="#bed8c4" fill="none"/><text x="24" y="18" text-anchor="middle">N</text></g><text x="16" y="346" font-size="11" fill="#bbd0c4">Environment · 岸基总图</text></svg>';
+  return out;
+}
+
+function suggestedLedger() {
+  const [source,device,carrier]=selection();
+  if(carrier==='dc') return 'demand';
+  if(selection()[3]==='agDrive') return 'farm';
+  if(source==='geo') return 'geo';
+  if(source==='wind') return 'roofWind';
+  if(source==='tide') return 'tidal';
+  if(device==='canopy') return 'noAccount';
+  if(device==='dish') return 'focus';
+  if(device==='flat'||(device==='pvt'&&carrier==='hot')) return 'roofHeat';
+  return 'electric';
+}
+function currentLedger() {
+  if(state.ledger==='tidal') return tidalLedger(state.bound==='high');
+  return ledgers[state.ledger];
+}
+const fmt = n => n.toLocaleString('en-US',{maximumFractionDigits:3});
+function sankeySVG(a) {
+  const total=a.columns[0].reduce((sum,n)=>sum+n[1],0);
+  const compact=window.matchMedia('(max-width:650px)').matches;
+  const width=compact?380:820,height=compact?284:312,pad=20,gap=compact?32:36;
+  const maxCount=Math.max(...a.columns.map(c=>c.length));
+  const scale=(height-2*pad-(maxCount-1)*gap)/total;
+  const xs=compact?(a.columns.length===2?[100,273]:[87,182,282]):(a.columns.length===2?[167,626]:[139,382,627]);
+  const bar=compact?6:10;
+  const colors=['#297962','#588f73','#367b84','#73966a'];
+  const data=a.columns.map((col,ci)=>{
+    let y=(height-(total*scale+(col.length-1)*gap))/2;
+    return col.map(([label,val,kind],i)=>{
+      const h=val*scale;
+      const n={label,val,x:xs[ci],y,h,input:y,output:y,color:kind==='loss'?'#aa7957':colors[i%colors.length],loss:kind==='loss'};
+      y+=h+gap;return n;
+    });
+  });
+  let bands='';
+  a.links.forEach((links,ci)=>{
+    for(const [from,to,val] of links){
+      const l=data[ci][from],r=data[ci+1][to];
+      const x=l.x+bar,x2=r.x,m=(x+x2)/2;
+      const u=l.output,v=r.input,h=val*scale;
+      const d='M'+x+' '+u+' C'+m+' '+u+' '+m+' '+v+' '+x2+' '+v+' V'+(v+h)+' C'+m+' '+(v+h)+' '+m+' '+(u+h)+' '+x+' '+(u+h)+' Z';
+      bands+='<path d="'+d+'" fill="'+(r.loss?'#d7b299':r.color)+'" fill-opacity="'+(r.loss?'.73':'.42')+'"><title>'+l.label+' → '+r.label+' · '+fmt(val)+' '+a.unit+'</title></path>';
+      l.output+=h;r.input+=h;
+    }
+  });
+  let bars='';
+  data.forEach((col,ci)=>col.forEach(n=>{
+    const spacing=compact?5:9,tx=ci===0?n.x-spacing:n.x+bar+spacing,ty=n.y+n.h/2;
+    const anchor=ci===0?'end':'start';
+    bars+='<rect x="'+n.x+'" y="'+n.y+'" width="'+bar+'" height="'+n.h+'" fill="'+n.color+'"/>'+
+      '<text x="'+tx+'" y="'+(ty-2)+'" text-anchor="'+anchor+'" font-size="'+(compact?12:16)+'" font-weight="650" fill="#203d32" stroke="#fafbf7" stroke-width="3" stroke-linejoin="round" paint-order="stroke">'+n.label+'</text>'+
+      '<text x="'+tx+'" y="'+(ty+16)+'" text-anchor="'+anchor+'" font-size="'+(compact?12:14)+'" fill="#435e50" stroke="#fafbf7" stroke-width="3" paint-order="stroke">'+fmt(n.val)+'</text>';
+  }));
+  return '<svg viewBox="0 0 '+width+' '+height+'" role="img" aria-label="'+a.name+'，流带宽度正比于同一年度的能量"><title>'+a.name+'</title>'+bands+bars+'</svg>';
+}
+function renderAnnual() {
+  const noData=state.ledger==='noAccount';
+  const select=$('ledger');
+  select.innerHTML=(noData?'<option value="noAccount">所选支路</option>':'')+
+    ['geo','electric','demand','focus','roofHeat','tidal','roofWind','farm'].map(k=>'<option value="'+k+'">'+ledgers[k].name+'</option>').join('');
+  select.value=state.ledger;
+  $('bound-control').hidden=state.ledger!=='tidal';
+  $('values').hidden=noData;
+  if(noData){
+    const [,device]=selection();
+    $('annual-name').textContent=nodes[device].name;
+    $('annual-unit').textContent='';
+    $('sankey').innerHTML='<p class="empty">这条支路尚缺同一边界的输入、输出年量，暂无法按流量绘带。</p>';
+    $('annual-description').textContent=nodes[device].detail+' 可从上方选择有完整年度账的支路。';
+    $('values-table').replaceChildren();return;
+  }
+  const a=currentLedger();
+  $('annual-name').textContent=a.name;$('annual-unit').textContent=a.unit;
+  $('sankey').innerHTML=sankeySVG(a);
+  $('annual-description').textContent=a.note+' 流带按同一年度能量等比例绘制。';
+  const rowLabels=a.columns.length===2?['分项输入','输出']:['输入','分流／汇集','输出'];
+  $('values-table').innerHTML='<table><thead><tr><th>阶段</th><th>项目</th><th>'+a.unit+'</th></tr></thead><tbody>'+
+    a.columns.map((col,i)=>col.map(([label,val])=>'<tr><td>'+rowLabels[i]+'</td><td>'+label+'</td><td>'+fmt(val)+'</td></tr>').join('')).join('')+'</tbody></table>';
+}
+function mapContext(){
+  if(state.view==='annual'&&currentLedger()){
+    const a=currentLedger();
+    return {ids:a.sites,traces:[],status:'active',metrics:[['年度核算单位',a.unit],['输入合计',fmt(a.columns[0].reduce((sum,n)=>sum+n[1],0))+' '+a.unit]],annual:true};
+  }
+  const pick=selection(),[src,dev,carrier]=pick;
+  let metrics=deviceMetrics[dev]||sourceMetrics[src];
+  if(carrier==='hyd') metrics=[['供回管设计压力','20 MPa'],['西干线净机械峰值','0.60 MW']];
+  if(carrier==='shorePump') metrics=[['全年保底潮泵水力功','0 MWh'],['液压干线设计压力','20 MPa']];
+  if(carrier==='warm') metrics=[['常热管供回水温度','70 / 50 ℃'],['主换热器功率','250 kW']];
+  if(carrier==='cold') metrics=[['吸收机装机','3 × 1.5 MW'],['冷水供水温度','7 ℃']];
+  return {ids:routeSites(pick),traces:mapTraces(pick),status:currentStatus(),metrics,annual:false};
+}
+function renderMap(){
+  const ctx=mapContext();
+  $('map').innerHTML=mapSVG(ctx.ids,ctx.traces,ctx.status);
+  $('site-list').innerHTML='<h3>高亮设施</h3><div class="places">'+ctx.ids.map(id=>'<span class="place">'+places[id][2]+'</span>').join('')+'</div>';
+  $('metrics').innerHTML='<h3>'+(ctx.annual?'年度口径':'设计参数')+'</h3>'+ctx.metrics.map(([k,val])=>'<div class="metric-row"><span>'+k+'</span><strong>'+val+'</strong></div>').join('');
+}
+const termGroups={
+  '水务与工业':['wash','tools','ww','work','med','ro','metal','hydrogen','northPump','smallPump','processHeat','instrument','electroCold','sterile','coldChain'],
+  '农业':['agDrive','agElec','farmHeat','crops'],
+  '公建与游憩':['public','spa','homeCold','medicalCold','domHeat','show','publicCold','cityCold','pool','playCold','stageLight'],
+  '交通':['travel','freight','winch']
+};
+$('terminal').innerHTML=Object.entries(termGroups).map(([group,ids])=>'<optgroup label="'+group+'">'+ids.map(id=>'<option value="'+id+'">'+nameOf(id)+'</option>').join('')+'</optgroup>').join('');
+function render(announce=true) {
+  const old=document.activeElement;
+  const restoreNode=old?.dataset.node, restoreStage=old?.dataset.stage;
+  const isGraph=state.view==='graph';
+  $('graph-view').hidden=!isGraph;$('annual-view').hidden=isGraph;$('conditions').hidden=!isGraph;
+  $('terminal-control').hidden=state.mode!=='end';$('terminal').value=state.terminal;
+  $('direction-hint').textContent=state.mode==='end'?'点击上游节点查看支路':'点击节点展开下一层';
+  const keys={view:'view',mode:'mode',light:'light',pump:'pump',bound:'bound'};
+  for(const [attribute,key] of Object.entries(keys)){
+    document.querySelectorAll('[data-'+attribute+']').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset[attribute]===state[key])));
+  }
+  if(isGraph){renderGraph();renderDetail();}else{renderAnnual();}
+  renderMap();
+  if(restoreNode && isGraph) $('lanes').querySelector('[data-stage="'+restoreStage+'"][data-node="'+restoreNode+'"]')?.focus({preventScroll:true});
+  if(announce) $('announcement').textContent=isGraph?$('route-title').textContent+'，'+$('route-status').textContent+'。'+$('route-chain').textContent:$('annual-name').textContent;
+}
+function setMode(mode) {
+  if(mode===state.mode) return;
+  if(mode==='end'){
+    state.terminal=state.picked[3]||preferred(paths.filter(p=>matchesPrefix(p,state.picked))).ids[3];
+    state.pinned=null;
+  }else{
+    state.picked=[...upstream().ids];
+  }
+  state.mode=mode;
+}
+function showDialog(type) {
+  const dialog=$('dialog');
+  if(type==='map'){
+    const ctx=mapContext();
+    $('dialog-title').textContent='设施区位图';
+    const notes=[];
+    if(ctx.ids.includes('ta')||ctx.ids.includes('tb')) notes.push('总图西北角起，潮泵甲（177,395）米、乙（197,415）米。');
+    if(ctx.ids.some(id=>['t2','g1','g2','g3'].includes(id))) notes.push('东南专项图给出 T2 至 G3 轮渡航道 120 米、沙滩至 G2 小船航道 180 米，三座岛之间仅 G3 设常规主泊位。');
+    $('dialog-content').innerHTML='<div class="big-map">'+mapSVG(ctx.ids,ctx.traces,ctx.status,true)+'</div><div class="map-note">当前设施　'+ctx.ids.map(id=>places[id][2]).join('、')+'。'+notes.join('')+' 本图按总平面示意方位。</div>';
+  }else{
+    $('dialog-title').textContent='设计依据';
+    $('dialog-content').innerHTML='<div class="dialog-copy"><h3>能源与区位</h3><p>设施、管线、产能和后备工况采用《工业设计与输入输出》与《能源与水量复算》。采用 Environment 城市图、农业 V1.5 及 data 公建与医院分表。224 GWh 为扩容压力测试建议。</p><h3>工况怎样读</h3><p>日间按有日照、当地风潮可用展示。已选终端的供给随工况改变时，会高亮当前可用的支路。夜间切断太阳直供，主平台直流网由地热轴发支援。西南潮泵开关只控制甲、乙两架。岸基 A1 由公共能源站供能。</p><h3>线宽与单位</h3><p>路径图表达连接与供给状态。多条实线可以同时供给，高亮表示当前选中的支路。桑基图按各自年度账的数值绘宽，kW、MW 表示功率，MWh、GWh 表示能量。年预算、机会量和可交付量分别注明口径。</p><h3>配套文件</h3><p><a href="世界能源布局.svg" target="_blank" rel="noopener">全域能源布局图</a>　<a href="工业设计与输入输出.md" target="_blank" rel="noopener">工业设计与输入输出</a>　<a href="能源与水量复算.md">能源分表</a>　<a href="温泉池供热结构图.svg">温泉供热</a></p></div>';
+  }
+  dialog.showModal();
+}
+document.addEventListener('click',event=>{
+  const btn=event.target.closest('button'); if(!btn) return;
+  const d=btn.dataset;
+  if(btn.id==='reference'){showDialog('reference');return;}
+  if(btn.id==='enlarge'){showDialog('map');return;}
+  if(btn.id==='dismiss'){$('dialog').close();return;}
+  if(d.view){
+    if(state.view===d.view) return;
+    if(d.view==='annual') state.ledger=suggestedLedger();
+    state.view=d.view;
+  }else if(d.mode){setMode(d.mode);}
+  else if(d.light||d.pump){
+    const prior=selectedRoute(), oldStatus=prior?availability(prior):null;
+    if(d.light) state.light=d.light;
+    if(d.pump) state.pump=d.pump;
+    state.pinned=null;
+    if(state.mode==='source' && prior && oldStatus!==availability(prior)){
+      const best=preferred(paths.filter(p=>p.ids[3]===prior.ids[3]));
+      if(rank[availability(best)]<rank[availability(prior)]) setMode('end');
+    }
+  }else if(d.bound){state.bound=d.bound;}
+  else if(d.trace){setMode(d.trace==='reverse'?'end':'source');}
+  else if(d.node){
+    const stage=Number(d.stage);
+    if(state.mode==='source'){
+      state.picked=[...state.picked.slice(0,stage),d.node];
+    }else{
+      const current=upstream();
+      if(stage===3) state.pinned=null;
+      else if(current.ids[stage]===d.node) state.pinned=current;
+      else state.pinned=preferred(terminalPaths().filter(p=>p.ids[stage]===d.node));
+    }
+  }else return;
+  render();
+  if(d.trace) document.querySelector('[data-mode="'+state.mode+'"]').focus({preventScroll:true});
+});
+$('terminal').addEventListener('change',e=>{state.terminal=e.target.value;state.pinned=null;render();});
+$('ledger').addEventListener('change',e=>{state.ledger=e.target.value;render();});
+$('dialog').addEventListener('click',e=>{if(e.target===$('dialog')){const r=$('dialog').getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)$('dialog').close();}});
+new ResizeObserver(drawEdges).observe($('graph-field'));
+window.matchMedia('(max-width:650px)').addEventListener('change',()=>{if(state.view==='annual') renderAnnual();});
+if(document.fonts) document.fonts.ready.then(drawEdges);
+render(false);
+
+
+</script>
+</body></html>

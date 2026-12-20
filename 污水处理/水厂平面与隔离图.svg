@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1900" height="1550" viewBox="0 0 1900 1550" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif"><title>水厂平面与隔离</title><desc>水务地块 62 × 90 m    /    北侧污水    +    南侧净水</desc><defs><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.3" fill="#c9d4ca"/></pattern></defs>
+<rect x="0.00" y="0.00" width="1900.00" height="1550.00" rx="0" fill="#f5f5ef" stroke="none" stroke-width="1"/>
+<rect x="0.00" y="0.00" width="1900.00" height="144.00" rx="0" fill="#183f42" stroke="none" stroke-width="1"/>
+<text x="44.00" y="42.00" font-size="19" font-weight="550" text-anchor="start" fill="#acded2" >活着就满组    /    胶州湾口    +    百万立方                              2 500 人     ·     岸基方案     /     2026.12</text>
+<text x="42.00" y="107.00" font-size="47" font-weight="720" text-anchor="start" fill="white" >水厂平面与隔离</text>
+<text x="1855.00" y="54.00" font-size="26" font-weight="700" text-anchor="end" fill="#ffcf80" >W 03    /    厂内分区</text>
+<text x="1855.00" y="108.00" font-size="21" font-weight="450" text-anchor="end" fill="#f4f9f2" >水务地块 62 × 90 m    /    北侧污水    +    南侧净水</text>
+<rect x="42.00" y="170.00" width="865.00" height="1294.00" rx="8" fill="white" stroke="#c4d6d1" stroke-width="2"/>
+<text x="76.00" y="223.00" font-size="27" font-weight="700" text-anchor="start" fill="#183f42" >01   总图定位    /    西北角 (133,204)</text>
+<rect x="110.00" y="280.00" width="728.50" height="1057.50" rx="4" fill="#f2f4ef" stroke="#183f42" stroke-width="1.8"/>
+<text x="474.25" y="815.75" font-size="20" font-weight="650" text-anchor="middle" fill="#183f42" ></text>
+<polyline points="110.00,270.00 838.50,270.00" fill="none" stroke="#506869" stroke-width="1.8"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="110.00,262.00 110.00,278.00" fill="none" stroke="#183f42" stroke-width="2"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="838.50,262.00 838.50,278.00" fill="none" stroke="#183f42" stroke-width="2"  stroke-linejoin="round" stroke-linecap="round"/>
+<text x="474.25" y="259.00" font-size="19" font-weight="550" text-anchor="middle" fill="#506869" >62 m</text>
+<rect x="133.50" y="303.50" width="352.50" height="141.00" rx="4" fill="#d8e5f3" stroke="#183f42" stroke-width="1.8"/>
+<text x="309.75" y="369.00" font-size="20" font-weight="650" text-anchor="middle" fill="#183f42" >检修厅   30 × 12</text>
+<text x="309.75" y="398.00" font-size="17" font-weight="450" text-anchor="middle" fill="#183f42" >鼓风 · 膜吊装 · 除臭 · 脱水</text>
+<rect x="521.25" y="303.50" width="282.00" height="141.00" rx="4" fill="#f6e5da" stroke="#183f42" stroke-width="1.8"/>
+<text x="662.25" y="369.00" font-size="20" font-weight="650" text-anchor="middle" fill="#183f42" >厂头接收 J</text>
+<text x="662.25" y="398.00" font-size="17" font-weight="450" text-anchor="middle" fill="#183f42" >格栅 · 分井 · 监测</text>
+<rect x="133.50" y="479.75" width="235.00" height="164.50" rx="4" fill="#d7e9e4" stroke="#183f42" stroke-width="1.8"/>
+<text x="251.00" y="557.00" font-size="20" font-weight="650" text-anchor="middle" fill="#183f42" >MBR 地下投影</text>
+<text x="251.00" y="586.00" font-size="17" font-weight="450" text-anchor="middle" fill="#183f42" >20 × 14 × 4 m</text>
+<rect x="392.00" y="479.75" width="129.25" height="164.50" rx="4" fill="#f8edce" stroke="#183f42" stroke-width="1.8"/>
+<text x="456.62" y="557.00" font-size="20" font-weight="650" text-anchor="middle" fill="#183f42" >源分回磷</text>
+<text x="456.62" y="586.00" font-size="17" font-weight="450" text-anchor="middle" fill="#183f42" >磷盐交 C3</text>
+<rect x="544.75" y="479.75" width="117.50" height="164.50" rx="4" fill="#e1e4f4" stroke="#183f42" stroke-width="1.8"/>
+<text x="603.50" y="557.00" font-size="20" font-weight="650" text-anchor="middle" fill="#183f42" >炭床 UV</text>
+<text x="603.50" y="586.00" font-size="17" font-weight="450" text-anchor="middle" fill="#183f42" >接触格</text>
+<rect x="685.75" y="479.75" width="117.50" height="164.50" rx="4" fill="#f1e2df" stroke="#183f42" stroke-width="1.8"/>
+<text x="744.50" y="557.00" font-size="20" font-weight="650" text-anchor="middle" fill="#183f42" >尾水 O</text>
+<text x="744.50" y="586.00" font-size="17" font-weight="450" text-anchor="middle" fill="#183f42" >验水关断</text>
+<rect x="133.50" y="679.50" width="235.00" height="94.00" rx="4" fill="#d1e9e0" stroke="#183f42" stroke-width="1.8"/>
+<text x="251.00" y="733.50" font-size="20" font-weight="650" text-anchor="middle" fill="#183f42" >中水两格 120 m³</text>
+<rect x="392.00" y="679.50" width="188.00" height="94.00" rx="4" fill="#f3dacf" stroke="#183f42" stroke-width="1.8"/>
+<text x="486.00" y="733.50" font-size="20" font-weight="650" text-anchor="middle" fill="#183f42" >拒收 80 m³</text>
+<rect x="603.50" y="679.50" width="199.75" height="94.00" rx="4" fill="#f8eaca" stroke="#183f42" stroke-width="1.8"/>
+<text x="703.38" y="733.50" font-size="20" font-weight="650" text-anchor="middle" fill="#183f42" >污泥装车间</text>
+<rect x="110.00" y="797.00" width="728.50" height="82.25" rx="4" fill="#d0dfc6" stroke="#183f42" stroke-width="1.8"/>
+<text x="474.25" y="845.12" font-size="20" font-weight="650" text-anchor="middle" fill="#183f42" >人员与检修隔离带    /    雨污分流</text>
+<rect x="133.50" y="902.75" width="235.00" height="141.00" rx="4" fill="#dce9f7" stroke="#183f42" stroke-width="1.8"/>
+<text x="251.00" y="968.25" font-size="20" font-weight="650" text-anchor="middle" fill="#183f42" >净水检修厅</text>
+<text x="251.00" y="997.25" font-size="17" font-weight="450" text-anchor="middle" fill="#183f42" >20 × 12 m</text>
+<rect x="403.75" y="902.75" width="176.25" height="141.00" rx="4" fill="#dce9f7" stroke="#183f42" stroke-width="1.8"/>
+<text x="491.88" y="968.25" font-size="20" font-weight="650" text-anchor="middle" fill="#183f42" >MED</text>
+<text x="491.88" y="997.25" font-size="17" font-weight="450" text-anchor="middle" fill="#183f42" >2 × 20 m³/h</text>
+<rect x="615.25" y="902.75" width="188.00" height="141.00" rx="4" fill="#dce9f7" stroke="#183f42" stroke-width="1.8"/>
+<text x="709.25" y="968.25" font-size="20" font-weight="650" text-anchor="middle" fill="#183f42" >RO 备用</text>
+<text x="709.25" y="997.25" font-size="17" font-weight="450" text-anchor="middle" fill="#183f42" >20 m³/h</text>
+<rect x="133.50" y="1079.00" width="364.25" height="94.00" rx="4" fill="#ceeaec" stroke="#183f42" stroke-width="1.8"/>
+<text x="315.62" y="1133.00" font-size="20" font-weight="650" text-anchor="middle" fill="#183f42" >清洁海水总管   /   C 站</text>
+<rect x="521.25" y="1079.00" width="282.00" height="94.00" rx="4" fill="#e9e5dc" stroke="#183f42" stroke-width="1.8"/>
+<text x="662.25" y="1133.00" font-size="20" font-weight="650" text-anchor="middle" fill="#183f42" >净盐检验与混配</text>
+<circle cx="215.75" cy="1231.75" r="20" fill="white" stroke="#146f9f" stroke-width="3"/>
+<polygon points="207.75,1220.75 226.75,1231.75 207.75,1242.75" fill="#146f9f" stroke="#146f9f" stroke-width="2"  stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="321.50" cy="1231.75" r="20" fill="white" stroke="#146f9f" stroke-width="3"/>
+<polygon points="313.50,1220.75 332.50,1231.75 313.50,1242.75" fill="#146f9f" stroke="#146f9f" stroke-width="2"  stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="427.25" cy="1231.75" r="20" fill="white" stroke="#146f9f" stroke-width="3"/>
+<polygon points="419.25,1220.75 438.25,1231.75 419.25,1242.75" fill="#146f9f" stroke="#146f9f" stroke-width="2"  stroke-linejoin="round" stroke-linecap="round"/>
+<text x="321.50" y="1290.50" font-size="18" font-weight="650" text-anchor="middle" fill="#146f9f" >海水泵 × 3</text>
+<rect x="521.25" y="1196.50" width="282.00" height="117.50" rx="4" fill="#deebf5" stroke="#183f42" stroke-width="1.8"/>
+<text x="662.25" y="1250.25" font-size="20" font-weight="650" text-anchor="middle" fill="#183f42" >独立盐线</text>
+<text x="662.25" y="1279.25" font-size="17" font-weight="450" text-anchor="middle" fill="#183f42" >不与 O 连通</text>
+<text x="76.00" y="1398.00" font-size="20" font-weight="500" text-anchor="start" fill="#183f42" >地上与地下展开示意，详图按设备中心表放样。</text>
+<text x="76.00" y="1433.00" font-size="20" font-weight="500" text-anchor="start" fill="#183f42" >饮用水 3,000 m³ 属独立市政库，不在检修厅内。</text>
+<text x="950.00" y="224.00" font-size="27" font-weight="700" text-anchor="start" fill="#183f42" >02   在厂头之前先决定能否接收</text>
+<rect x="950.00" y="259.00" width="210.00" height="84.00" rx="7" fill="white" stroke="#39516c" stroke-width="2.5"/>
+<text x="1055.00" y="309.00" font-size="23" font-weight="700" text-anchor="middle" fill="#39516c" >S    生活水</text>
+<polyline points="1160.00,301.00 1213.00,301.00" fill="none" stroke="#39516c" stroke-width="4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1213.00,301.00 1201.85,307.68 1201.85,294.32" fill="#39516c" stroke="#39516c" stroke-width="1"  stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1220.00" y="259.00" width="315.00" height="84.00" rx="7" fill="white" stroke="#39516c" stroke-width="2.5"/>
+<text x="1377.50" y="298.00" font-size="23" font-weight="700" text-anchor="middle" fill="#39516c" >厨房先隔油</text>
+<text x="1377.50" y="328.00" font-size="18" font-weight="480" text-anchor="middle" fill="#506869" >筛渣另收</text>
+<polyline points="1535.00,301.00 1600.00,301.00" fill="none" stroke="#39516c" stroke-width="4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1600.00,301.00 1588.85,307.68 1588.85,294.32" fill="#39516c" stroke="#39516c" stroke-width="1"  stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="950.00" y="370.00" width="210.00" height="84.00" rx="7" fill="white" stroke="#bd4936" stroke-width="2.5"/>
+<text x="1055.00" y="420.00" font-size="23" font-weight="700" text-anchor="middle" fill="#bd4936" >M   主医院</text>
+<polyline points="1160.00,412.00 1213.00,412.00" fill="none" stroke="#bd4936" stroke-width="4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1213.00,412.00 1201.85,418.68 1201.85,405.32" fill="#bd4936" stroke="#bd4936" stroke-width="1"  stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1220.00" y="370.00" width="315.00" height="84.00" rx="7" fill="white" stroke="#bd4936" stroke-width="2.5"/>
+<text x="1377.50" y="409.00" font-size="23" font-weight="700" text-anchor="middle" fill="#bd4936" >院站两路预处理</text>
+<text x="1377.50" y="439.00" font-size="18" font-weight="480" text-anchor="middle" fill="#506869" >特殊液独收</text>
+<polyline points="1535.00,412.00 1600.00,412.00" fill="none" stroke="#bd4936" stroke-width="4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1600.00,412.00 1588.85,418.68 1588.85,405.32" fill="#bd4936" stroke="#bd4936" stroke-width="1"  stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="950.00" y="481.00" width="210.00" height="84.00" rx="7" fill="white" stroke="#a06008" stroke-width="2.5"/>
+<text x="1055.00" y="531.00" font-size="23" font-weight="700" text-anchor="middle" fill="#a06008" >I     工业线</text>
+<polyline points="1160.00,523.00 1213.00,523.00" fill="none" stroke="#a06008" stroke-width="4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1213.00,523.00 1201.85,529.68 1201.85,516.32" fill="#a06008" stroke="#a06008" stroke-width="1"  stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1220.00" y="481.00" width="315.00" height="84.00" rx="7" fill="white" stroke="#a06008" stroke-width="2.5"/>
+<text x="1377.50" y="520.00" font-size="23" font-weight="700" text-anchor="middle" fill="#a06008" >分质、隔油、气浮</text>
+<text x="1377.50" y="550.00" font-size="18" font-weight="480" text-anchor="middle" fill="#506869" >异常转事故池</text>
+<polyline points="1535.00,523.00 1600.00,523.00" fill="none" stroke="#a06008" stroke-width="4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1600.00,523.00 1588.85,529.68 1588.85,516.32" fill="#a06008" stroke="#a06008" stroke-width="1"  stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="950.00" y="592.00" width="210.00" height="84.00" rx="7" fill="white" stroke="#715995" stroke-width="2.5"/>
+<text x="1055.00" y="642.00" font-size="23" font-weight="700" text-anchor="middle" fill="#715995" >B    池水</text>
+<polyline points="1160.00,634.00 1213.00,634.00" fill="none" stroke="#715995" stroke-width="4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1213.00,634.00 1201.85,640.68 1201.85,627.32" fill="#715995" stroke="#715995" stroke-width="1"  stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1220.00" y="592.00" width="315.00" height="84.00" rx="7" fill="white" stroke="#715995" stroke-width="2.5"/>
+<text x="1377.50" y="631.00" font-size="23" font-weight="700" text-anchor="middle" fill="#715995" >均衡、脱氯、限流</text>
+<text x="1377.50" y="661.00" font-size="18" font-weight="480" text-anchor="middle" fill="#506869" >超限回本池</text>
+<polyline points="1535.00,634.00 1600.00,634.00" fill="none" stroke="#715995" stroke-width="4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1600.00,634.00 1588.85,640.68 1588.85,627.32" fill="#715995" stroke="#715995" stroke-width="1"  stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="950.00" y="703.00" width="210.00" height="84.00" rx="7" fill="white" stroke="#487354" stroke-width="2.5"/>
+<text x="1055.00" y="753.00" font-size="23" font-weight="700" text-anchor="middle" fill="#487354" >F    箱洗</text>
+<polyline points="1160.00,745.00 1213.00,745.00" fill="none" stroke="#487354" stroke-width="4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1213.00,745.00 1201.85,751.68 1201.85,738.32" fill="#487354" stroke="#487354" stroke-width="1"  stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1220.00" y="703.00" width="315.00" height="84.00" rx="7" fill="white" stroke="#487354" stroke-width="2.5"/>
+<text x="1377.50" y="742.00" font-size="23" font-weight="700" text-anchor="middle" fill="#487354" >截渣、验盐、分油</text>
+<text x="1377.50" y="772.00" font-size="18" font-weight="480" text-anchor="middle" fill="#506869" >鱼杂不入管</text>
+<polyline points="1535.00,745.00 1600.00,745.00" fill="none" stroke="#487354" stroke-width="4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1600.00,745.00 1588.85,751.68 1588.85,738.32" fill="#487354" stroke="#487354" stroke-width="1"  stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1608.00" y="259.00" width="238.00" height="528.00" rx="6" fill="#183f42" stroke="none" stroke-width="1"/>
+<text x="1727.00" y="409.00" font-size="24" font-weight="600" text-anchor="middle" fill="white" >J   接收井</text>
+<text x="1727.00" y="459.00" font-size="24" font-weight="600" text-anchor="middle" fill="#cce1d6" >逐管计量</text>
+<text x="1727.00" y="509.00" font-size="24" font-weight="600" text-anchor="middle" fill="#cce1d6" >采样留档</text>
+<text x="1727.00" y="559.00" font-size="24" font-weight="600" text-anchor="middle" fill="#b5ebd7" >合格汇流</text>
+<text x="1727.00" y="609.00" font-size="24" font-weight="600" text-anchor="middle" fill="white" >↓</text>
+<text x="1727.00" y="659.00" font-size="24" font-weight="600" text-anchor="middle" fill="white" >均衡池</text>
+<rect x="951.00" y="837.00" width="896.00" height="276.00" rx="9" fill="white" stroke="#cddbd4" stroke-width="1.6"/>
+<rect x="951.00" y="855.00" width="6.00" height="32.00" rx="0" fill="#bd4936" stroke="none" stroke-width="1"/>
+<text x="974.00" y="880.00" font-size="26" font-weight="700" text-anchor="start" fill="#bd4936" >03   西厂地下事故池    /    三格独立，不能借作生活调节</text>
+<text x="974.00" y="922.00" font-size="21" font-weight="450" text-anchor="start" fill="#183f42" >I-1 与 I-2   各 240 m³，按 20 m³/h 合计截留 24 h。</text>
+<text x="974.00" y="961.00" font-size="21" font-weight="450" text-anchor="start" fill="#183f42" >I-3   另留消防 240 m³，火警时独立关断。</text>
+<text x="974.00" y="1000.00" font-size="21" font-weight="450" text-anchor="start" fill="#183f42" >X、D 各留 6 m³，0.25 m³/h 时可截留 24 h。</text>
+<text x="974.00" y="1039.00" font-size="21" font-weight="450" text-anchor="start" fill="#183f42" >转运前查污染类型、相容性及剩余容积。禁止向海水管泄压。</text>
+<rect x="951.00" y="1140.00" width="896.00" height="321.00" rx="9" fill="white" stroke="#cddbd4" stroke-width="1.6"/>
+<rect x="951.00" y="1158.00" width="6.00" height="32.00" rx="0" fill="#007b70" stroke="none" stroke-width="1"/>
+<text x="974.00" y="1183.00" font-size="26" font-weight="700" text-anchor="start" fill="#007b70" >04   厂后两道闸    /    各按用途检验</text>
+<text x="974.00" y="1225.00" font-size="21" font-weight="450" text-anchor="start" fill="#183f42" >中水   冲厕与工业已列 18,400 m³/a，绿化清扫另落实。</text>
+<text x="974.00" y="1265.00" font-size="21" font-weight="450" text-anchor="start" fill="#183f42" >尾水   排口核准后独立排放，未落实前不得启动长期满产。</text>
+<text x="974.00" y="1305.00" font-size="21" font-weight="450" text-anchor="start" fill="#183f42" >拒收   80 m³ 仅约 7.6 h 正常产水量，先关池、再停非关键工业。</text>
+<text x="974.00" y="1345.00" font-size="21" font-weight="450" text-anchor="start" fill="#183f42" >残余   污泥脱水滤液回厂头，生活干泥约 8.85 t/a 为试算。</text>
+<text x="974.00" y="1385.00" font-size="21" font-weight="450" text-anchor="start" fill="#183f42" >院内污泥和危险残液使用各自的封闭转运线路。</text>
+<polyline points="42.00,1488.00 1858.00,1488.00" fill="none" stroke="#acbfb9" stroke-width="2"  stroke-linejoin="round" stroke-linecap="round"/>
+<text x="44.00" y="1526.00" font-size="19" font-weight="500" text-anchor="start" fill="#506869" >平面用于划分责任和预留接口。地下池壁、附加容积、泵房与吊装通道需计入空间账。</text>
+<text x="1856.00" y="1526.00" font-size="18" font-weight="650" text-anchor="end" fill="#183f42" >方案设计     /     非施工图</text>
+</svg>

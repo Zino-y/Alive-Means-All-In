@@ -1,0 +1,191 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1900" height="1550" viewBox="0 0 1900 1550" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif"><title>冬夏共用管网</title><desc>季节双管 S / R    +    全年常热    +    7 ℃ 专网</desc><defs><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.3" fill="#c9d4ca"/></pattern></defs>
+<rect x="0.00" y="0.00" width="1900.00" height="1550.00" rx="0" fill="#f5f5ef" stroke="none" stroke-width="1"/>
+<rect x="0.00" y="0.00" width="1900.00" height="144.00" rx="0" fill="#183f42" stroke="none" stroke-width="1"/>
+<text x="44.00" y="42.00" font-size="19" font-weight="550" text-anchor="start" fill="#acded2" >活着就满组    /    胶州湾口    +    百万立方                              2 500 人     ·     岸基方案     /     2026.12</text>
+<text x="42.00" y="107.00" font-size="47" font-weight="720" text-anchor="start" fill="white" >冬夏共用管网</text>
+<text x="1855.00" y="54.00" font-size="26" font-weight="700" text-anchor="end" fill="#ffcf80" >H 01    /    供热与供冷</text>
+<text x="1855.00" y="108.00" font-size="21" font-weight="450" text-anchor="end" fill="#f4f9f2" >季节双管 S / R    +    全年常热    +    7 ℃ 专网</text>
+<rect x="32.00" y="170.00" width="1278.00" height="1297.00" rx="10" fill="white" stroke="#ccdbd6" stroke-width="1"/>
+<rect x="48.00" y="185.00" width="1246.00" height="1266.00" rx="0" fill="url(#dots)" stroke="none" stroke-width="1"/>
+<polygon points="88.00,1072.41 88.00,590.09 429.09,249.00 911.41,249.00 1252.50,590.09 1252.50,1072.41 911.41,1413.50 429.09,1413.50" fill="#fcfbf4" stroke="#183f42" stroke-width="2"  stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="88.00,1072.41 1252.50,1072.41 911.41,1413.50 429.09,1413.50" fill="#d9edf0" stroke="#81a8ab" stroke-width="2"  stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="88.00,1072.41 671.02,945.78 1252.50,1072.41" fill="#f6e8c1" stroke="#d2b978" stroke-width="2"  stroke-linejoin="round" stroke-linecap="round"/>
+<text x="88.00" y="222.93" font-size="16" font-weight="500" text-anchor="middle" fill="#506869" >0</text>
+<text x="325.00" y="222.93" font-size="16" font-weight="500" text-anchor="middle" fill="#506869" >100</text>
+<text x="71.41" y="486.00" font-size="16" font-weight="500" text-anchor="end" fill="#506869" >100</text>
+<text x="562.00" y="222.93" font-size="16" font-weight="500" text-anchor="middle" fill="#506869" >200</text>
+<text x="71.41" y="723.00" font-size="16" font-weight="500" text-anchor="end" fill="#506869" >200</text>
+<text x="799.00" y="222.93" font-size="16" font-weight="500" text-anchor="middle" fill="#506869" >300</text>
+<text x="71.41" y="960.00" font-size="16" font-weight="500" text-anchor="end" fill="#506869" >300</text>
+<text x="1036.00" y="222.93" font-size="16" font-weight="500" text-anchor="middle" fill="#506869" >400</text>
+<text x="71.41" y="1197.00" font-size="16" font-weight="500" text-anchor="end" fill="#506869" >400</text>
+<text x="1237.45" y="222.93" font-size="16" font-weight="600" text-anchor="end" fill="#506869" >东  /  m</text>
+<rect x="142.51" y="592.65" width="218.04" height="298.62" rx="6" fill="#e6eaf0" stroke="#a8baac" stroke-width="1.7"/>
+<rect x="443.50" y="322.47" width="455.04" height="218.04" rx="6" fill="#e6eaf0" stroke="#a8baac" stroke-width="1.7"/>
+<rect x="308.41" y="455.19" width="85.32" height="56.88" rx="6" fill="#f0eadb" stroke="#a8baac" stroke-width="1.7"/>
+<rect x="955.42" y="455.19" width="85.32" height="56.88" rx="6" fill="#f0eadb" stroke="#a8baac" stroke-width="1.7"/>
+<rect x="142.51" y="905.49" width="222.78" height="99.54" rx="6" fill="#dfecd9" stroke="#a8baac" stroke-width="1.7"/>
+<rect x="403.21" y="587.91" width="146.94" height="113.76" rx="6" fill="#f7e4dc" stroke="#a8baac" stroke-width="1.7"/>
+<rect x="403.21" y="732.48" width="146.94" height="213.30" rx="6" fill="#dcebee" stroke="#a8baac" stroke-width="1.7"/>
+<rect x="585.70" y="578.43" width="170.64" height="101.91" rx="6" fill="#e7e3f1" stroke="#a8baac" stroke-width="1.7"/>
+<rect x="801.37" y="587.91" width="146.94" height="113.76" rx="6" fill="#e7e3f1" stroke="#a8baac" stroke-width="1.7"/>
+<rect x="801.37" y="734.85" width="146.94" height="218.04" rx="6" fill="#f6e5d9" stroke="#a8baac" stroke-width="1.7"/>
+<rect x="981.49" y="590.28" width="234.63" height="419.49" rx="6" fill="#e2e8f1" stroke="#a8baac" stroke-width="1.7"/>
+<rect x="621.25" y="898.38" width="99.54" height="40.29" rx="6" fill="#eadbc6" stroke="#a8baac" stroke-width="1.7"/>
+<polygon points="626.85,689.82 715.19,689.82 777.67,752.30 777.67,840.64 715.19,903.12 626.85,903.12 564.37,840.64 564.37,752.30" fill="#dcebd7" stroke="#a6bba0" stroke-width="1.7"  stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="964.90" cy="1161.45" r="56.88" fill="#fafcf6" stroke="#4d8b89" stroke-width="2.7"/>
+<circle cx="765.94" cy="1168.56" r="56.88" fill="#fafcf6" stroke="#4d8b89" stroke-width="2.7"/>
+<circle cx="871.57" cy="1337.30" r="56.88" fill="#fafcf6" stroke="#4d8b89" stroke-width="2.7"/>
+<polyline points="116.44,360.39 116.44,282.18" fill="none" stroke="#183f42" stroke-width="3"  stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="116.44,282.18 124.15,295.05 108.73,295.05" fill="#183f42" stroke="#183f42" stroke-width="1"  stroke-linejoin="round" stroke-linecap="round"/>
+<text x="116.44" y="272.70" font-size="19" font-weight="650" text-anchor="middle" fill="#183f42" >N</text>
+<polyline points="154.36,334.32 272.86,334.32" fill="none" stroke="#183f42" stroke-width="6"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="154.36,327.21 154.36,341.43" fill="none" stroke="#183f42" stroke-width="2"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="213.61,327.21 213.61,341.43" fill="none" stroke="#183f42" stroke-width="2"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="272.86,327.21 272.86,341.43" fill="none" stroke="#183f42" stroke-width="2"  stroke-linejoin="round" stroke-linecap="round"/>
+<text x="213.61" y="317.73" font-size="17" font-weight="650" text-anchor="middle" fill="#183f42" >50 m</text>
+<polyline points="381.88,628.20 270.49,628.20" fill="none" stroke="white" stroke-width="9"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="381.88,628.20 270.49,628.20" fill="none" stroke="#689287" stroke-width="4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="381.88,642.42 476.68,642.42" fill="none" stroke="white" stroke-width="9"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="381.88,642.42 476.68,642.42" fill="none" stroke="#689287" stroke-width="4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="381.88,843.87 452.98,843.87" fill="none" stroke="white" stroke-width="9"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="381.88,843.87 452.98,843.87" fill="none" stroke="#689287" stroke-width="4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="381.88,561.84 351.07,561.84 351.07,512.07" fill="none" stroke="white" stroke-width="9"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="381.88,561.84 351.07,561.84 351.07,512.07" fill="none" stroke="#689287" stroke-width="4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="967.27,561.84 998.08,561.84 998.08,512.07" fill="none" stroke="white" stroke-width="9"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="967.27,561.84 998.08,561.84 998.08,512.07" fill="none" stroke="#689287" stroke-width="4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="585.70,561.84 585.70,471.78" fill="none" stroke="white" stroke-width="9"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="585.70,561.84 585.70,471.78" fill="none" stroke="#689287" stroke-width="4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="670.26,561.84 670.26,249.00" fill="none" stroke="white" stroke-width="9"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="670.26,561.84 670.26,249.00" fill="none" stroke="#689287" stroke-width="4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="628.36,561.84 628.36,628.20" fill="none" stroke="white" stroke-width="9"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="628.36,561.84 628.36,628.20" fill="none" stroke="#689287" stroke-width="4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="851.14,561.84 851.14,647.16" fill="none" stroke="white" stroke-width="9"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="851.14,561.84 851.14,647.16" fill="none" stroke="#689287" stroke-width="4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="685.24,561.84 685.24,917.34" fill="none" stroke="white" stroke-width="9"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="685.24,561.84 685.24,917.34" fill="none" stroke="#689287" stroke-width="4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="967.27,770.40 870.10,770.40" fill="none" stroke="white" stroke-width="9"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="967.27,770.40 870.10,770.40" fill="none" stroke="#689287" stroke-width="4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="967.27,675.60 1059.70,675.60" fill="none" stroke="white" stroke-width="9"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="967.27,675.60 1059.70,675.60" fill="none" stroke="#689287" stroke-width="4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="381.88,960.00 258.64,960.00" fill="none" stroke="white" stroke-width="9"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="381.88,960.00 258.64,960.00" fill="none" stroke="#689287" stroke-width="4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="381.88,960.00 381.88,945.78" fill="none" stroke="white" stroke-width="9"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="381.88,960.00 381.88,945.78" fill="none" stroke="#689287" stroke-width="4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="88.00,945.78 381.88,945.78 381.88,561.84 967.27,561.84 967.27,832.02 1252.50,832.02" fill="none" stroke="white" stroke-width="19"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="88.00,945.78 381.88,945.78 381.88,561.84 967.27,561.84 967.27,832.02 1252.50,832.02" fill="none" stroke="#007b70" stroke-width="14"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="88.00,945.78 381.88,945.78 381.88,561.84 967.27,561.84 967.27,832.02 1252.50,832.02" fill="none" stroke="white" stroke-width="4"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="729.09,494.30 729.09,561.84" fill="none" stroke="white" stroke-width="16"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="729.09,494.30 729.09,561.84" fill="none" stroke="#007b70" stroke-width="11"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="381.88,867.57 452.98,867.57 452.98,896.01" fill="none" stroke="white" stroke-width="13"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="381.88,867.57 452.98,867.57 452.98,896.01" fill="none" stroke="#146f9f" stroke-width="8"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="452.98,896.01 452.98,997.92 415.06,1147.23" fill="none" stroke="white" stroke-width="12"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="452.98,896.01 452.98,997.92 415.06,1147.23" fill="none" stroke="#146f9f" stroke-width="7" stroke-dasharray="13 7" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="483.79,896.01 483.79,1007.40 585.70,1315.50" fill="none" stroke="white" stroke-width="11"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="483.79,896.01 483.79,1007.40 585.70,1315.50" fill="none" stroke="#39516c" stroke-width="6" stroke-dasharray="9 6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="711.31,495.48 711.31,542.88 983.86,542.88 983.86,815.43 1237.45,815.43 1237.45,1059.54 1220.86,1059.54 964.90,1161.45 765.94,1168.56" fill="none" stroke="white" stroke-width="10"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="711.31,495.48 711.31,542.88 983.86,542.88 983.86,815.43 1237.45,815.43 1237.45,1059.54 1220.86,1059.54 964.90,1161.45 765.94,1168.56" fill="none" stroke="#146f9f" stroke-width="5" stroke-dasharray="12 7" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="711.31,542.88 550.15,542.88 550.15,613.98 488.53,613.98" fill="none" stroke="white" stroke-width="10"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="711.31,542.88 550.15,542.88 550.15,613.98 488.53,613.98" fill="none" stroke="#146f9f" stroke-width="5" stroke-dasharray="12 7" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="751.60,493.11 751.60,578.43 948.31,578.43 948.31,848.61 1249.30,848.61 1249.30,1083.24 1239.82,1083.24 979.12,1175.67 871.57,1337.30" fill="none" stroke="white" stroke-width="11"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="751.60,493.11 751.60,578.43 948.31,578.43 948.31,848.61 1249.30,848.61 1249.30,1083.24 1239.82,1083.24 979.12,1175.67 871.57,1337.30" fill="none" stroke="#bd4936" stroke-width="6"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="948.31,832.02 867.73,832.02" fill="none" stroke="white" stroke-width="12"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="948.31,832.02 867.73,832.02" fill="none" stroke="#bd4936" stroke-width="7"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="972.01,1168.56 879.58,1343.94" fill="none" stroke="white" stroke-width="9"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="972.01,1168.56 879.58,1343.94" fill="none" stroke="#146f9f" stroke-width="4" stroke-dasharray="8 6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="381.88" cy="642.42" r="6" fill="white" stroke="#007b70" stroke-width="4"/>
+<circle cx="381.88" cy="628.20" r="6" fill="white" stroke="#007b70" stroke-width="4"/>
+<circle cx="381.88" cy="867.57" r="6" fill="white" stroke="#007b70" stroke-width="4"/>
+<circle cx="381.88" cy="945.78" r="6" fill="white" stroke="#007b70" stroke-width="4"/>
+<circle cx="729.09" cy="561.84" r="6" fill="white" stroke="#007b70" stroke-width="4"/>
+<circle cx="967.27" cy="770.40" r="6" fill="white" stroke="#007b70" stroke-width="4"/>
+<circle cx="967.27" cy="675.60" r="6" fill="white" stroke="#007b70" stroke-width="4"/>
+<circle cx="685.24" cy="561.84" r="6" fill="white" stroke="#007b70" stroke-width="4"/>
+<circle cx="729.09" cy="494.30" r="9" fill="white" stroke="#bd4936" stroke-width="4"/>
+<circle cx="867.73" cy="832.02" r="9" fill="white" stroke="#bd4936" stroke-width="4"/>
+<circle cx="871.57" cy="1337.30" r="9" fill="white" stroke="#bd4936" stroke-width="4"/>
+<circle cx="452.98" cy="896.01" r="9" fill="white" stroke="#146f9f" stroke-width="4"/>
+<circle cx="415.06" cy="1147.23" r="9" fill="white" stroke="#146f9f" stroke-width="4"/>
+<circle cx="585.70" cy="1315.50" r="9" fill="white" stroke="#39516c" stroke-width="4"/>
+<text x="251.53" y="749.07" font-size="21" font-weight="650" text-anchor="middle" fill="#183f42" stroke="#fcfbf4" stroke-width="6" paint-order="stroke" stroke-linejoin="round">W   西工业</text>
+<text x="351.07" y="490.74" font-size="18" font-weight="650" text-anchor="middle" fill="#183f42" stroke="#fcfbf4" stroke-width="6" paint-order="stroke" stroke-linejoin="round">X 工坊</text>
+<text x="998.08" y="490.74" font-size="18" font-weight="650" text-anchor="middle" fill="#183f42" stroke="#fcfbf4" stroke-width="6" paint-order="stroke" stroke-linejoin="round">D 工坊</text>
+<text x="476.68" y="651.90" font-size="21" font-weight="650" text-anchor="middle" fill="#183f42" stroke="#fcfbf4" stroke-width="6" paint-order="stroke" stroke-linejoin="round">主医院</text>
+<text x="671.02" y="636.50" font-size="21" font-weight="650" text-anchor="middle" fill="#183f42" stroke="#fcfbf4" stroke-width="6" paint-order="stroke" stroke-linejoin="round">五局合署</text>
+<text x="874.84" y="651.90" font-size="21" font-weight="650" text-anchor="middle" fill="#183f42" stroke="#fcfbf4" stroke-width="6" paint-order="stroke" stroke-linejoin="round">拘留所</text>
+<text x="671.02" y="925.63" font-size="18" font-weight="650" text-anchor="middle" fill="#183f42" stroke="#fcfbf4" stroke-width="6" paint-order="stroke" stroke-linejoin="round">差分机</text>
+<text x="671.02" y="791.73" font-size="21" font-weight="650" text-anchor="middle" fill="#487354" stroke="#fcfbf4" stroke-width="6" paint-order="stroke" stroke-linejoin="round">十二坊</text>
+<text x="671.02" y="827.28" font-size="17" font-weight="650" text-anchor="middle" fill="#506869" stroke="#fcfbf4" stroke-width="6" paint-order="stroke" stroke-linejoin="round">警消架空层</text>
+<text x="964.90" y="1168.56" font-size="24" font-weight="650" text-anchor="middle" fill="#183f42" stroke="#fcfbf4" stroke-width="6" paint-order="stroke" stroke-linejoin="round">G3</text>
+<text x="765.94" y="1175.67" font-size="24" font-weight="650" text-anchor="middle" fill="#183f42" stroke="#fcfbf4" stroke-width="6" paint-order="stroke" stroke-linejoin="round">G2</text>
+<text x="871.57" y="1344.41" font-size="24" font-weight="650" text-anchor="middle" fill="#183f42" stroke="#fcfbf4" stroke-width="6" paint-order="stroke" stroke-linejoin="round">G1</text>
+<text x="585.70" y="424.38" font-size="19" font-weight="650" text-anchor="middle" fill="#183f42" stroke="#fcfbf4" stroke-width="6" paint-order="stroke" stroke-linejoin="round">北工业  /  B1</text>
+<text x="720.79" y="471.78" font-size="19" font-weight="650" text-anchor="middle" fill="#bd4936" stroke="#fcfbf4" stroke-width="6" paint-order="stroke" stroke-linejoin="round">H   地热站</text>
+<text x="246.79" y="974.22" font-size="19" font-weight="650" text-anchor="middle" fill="#487354" stroke="#fcfbf4" stroke-width="6" paint-order="stroke" stroke-linejoin="round">A1  岸农</text>
+<text x="474.31" y="798.84" font-size="19" font-weight="650" text-anchor="middle" fill="#183f42" stroke="#fcfbf4" stroke-width="6" paint-order="stroke" stroke-linejoin="round">水务区</text>
+<text x="474.31" y="924.45" font-size="19" font-weight="650" text-anchor="middle" fill="#146f9f" stroke="#fcfbf4" stroke-width="6" paint-order="stroke" stroke-linejoin="round">C  海水站</text>
+<text x="870.10" y="810.69" font-size="19" font-weight="650" text-anchor="middle" fill="#bd4936" stroke="#fcfbf4" stroke-width="6" paint-order="stroke" stroke-linejoin="round">陆上六池</text>
+<text x="1099.99" y="711.15" font-size="19" font-weight="650" text-anchor="middle" fill="#183f42" stroke="#fcfbf4" stroke-width="6" paint-order="stroke" stroke-linejoin="round">光影城</text>
+<text x="1097.62" y="777.51" font-size="19" font-weight="650" text-anchor="middle" fill="#007b70" stroke="#fcfbf4" stroke-width="6" paint-order="stroke" stroke-linejoin="round">东干线</text>
+<text x="415.06" y="1187.52" font-size="19" font-weight="650" text-anchor="middle" fill="#146f9f" stroke="#fcfbf4" stroke-width="6" paint-order="stroke" stroke-linejoin="round">洁净取水</text>
+<text x="585.70" y="1353.42" font-size="19" font-weight="650" text-anchor="middle" fill="#39516c" stroke="#fcfbf4" stroke-width="6" paint-order="stroke" stroke-linejoin="round">净盐与冷却回流</text>
+<text x="678.13" y="1047.69" font-size="19" font-weight="650" text-anchor="middle" fill="#a06008" stroke="#fcfbf4" stroke-width="6" paint-order="stroke" stroke-linejoin="round">南岸沙滩</text>
+<text x="287.08" y="554.73" font-size="19" font-weight="650" text-anchor="middle" fill="#007b70" stroke="#fcfbf4" stroke-width="6" paint-order="stroke" stroke-linejoin="round">西路</text>
+<text x="1021.78" y="1277.58" font-size="19" font-weight="650" text-anchor="middle" fill="#bd4936" stroke="#fcfbf4" stroke-width="6" paint-order="stroke" stroke-linejoin="round">常热至 G1</text>
+<text x="761.08" y="1220.70" font-size="19" font-weight="650" text-anchor="middle" fill="#146f9f" stroke="#fcfbf4" stroke-width="6" paint-order="stroke" stroke-linejoin="round">冷至 G2</text>
+<text x="616.51" y="523.92" font-size="19" font-weight="650" text-anchor="middle" fill="#007b70" stroke="#fcfbf4" stroke-width="6" paint-order="stroke" stroke-linejoin="round">北服务道</text>
+<circle cx="88.00" cy="945.78" r="12" fill="#183f42" stroke="white" stroke-width="3"/>
+<text x="78.52" y="993.18" font-size="23" font-weight="650" text-anchor="middle" fill="#183f42" stroke="#fcfbf4" stroke-width="6" paint-order="stroke" stroke-linejoin="round">T1</text>
+<circle cx="1252.50" cy="832.02" r="12" fill="#183f42" stroke="white" stroke-width="3"/>
+<text x="1249.30" y="810.69" font-size="23" font-weight="650" text-anchor="middle" fill="#183f42" stroke="#fcfbf4" stroke-width="6" paint-order="stroke" stroke-linejoin="round">T2</text>
+<circle cx="670.26" cy="249.00" r="12" fill="#183f42" stroke="white" stroke-width="3"/>
+<text x="671.02" y="291.66" font-size="23" font-weight="650" text-anchor="middle" fill="#183f42" stroke="#fcfbf4" stroke-width="6" paint-order="stroke" stroke-linejoin="round">N0</text>
+<rect x="1334.00" y="170.00" width="535.00" height="305.00" rx="10" fill="#183f42" stroke="none" stroke-width="0"/>
+<text x="1360.00" y="216.00" font-size="25" font-weight="700" text-anchor="start" fill="white" >三套输送系统</text>
+<polyline points="1365.00,252.00 1428.00,252.00" fill="none" stroke="#eaf1e6" stroke-width="9"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1365.00,252.00 1428.00,252.00" fill="none" stroke="#007b70" stroke-width="5"  stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1450.00" y="258.00" font-size="20" font-weight="500" text-anchor="start" fill="white" >S / R     同一对季节主管</text>
+<polyline points="1365.00,296.00 1428.00,296.00" fill="none" stroke="#eaf1e6" stroke-width="9"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1365.00,296.00 1428.00,296.00" fill="none" stroke="#689287" stroke-width="5"  stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1450.00" y="302.00" font-size="20" font-weight="500" text-anchor="start" fill="white" >楼站换热支路</text>
+<polyline points="1365.00,340.00 1428.00,340.00" fill="none" stroke="#eaf1e6" stroke-width="9"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1365.00,340.00 1428.00,340.00" fill="none" stroke="#bd4936" stroke-width="5"  stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1450.00" y="346.00" font-size="20" font-weight="500" text-anchor="start" fill="white" >70 / 50 ℃    全年常热</text>
+<polyline points="1365.00,384.00 1428.00,384.00" fill="none" stroke="#eaf1e6" stroke-width="9"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1365.00,384.00 1428.00,384.00" fill="none" stroke="#146f9f" stroke-width="5" stroke-dasharray="11 7" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1450.00" y="390.00" font-size="20" font-weight="500" text-anchor="start" fill="white" >7 ℃ 冷站及冷支线</text>
+<polyline points="1365.00,428.00 1428.00,428.00" fill="none" stroke="#eaf1e6" stroke-width="9"  stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1365.00,428.00 1428.00,428.00" fill="none" stroke="#39516c" stroke-width="5" stroke-dasharray="8 6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1450.00" y="434.00" font-size="20" font-weight="500" text-anchor="start" fill="white" >海侧回流   /   独立监测</text>
+<rect x="1334.00" y="503.00" width="535.00" height="250.00" rx="9" fill="white" stroke="#cddbd4" stroke-width="1.6"/>
+<rect x="1334.00" y="521.00" width="6.00" height="32.00" rx="0" fill="#bd4936" stroke="none" stroke-width="1"/>
+<text x="1357.00" y="546.00" font-size="26" font-weight="700" text-anchor="start" fill="#bd4936" >01    冬季    /    H 站接通</text>
+<text x="1357.00" y="588.00" font-size="20" font-weight="450" text-anchor="start" fill="#183f42" >EGS 井液与二次热水隔离。</text>
+<text x="1357.00" y="622.00" font-size="20" font-weight="450" text-anchor="start" fill="#183f42" >55 ℃ 供，45 ℃ 回，水厂 C 盲封。</text>
+<text x="1357.00" y="656.00" font-size="20" font-weight="450" text-anchor="start" fill="#183f42" >1 MW 模块每小时循环 86.1 m³。</text>
+<text x="1357.00" y="690.00" font-size="20" font-weight="450" text-anchor="start" fill="#183f42" >主管单程 767.35 m，内径 250 mm。</text>
+<text x="1357.00" y="724.00" font-size="20" font-weight="450" text-anchor="start" fill="#183f42" >全城峰值不按一台模块承诺。</text>
+<rect x="1334.00" y="771.00" width="535.00" height="255.00" rx="9" fill="white" stroke="#cddbd4" stroke-width="1.6"/>
+<rect x="1334.00" y="789.00" width="6.00" height="32.00" rx="0" fill="#146f9f" stroke="none" stroke-width="1"/>
+<text x="1357.00" y="814.00" font-size="26" font-weight="700" text-anchor="start" fill="#146f9f" >02    夏季    /    C 站接通</text>
+<text x="1357.00" y="856.00" font-size="20" font-weight="450" text-anchor="start" fill="#183f42" >H 站拆短管，四端上盲盖。</text>
+<text x="1357.00" y="890.00" font-size="20" font-weight="450" text-anchor="start" fill="#183f42" >海水例 16 → 20 ℃，楼内独立。</text>
+<text x="1357.00" y="924.00" font-size="20" font-weight="450" text-anchor="start" fill="#183f42" >直冷 1 MW 需 225 m³/h 海水。</text>
+<text x="1357.00" y="958.00" font-size="20" font-weight="450" text-anchor="start" fill="#183f42" >水温偏高时转吸收机或轴驱冷机。</text>
+<text x="1357.00" y="992.00" font-size="20" font-weight="450" text-anchor="start" fill="#183f42" >回流查温度、盐度、余氯。</text>
+<rect x="1334.00" y="1046.00" width="535.00" height="421.00" rx="9" fill="white" stroke="#cddbd4" stroke-width="1.6"/>
+<rect x="1334.00" y="1064.00" width="6.00" height="32.00" rx="0" fill="#007b70" stroke="none" stroke-width="1"/>
+<text x="1357.00" y="1089.00" font-size="26" font-weight="700" text-anchor="start" fill="#007b70" >03    常热    /    两季都供</text>
+<text x="1357.00" y="1131.00" font-size="20" font-weight="450" text-anchor="start" fill="#183f42" >HX-0 在 H 站盲板上游取热。</text>
+<text x="1357.00" y="1165.00" font-size="20" font-weight="450" text-anchor="start" fill="#183f42" >四个热池与两只冷池各自循环。</text>
+<text x="1357.00" y="1199.00" font-size="20" font-weight="450" text-anchor="start" fill="#183f42" >温泉主管单程 285 m 至六池。</text>
+<text x="1357.00" y="1233.00" font-size="20" font-weight="450" text-anchor="start" fill="#183f42" >H 至 G1 最远约 676 m。</text>
+<text x="1357.00" y="1267.00" font-size="20" font-weight="450" text-anchor="start" fill="#183f42" >WG 侧海床与浮桥下分段隔离。</text>
+<text x="1357.00" y="1301.00" font-size="20" font-weight="450" text-anchor="start" fill="#183f42" ></text>
+<text x="1357.00" y="1335.00" font-size="20" font-weight="450" text-anchor="start" fill="#183f42" >图中并行线做了横向偏移。</text>
+<text x="1357.00" y="1369.00" font-size="20" font-weight="450" text-anchor="start" fill="#183f42" >海段为候选走廊，须核锚链与水深。</text>
+<text x="1357.00" y="1403.00" font-size="20" font-weight="450" text-anchor="start" fill="#183f42" >E1 和旧 A2 均无供回支线。</text>
+<polyline points="42.00,1488.00 1858.00,1488.00" fill="none" stroke="#acbfb9" stroke-width="2"  stroke-linejoin="round" stroke-linecap="round"/>
+<text x="44.00" y="1526.00" font-size="19" font-weight="500" text-anchor="start" fill="#506869" >温泉专管在季节隔离之前分流。工业蒸汽、制冷剂、井液与季节海水不混接。楼站内二次回路省略。</text>
+<text x="1856.00" y="1526.00" font-size="18" font-weight="650" text-anchor="end" fill="#183f42" >方案设计     /     非施工图</text>
+</svg>
